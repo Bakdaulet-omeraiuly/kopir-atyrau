@@ -1,0 +1,7 @@
+.DS_Store
+.vercel/
+site/.vercel/
+# scraped page caches (re-creatable with scripts/scrape_enbek.py); parsed JSON is kept
+raw/**/*.html
+raw/**/*.pdf
+__pycache__/

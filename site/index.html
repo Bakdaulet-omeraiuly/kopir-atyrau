@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Көпір — жұмыс берушілер мен колледж бағдарламасы</title>
+  <meta name="description" content="Атырау облысы: жұмыс берушілердің талаптарын колледж модульдерімен салыстыру және модульді жаңарту ұсынысы.">
+  <link rel="preload" href="fonts/CormorantGaramond.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/InterTight.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Негізгі мазмұнға өту</a>
+
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <svg class="cursor-ring" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30"></circle></svg>
+    <span class="cursor-dot"></span>
+    <span class="cursor-label"></span>
+  </div>
+
+  <header class="nav" id="nav">
+    <a class="nav-mark" href="#/overview" aria-label="Көпір" data-cursor="top">
+      <svg viewBox="0 0 30 20" aria-hidden="true"><path d="M2 17C6 8 10 4.5 15 4.5S24 8 28 17M8 17v-6M15 17V4.5M22 17v-6" fill="none" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span>Көпір</span>
+    </a>
+    <nav class="nav-links" aria-label="Бөлімдер">
+      <a class="nav-pill" href="#/overview" data-route="overview" data-i18n="nav_overview"></a>
+      <a class="nav-pill" href="#/skills" data-route="skills" data-i18n="nav_skills"></a>
+      <a class="nav-pill" href="#/modules" data-route="modules" data-i18n="nav_modules"></a>
+      <a class="nav-pill" href="#/graduates" data-route="graduates" data-i18n="nav_graduates"></a>
+      <a class="nav-pill" href="#/method" data-route="method" data-i18n="nav_method"></a>
+    </nav>
+    <div class="nav-end">
+      <label class="sr-only" for="specialty" data-i18n="specialty"></label>
+      <select id="specialty" class="nav-pill"></select>
+      <div class="nav-pill nav-lang" role="group" aria-label="Тіл / Язык">
+        <button type="button" data-lang="kk" aria-pressed="true">ҚАЗ</button>
+        <button type="button" data-lang="ru" aria-pressed="false">РУС</button>
+      </div>
+      <button class="nav-burger" id="burger" type="button" aria-label="Мәзір" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu-list" aria-label="Мәзір">
+      <a href="#/overview"><span class="menu-no">01</span><span class="menu-word" data-i18n="nav_overview"></span></a>
+      <a href="#/skills"><span class="menu-no">02</span><span class="menu-word" data-i18n="nav_skills"></span></a>
+      <a href="#/modules"><span class="menu-no">03</span><span class="menu-word" data-i18n="nav_modules"></span></a>
+      <a href="#/graduates"><span class="menu-no">04</span><span class="menu-word" data-i18n="nav_graduates"></span></a>
+      <a href="#/method"><span class="menu-no">05</span><span class="menu-word" data-i18n="nav_method"></span></a>
+    </nav>
+  </div>
+
+  <main id="main" tabindex="-1"></main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="vendor/lenis.min.js" defer></script>
+  <script src="data.js" defer></script>
+  <script src="motion.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

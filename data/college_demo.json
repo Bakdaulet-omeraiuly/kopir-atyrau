@@ -1,0 +1,1172 @@
+{
+ "_provenance": "synthetic",
+ "seed": 42,
+ "students": [
+  {
+   "student": "KI-01",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "study"
+  },
+  {
+   "student": "KI-02",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "KI-03",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "KI-04",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "KI-05",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "unemployed"
+  },
+  {
+   "student": "KI-06",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "study"
+  },
+  {
+   "student": "KI-07",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "study"
+  },
+  {
+   "student": "KI-08",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "KI-09",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "study"
+  },
+  {
+   "student": "KI-10",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "KI-11",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "unemployed"
+  },
+  {
+   "student": "KI-12",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "KI-13",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "unemployed"
+  },
+  {
+   "student": "KI-14",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "KI-15",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "KI-16",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "KI-17",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "unemployed"
+  },
+  {
+   "student": "KI-18",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "KI-19",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "KI-20",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "unemployed"
+  },
+  {
+   "student": "KI-21",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "study"
+  },
+  {
+   "student": "KI-22",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "unemployed"
+  },
+  {
+   "student": "KI-23",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "unemployed"
+  },
+  {
+   "student": "KI-24",
+   "specialty": "kipia",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "EL-01",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "EL-02",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "EL-03",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "EL-04",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "EL-05",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "EL-06",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "EL-07",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "EL-08",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "study"
+  },
+  {
+   "student": "EL-09",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "EL-10",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "EL-11",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "EL-12",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "EL-13",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "EL-14",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "EL-15",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "unemployed"
+  },
+  {
+   "student": "EL-16",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "EL-17",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "EL-18",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "EL-19",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "EL-20",
+   "specialty": "electro",
+   "year": 2026,
+   "status": "other"
+  }
+ ],
+ "grades": [
+  {
+   "student": "KI-01",
+   "module": "KIP-M1",
+   "score": 86
+  },
+  {
+   "student": "KI-01",
+   "module": "KIP-M2",
+   "score": 75
+  },
+  {
+   "student": "KI-01",
+   "module": "KIP-M3",
+   "score": 65
+  },
+  {
+   "student": "KI-01",
+   "module": "KIP-M4",
+   "score": 86
+  },
+  {
+   "student": "KI-01",
+   "module": "KIP-M5",
+   "score": 80
+  },
+  {
+   "student": "KI-02",
+   "module": "KIP-M1",
+   "score": 62
+  },
+  {
+   "student": "KI-02",
+   "module": "KIP-M2",
+   "score": 72
+  },
+  {
+   "student": "KI-02",
+   "module": "KIP-M3",
+   "score": 63
+  },
+  {
+   "student": "KI-02",
+   "module": "KIP-M4",
+   "score": 72
+  },
+  {
+   "student": "KI-02",
+   "module": "KIP-M5",
+   "score": 93
+  },
+  {
+   "student": "KI-03",
+   "module": "KIP-M1",
+   "score": 83
+  },
+  {
+   "student": "KI-03",
+   "module": "KIP-M2",
+   "score": 88
+  },
+  {
+   "student": "KI-03",
+   "module": "KIP-M3",
+   "score": 54
+  },
+  {
+   "student": "KI-03",
+   "module": "KIP-M4",
+   "score": 68
+  },
+  {
+   "student": "KI-03",
+   "module": "KIP-M5",
+   "score": 77
+  },
+  {
+   "student": "KI-04",
+   "module": "KIP-M1",
+   "score": 70
+  },
+  {
+   "student": "KI-04",
+   "module": "KIP-M2",
+   "score": 79
+  },
+  {
+   "student": "KI-04",
+   "module": "KIP-M3",
+   "score": 45
+  },
+  {
+   "student": "KI-04",
+   "module": "KIP-M4",
+   "score": 67
+  },
+  {
+   "student": "KI-04",
+   "module": "KIP-M5",
+   "score": 89
+  },
+  {
+   "student": "KI-05",
+   "module": "KIP-M1",
+   "score": 77
+  },
+  {
+   "student": "KI-05",
+   "module": "KIP-M2",
+   "score": 78
+  },
+  {
+   "student": "KI-05",
+   "module": "KIP-M3",
+   "score": 81
+  },
+  {
+   "student": "KI-05",
+   "module": "KIP-M4",
+   "score": 81
+  },
+  {
+   "student": "KI-05",
+   "module": "KIP-M5",
+   "score": 77
+  },
+  {
+   "student": "KI-06",
+   "module": "KIP-M1",
+   "score": 69
+  },
+  {
+   "student": "KI-06",
+   "module": "KIP-M2",
+   "score": 48
+  },
+  {
+   "student": "KI-06",
+   "module": "KIP-M3",
+   "score": 55
+  },
+  {
+   "student": "KI-06",
+   "module": "KIP-M4",
+   "score": 61
+  },
+  {
+   "student": "KI-06",
+   "module": "KIP-M5",
+   "score": 91
+  },
+  {
+   "student": "KI-07",
+   "module": "KIP-M1",
+   "score": 66
+  },
+  {
+   "student": "KI-07",
+   "module": "KIP-M2",
+   "score": 61
+  },
+  {
+   "student": "KI-07",
+   "module": "KIP-M3",
+   "score": 45
+  },
+  {
+   "student": "KI-07",
+   "module": "KIP-M4",
+   "score": 63
+  },
+  {
+   "student": "KI-07",
+   "module": "KIP-M5",
+   "score": 90
+  },
+  {
+   "student": "KI-08",
+   "module": "KIP-M1",
+   "score": 81
+  },
+  {
+   "student": "KI-08",
+   "module": "KIP-M2",
+   "score": 80
+  },
+  {
+   "student": "KI-08",
+   "module": "KIP-M3",
+   "score": 66
+  },
+  {
+   "student": "KI-08",
+   "module": "KIP-M4",
+   "score": 76
+  },
+  {
+   "student": "KI-08",
+   "module": "KIP-M5",
+   "score": 89
+  },
+  {
+   "student": "KI-09",
+   "module": "KIP-M1",
+   "score": 73
+  },
+  {
+   "student": "KI-09",
+   "module": "KIP-M2",
+   "score": 81
+  },
+  {
+   "student": "KI-09",
+   "module": "KIP-M3",
+   "score": 64
+  },
+  {
+   "student": "KI-09",
+   "module": "KIP-M4",
+   "score": 78
+  },
+  {
+   "student": "KI-09",
+   "module": "KIP-M5",
+   "score": 94
+  },
+  {
+   "student": "KI-10",
+   "module": "KIP-M1",
+   "score": 74
+  },
+  {
+   "student": "KI-10",
+   "module": "KIP-M2",
+   "score": 82
+  },
+  {
+   "student": "KI-10",
+   "module": "KIP-M3",
+   "score": 79
+  },
+  {
+   "student": "KI-10",
+   "module": "KIP-M4",
+   "score": 75
+  },
+  {
+   "student": "KI-10",
+   "module": "KIP-M5",
+   "score": 91
+  },
+  {
+   "student": "KI-11",
+   "module": "KIP-M1",
+   "score": 72
+  },
+  {
+   "student": "KI-11",
+   "module": "KIP-M2",
+   "score": 64
+  },
+  {
+   "student": "KI-11",
+   "module": "KIP-M3",
+   "score": 53
+  },
+  {
+   "student": "KI-11",
+   "module": "KIP-M4",
+   "score": 52
+  },
+  {
+   "student": "KI-11",
+   "module": "KIP-M5",
+   "score": 87
+  },
+  {
+   "student": "KI-12",
+   "module": "KIP-M1",
+   "score": 73
+  },
+  {
+   "student": "KI-12",
+   "module": "KIP-M2",
+   "score": 71
+  },
+  {
+   "student": "KI-12",
+   "module": "KIP-M3",
+   "score": 71
+  },
+  {
+   "student": "KI-12",
+   "module": "KIP-M4",
+   "score": 76
+  },
+  {
+   "student": "KI-12",
+   "module": "KIP-M5",
+   "score": 100
+  },
+  {
+   "student": "KI-13",
+   "module": "KIP-M1",
+   "score": 74
+  },
+  {
+   "student": "KI-13",
+   "module": "KIP-M2",
+   "score": 87
+  },
+  {
+   "student": "KI-13",
+   "module": "KIP-M3",
+   "score": 41
+  },
+  {
+   "student": "KI-13",
+   "module": "KIP-M4",
+   "score": 84
+  },
+  {
+   "student": "KI-13",
+   "module": "KIP-M5",
+   "score": 81
+  },
+  {
+   "student": "KI-14",
+   "module": "KIP-M1",
+   "score": 81
+  },
+  {
+   "student": "KI-14",
+   "module": "KIP-M2",
+   "score": 67
+  },
+  {
+   "student": "KI-14",
+   "module": "KIP-M3",
+   "score": 58
+  },
+  {
+   "student": "KI-14",
+   "module": "KIP-M4",
+   "score": 52
+  },
+  {
+   "student": "KI-14",
+   "module": "KIP-M5",
+   "score": 80
+  },
+  {
+   "student": "KI-15",
+   "module": "KIP-M1",
+   "score": 85
+  },
+  {
+   "student": "KI-15",
+   "module": "KIP-M2",
+   "score": 100
+  },
+  {
+   "student": "KI-15",
+   "module": "KIP-M3",
+   "score": 57
+  },
+  {
+   "student": "KI-15",
+   "module": "KIP-M4",
+   "score": 70
+  },
+  {
+   "student": "KI-15",
+   "module": "KIP-M5",
+   "score": 89
+  },
+  {
+   "student": "KI-16",
+   "module": "KIP-M1",
+   "score": 80
+  },
+  {
+   "student": "KI-16",
+   "module": "KIP-M2",
+   "score": 77
+  },
+  {
+   "student": "KI-16",
+   "module": "KIP-M3",
+   "score": 50
+  },
+  {
+   "student": "KI-16",
+   "module": "KIP-M4",
+   "score": 79
+  },
+  {
+   "student": "KI-16",
+   "module": "KIP-M5",
+   "score": 88
+  },
+  {
+   "student": "KI-17",
+   "module": "KIP-M1",
+   "score": 55
+  },
+  {
+   "student": "KI-17",
+   "module": "KIP-M2",
+   "score": 69
+  },
+  {
+   "student": "KI-17",
+   "module": "KIP-M3",
+   "score": 63
+  },
+  {
+   "student": "KI-17",
+   "module": "KIP-M4",
+   "score": 69
+  },
+  {
+   "student": "KI-17",
+   "module": "KIP-M5",
+   "score": 84
+  },
+  {
+   "student": "KI-18",
+   "module": "KIP-M1",
+   "score": 66
+  },
+  {
+   "student": "KI-18",
+   "module": "KIP-M2",
+   "score": 72
+  },
+  {
+   "student": "KI-18",
+   "module": "KIP-M3",
+   "score": 79
+  },
+  {
+   "student": "KI-18",
+   "module": "KIP-M4",
+   "score": 78
+  },
+  {
+   "student": "KI-18",
+   "module": "KIP-M5",
+   "score": 90
+  },
+  {
+   "student": "KI-19",
+   "module": "KIP-M1",
+   "score": 97
+  },
+  {
+   "student": "KI-19",
+   "module": "KIP-M2",
+   "score": 68
+  },
+  {
+   "student": "KI-19",
+   "module": "KIP-M3",
+   "score": 61
+  },
+  {
+   "student": "KI-19",
+   "module": "KIP-M4",
+   "score": 82
+  },
+  {
+   "student": "KI-19",
+   "module": "KIP-M5",
+   "score": 92
+  },
+  {
+   "student": "KI-20",
+   "module": "KIP-M1",
+   "score": 97
+  },
+  {
+   "student": "KI-20",
+   "module": "KIP-M2",
+   "score": 70
+  },
+  {
+   "student": "KI-20",
+   "module": "KIP-M3",
+   "score": 78
+  },
+  {
+   "student": "KI-20",
+   "module": "KIP-M4",
+   "score": 66
+  },
+  {
+   "student": "KI-20",
+   "module": "KIP-M5",
+   "score": 84
+  },
+  {
+   "student": "KI-21",
+   "module": "KIP-M1",
+   "score": 64
+  },
+  {
+   "student": "KI-21",
+   "module": "KIP-M2",
+   "score": 70
+  },
+  {
+   "student": "KI-21",
+   "module": "KIP-M3",
+   "score": 62
+  },
+  {
+   "student": "KI-21",
+   "module": "KIP-M4",
+   "score": 70
+  },
+  {
+   "student": "KI-21",
+   "module": "KIP-M5",
+   "score": 85
+  },
+  {
+   "student": "KI-22",
+   "module": "KIP-M1",
+   "score": 81
+  },
+  {
+   "student": "KI-22",
+   "module": "KIP-M2",
+   "score": 88
+  },
+  {
+   "student": "KI-22",
+   "module": "KIP-M3",
+   "score": 46
+  },
+  {
+   "student": "KI-22",
+   "module": "KIP-M4",
+   "score": 69
+  },
+  {
+   "student": "KI-22",
+   "module": "KIP-M5",
+   "score": 88
+  },
+  {
+   "student": "KI-23",
+   "module": "KIP-M1",
+   "score": 83
+  },
+  {
+   "student": "KI-23",
+   "module": "KIP-M2",
+   "score": 73
+  },
+  {
+   "student": "KI-23",
+   "module": "KIP-M3",
+   "score": 57
+  },
+  {
+   "student": "KI-23",
+   "module": "KIP-M4",
+   "score": 70
+  },
+  {
+   "student": "KI-23",
+   "module": "KIP-M5",
+   "score": 87
+  },
+  {
+   "student": "KI-24",
+   "module": "KIP-M1",
+   "score": 64
+  },
+  {
+   "student": "KI-24",
+   "module": "KIP-M2",
+   "score": 62
+  },
+  {
+   "student": "KI-24",
+   "module": "KIP-M3",
+   "score": 64
+  },
+  {
+   "student": "KI-24",
+   "module": "KIP-M4",
+   "score": 68
+  },
+  {
+   "student": "KI-24",
+   "module": "KIP-M5",
+   "score": 98
+  },
+  {
+   "student": "EL-01",
+   "module": "EL-M1",
+   "score": 76
+  },
+  {
+   "student": "EL-01",
+   "module": "EL-M2",
+   "score": 82
+  },
+  {
+   "student": "EL-01",
+   "module": "EL-M3",
+   "score": 83
+  },
+  {
+   "student": "EL-02",
+   "module": "EL-M1",
+   "score": 66
+  },
+  {
+   "student": "EL-02",
+   "module": "EL-M2",
+   "score": 85
+  },
+  {
+   "student": "EL-02",
+   "module": "EL-M3",
+   "score": 84
+  },
+  {
+   "student": "EL-03",
+   "module": "EL-M1",
+   "score": 68
+  },
+  {
+   "student": "EL-03",
+   "module": "EL-M2",
+   "score": 68
+  },
+  {
+   "student": "EL-03",
+   "module": "EL-M3",
+   "score": 85
+  },
+  {
+   "student": "EL-04",
+   "module": "EL-M1",
+   "score": 82
+  },
+  {
+   "student": "EL-04",
+   "module": "EL-M2",
+   "score": 70
+  },
+  {
+   "student": "EL-04",
+   "module": "EL-M3",
+   "score": 89
+  },
+  {
+   "student": "EL-05",
+   "module": "EL-M1",
+   "score": 68
+  },
+  {
+   "student": "EL-05",
+   "module": "EL-M2",
+   "score": 63
+  },
+  {
+   "student": "EL-05",
+   "module": "EL-M3",
+   "score": 95
+  },
+  {
+   "student": "EL-06",
+   "module": "EL-M1",
+   "score": 62
+  },
+  {
+   "student": "EL-06",
+   "module": "EL-M2",
+   "score": 70
+  },
+  {
+   "student": "EL-06",
+   "module": "EL-M3",
+   "score": 94
+  },
+  {
+   "student": "EL-07",
+   "module": "EL-M1",
+   "score": 89
+  },
+  {
+   "student": "EL-07",
+   "module": "EL-M2",
+   "score": 88
+  },
+  {
+   "student": "EL-07",
+   "module": "EL-M3",
+   "score": 77
+  },
+  {
+   "student": "EL-08",
+   "module": "EL-M1",
+   "score": 68
+  },
+  {
+   "student": "EL-08",
+   "module": "EL-M2",
+   "score": 72
+  },
+  {
+   "student": "EL-08",
+   "module": "EL-M3",
+   "score": 80
+  },
+  {
+   "student": "EL-09",
+   "module": "EL-M1",
+   "score": 63
+  },
+  {
+   "student": "EL-09",
+   "module": "EL-M2",
+   "score": 74
+  },
+  {
+   "student": "EL-09",
+   "module": "EL-M3",
+   "score": 73
+  },
+  {
+   "student": "EL-10",
+   "module": "EL-M1",
+   "score": 76
+  },
+  {
+   "student": "EL-10",
+   "module": "EL-M2",
+   "score": 74
+  },
+  {
+   "student": "EL-10",
+   "module": "EL-M3",
+   "score": 84
+  },
+  {
+   "student": "EL-11",
+   "module": "EL-M1",
+   "score": 62
+  },
+  {
+   "student": "EL-11",
+   "module": "EL-M2",
+   "score": 88
+  },
+  {
+   "student": "EL-11",
+   "module": "EL-M3",
+   "score": 84
+  },
+  {
+   "student": "EL-12",
+   "module": "EL-M1",
+   "score": 79
+  },
+  {
+   "student": "EL-12",
+   "module": "EL-M2",
+   "score": 61
+  },
+  {
+   "student": "EL-12",
+   "module": "EL-M3",
+   "score": 87
+  },
+  {
+   "student": "EL-13",
+   "module": "EL-M1",
+   "score": 83
+  },
+  {
+   "student": "EL-13",
+   "module": "EL-M2",
+   "score": 63
+  },
+  {
+   "student": "EL-13",
+   "module": "EL-M3",
+   "score": 90
+  },
+  {
+   "student": "EL-14",
+   "module": "EL-M1",
+   "score": 63
+  },
+  {
+   "student": "EL-14",
+   "module": "EL-M2",
+   "score": 90
+  },
+  {
+   "student": "EL-14",
+   "module": "EL-M3",
+   "score": 84
+  },
+  {
+   "student": "EL-15",
+   "module": "EL-M1",
+   "score": 90
+  },
+  {
+   "student": "EL-15",
+   "module": "EL-M2",
+   "score": 59
+  },
+  {
+   "student": "EL-15",
+   "module": "EL-M3",
+   "score": 88
+  },
+  {
+   "student": "EL-16",
+   "module": "EL-M1",
+   "score": 83
+  },
+  {
+   "student": "EL-16",
+   "module": "EL-M2",
+   "score": 66
+  },
+  {
+   "student": "EL-16",
+   "module": "EL-M3",
+   "score": 85
+  },
+  {
+   "student": "EL-17",
+   "module": "EL-M1",
+   "score": 81
+  },
+  {
+   "student": "EL-17",
+   "module": "EL-M2",
+   "score": 68
+  },
+  {
+   "student": "EL-17",
+   "module": "EL-M3",
+   "score": 86
+  },
+  {
+   "student": "EL-18",
+   "module": "EL-M1",
+   "score": 62
+  },
+  {
+   "student": "EL-18",
+   "module": "EL-M2",
+   "score": 100
+  },
+  {
+   "student": "EL-18",
+   "module": "EL-M3",
+   "score": 78
+  },
+  {
+   "student": "EL-19",
+   "module": "EL-M1",
+   "score": 72
+  },
+  {
+   "student": "EL-19",
+   "module": "EL-M2",
+   "score": 63
+  },
+  {
+   "student": "EL-19",
+   "module": "EL-M3",
+   "score": 79
+  },
+  {
+   "student": "EL-20",
+   "module": "EL-M1",
+   "score": 98
+  },
+  {
+   "student": "EL-20",
+   "module": "EL-M2",
+   "score": 51
+  },
+  {
+   "student": "EL-20",
+   "module": "EL-M3",
+   "score": 81
+  }
+ ]
+}
