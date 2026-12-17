@@ -177,6 +177,7 @@ def main(project: Path) -> None:
             "variants": variants[:12], "highlight": [p for rule in s["match"] for p in rule], "coverage": {"status": status, "covered_by": cov, "related": rel},
             "demand": demand, "priority": priority, "target_module": target,
             "proposal": prop if status != "covered" else None,
+            "rules": {"cover": s.get("cover", []), "related": s.get("related", [])},
         })
 
     for sp in {s["specialty"] for s in out_skills}:

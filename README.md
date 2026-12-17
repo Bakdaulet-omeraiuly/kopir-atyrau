@@ -44,3 +44,32 @@ cd site && python3 -m http.server 8765           # http://127.0.0.1:8765
 https://kopir-atyrau.vercel.app — `site/` папкасынан `vercel deploy --prod` арқылы жарияланады.
 
 Дизайн: Cormorant Garamond + Inter Tight (OFL, `site/fonts`), GSAP + ScrollTrigger + Lenis (`site/vendor`). Суреттер Wikimedia Commons-тан алынған; авторлары мен лицензиялары `site/img/CREDITS.md` файлында және сайттың төменгі колонтитулында көрсетілген.
+
+## Methodologist tools (December 2026)
+
+- **Five oil specialties:** 07140100 KIPiA, 07130100 electrical equipment, 07240900 field production, 07110500 refining, 07240700 drilling.
+  - Specialty is assigned from the Enbek.kz breadcrumb profession (`data/specialties.json`).
+  - Synthetic demo postings are used only while a specialty has fewer than 20 real postings (`SYNTH_CUTOFF`).
+- **Modules:**
+  - KIPiA and refining come from the real registered programs of the Shymkent Polytechnic College; electrical equipment from the Sarkand Polytechnic College.
+  - These were extracted with `scripts/extract_op.py` and assembled with `scripts/make_modules.py`.
+  - The modules of Atyrau colleges are registered (`raw/registry`) but not published.
+  - Production and drilling use labelled teaching examples (`data/modules_synthetic.json`).
+- **Engine:** `site/engine.js` ports the rules of `scripts/build.py` to the browser.
+  - `node tests/parity.js` checks every rule decision against Python; the result must be 0 mismatches.
+  - `node tests/parsers.js` checks the CSV and registry-text parsers.
+- **Workspace (`#/work`):**
+  - Upload your own program: CSV `module_id, module_name, hours, outcome_id, outcome_text`, or text pasted from a registry PDF.
+  - Run what-if scenarios: add or remove outcomes and move hours within a fixed budget.
+  - See demand-weighted coverage before and after the change.
+  - Save scenarios A/B and compare them.
+  - Export to Word or Markdown for the Industrial council.
+- **Assistant (`#/assistant`):** four steps, ending in a report adapted to the college's equipment, practice base, teacher internships and hours reserve.
+  - `site/api/assistant.js` is a Vercel function that writes AI text and answers questions.
+  - It reads `OPENAI_API_KEY` (and optionally `OPENAI_MODEL`, default `gpt-6.1-terra`) from Vercel environment variables.
+  - Without a key, the page shows the rule-engine report only. All numbers come from the engine.
+- **Statistics:**
+  - Region comparison and the Atyrau 2020–2025 graduate trend (`scripts/build_stats.py`, stat.gov.kz).
+  - Registry colleges per specialty and vacancy statistics.
+  - A worked trace of one vacancy line on the method page.
+  - Foreign standards counted in vacancy text (reference only).

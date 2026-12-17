@@ -304,6 +304,8 @@
     return lines.join("\n");
   }
 
+  Object.assign(T.kk, { nav_work: "Жұмыс үстелі", nav_assist: "Көмекші" });
+  Object.assign(T.ru, { nav_work: "Рабочий стол", nav_assist: "Помощник" });
   /* ---------- i18n additions for the Nova layout ---------- */
   Object.assign(T.kk, {
     ab_tag: "Не көрсетеді",
@@ -740,13 +742,15 @@
     else if (route === "modules") html = viewModules();
     else if (route === "graduates") html = viewGraduates();
     else if (route === "method") html = viewMethod();
+    else if (window.KopirViews && window.KopirViews[route]) html = window.KopirViews[route](parts);
     else html = viewOverview();
     main.innerHTML = html + footer();
     document.querySelectorAll("[data-route]").forEach((a) => {
-      if (a.dataset.route === route || (!["skills", "modules", "graduates", "method"].includes(route) && a.dataset.route === "overview")) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+      if (a.dataset.route === route || (!["skills", "modules", "graduates", "method", ...Object.keys(window.KopirViews || {})].includes(route) && a.dataset.route === "overview")) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
     const h1 = $("h1", main);
     document.title = (h1 ? h1.textContent.trim() + " — " : "") + "Көпір";
+    if (window.KopirAfter) window.KopirAfter(route, parts);
     if (window.Motion) { window.Motion.closeMenu(); window.Motion.page(); }
   }
 
@@ -778,6 +782,7 @@
   });
   window.addEventListener("hashchange", () => { render(); main.focus({ preventScroll: true }); });
 
+  window.Kopir = { D, state, t, L, esc, fmt, fmtP, pct, IC, spec, skills, modules, moduleById, vacById, mc, oc, st, kv, rsHero, two, hrs, download, toast, render, specLabel, SN, quoteOf, img, credit, PH, T };
   if (window.Motion) window.Motion.boot();
   applyStatic();
   render();
