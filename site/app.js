@@ -217,6 +217,8 @@
   const skills = () => D.skills.filter((s) => s.specialty === state.spec).sort((a, b) => a.rank - b.rank);
   const modules = () => D.modules.filter((m) => m.specialty === state.spec);
   const moduleById = (id) => D.modules.find((m) => m.id === id);
+  const mc = (m) => (m ? m.code || m.id : "");
+  const oc = (o) => (o ? o.code || o.id : "");
   const vacById = (id) => D.vacancies.find((v) => v.id === id);
   const fmtDate = (iso) => { const [y, m, d] = iso.split("-"); return `${d}.${m}.${y}`; };
 
@@ -294,8 +296,8 @@
       `- ${t("d_vacancies")}: ${s.vacancies.length}`, `- ${t("d_reviews")}: ${s.n_reviews}`, `- ${t("col_status")}: ${t("st_" + s.coverage.status)}`, "",
       `### ${t("ev_title")}`];
     s.mentions.filter((x) => !x.duplicate).forEach((x) => { const v = vacById(x.vacancy); lines.push(`> ${x.text}`, `> — ${x.employer}, «${v.title}», ${v.url || t("demo_vac")}`, ""); });
-    lines.push(`### ${t("prop_module")}: ${m ? `${m.id} ${L(m.name)}` : t("prop_general")}`, "");
-    if (m) { lines.push(`**${t("before")}:**`); m.outcomes.forEach((o) => lines.push(`- ${o.id}: ${L(o)}`)); lines.push(""); }
+    lines.push(`### ${t("prop_module")}: ${m ? `${mc(m)} ${L(m.name)}` : t("prop_general")}`, "");
+    if (m) { lines.push(`**${t("before")}:**`); m.outcomes.forEach((o) => lines.push(`- ${oc(o)}: ${L(o)}`)); lines.push(""); }
     lines.push(`**${t("new_outcome")}:** ${L(p.outcome)}`, "", t("hours", { t: p.hours.theory, p: p.hours.practice }), "",
       `**${t("topics")}:**`, ...L(p.topics).map((x) => `- ${x}`), "", `### ${t("lab_title")}`, L(p.lab_task), "",
       `**${t("criteria")}:**`, ...L(p.criteria).map((x) => `- [ ] ${x}`), "");
@@ -373,7 +375,7 @@
     const synth = s.n_employers - s.n_employers_real;
     return `<span class="dots" aria-label="${esc(t("d_employers"))}: ${s.n_employers}, ${esc(t("real_of", { n: s.n_employers_real }))}">${'<i class="dot"></i>'.repeat(s.n_employers_real)}${'<i class="dot dot--s"></i>'.repeat(synth)}<span class="dots__n">${s.n_employers}</span></span>`;
   };
-  const specShort = (id) => id === "kipia" ? "КИПиА" : (state.lang === "kk" ? "Электр жабдықтары" : "Электрооборудование");
+  const specShort = (id) => { const s = D.specialties.find((x) => x.id === id); return s ? L(s.short || s.name) : id; };
   const specLabel = () => `${esc(spec().code)} ${esc(specShort(spec().id))}`;
 
   function ixList(list) {
@@ -414,6 +416,7 @@
     const all = vacs(), uniq = uniqVacs(), sk = skills();
     const emps = new Set(uniq.map((v) => v.employer)), empsReal = new Set(uniq.filter((v) => v.provenance === "real").map((v) => v.employer));
     const gapsList = sk.filter((s) => s.coverage.status !== "covered").slice(0, 3);
+    const ctaHref = gapsList.length ? `#/skills/${gapsList[0].id}` : "#/skills";
     const nGap = sk.filter((s) => s.coverage.status === "gap").length, nPart = sk.filter((s) => s.coverage.status === "partial").length;
     const targets = {};
     sk.filter((s) => s.target_module && s.coverage.status !== "covered").forEach((s) => { (targets[s.target_module] = targets[s.target_module] || []).push(s); });
@@ -434,7 +437,7 @@
       </div>
       <div class="hero-frame on-dark">
         <div class="hn-statement"><p class="eyebrow">${esc(t("region"))}<em>/</em>${specLabel()}</p><h1>${t("hero_title")}</h1><p>${t("hero_lead")}</p></div>
-        <div class="hn-pill"><a class="btn btn-light" href="#/skills/${gapsList[0].id}" data-cursor="open">${t("hero_cta")} ${IC.arrow}</a>
+        <div class="hn-pill"><a class="btn btn-light" href="${ctaHref}" data-cursor="open">${t("hero_cta")} ${IC.arrow}</a>
           <a class="btn btn-ghost" href="#/graduates">${t("nav_graduates")}</a></div>
       </div>
     </section>
@@ -451,7 +454,7 @@
       </dl>
     </section>
 
-    <section class="film" data-dark aria-label="${esc(t("gaps_title"))}">
+    ${gapsList.length ? `    <section class="film" data-dark aria-label="${esc(t("gaps_title"))}">
       <div class="fl-stage on-dark">
         ${gapsList.map((s, i) => `<div class="fl-shot ${i === 0 ? "is-on" : ""}">${img(filmPh[i])}</div>`).join("")}
         <span class="fl-shade"></span>
@@ -467,7 +470,7 @@
         </article>`; }).join("")}</div>
         <div class="fl-bar" aria-hidden="true"><i></i></div>
       </div>
-    </section>
+    </section>` : ""}
 
     <section class="sec">
       <header class="sec-head"><p class="eyebrow line">${t("k_all")}</p>
@@ -479,7 +482,7 @@
     ${multi ? `<section class="band" data-dark>
       <figure class="band-shot">${img("jack")}</figure>
       <div class="band-grid on-dark">
-        <div class="band-code line">${esc(multi[0])}</div>
+        <div class="band-code line">${esc(mc(moduleById(multi[0])))}</div>
         <div><p class="eyebrow line">${t("k_do")}</p>
           <h2 class="display line">${esc(t("act_title", { n: multi[1].length, m: L(moduleById(multi[0]).name) }))}</h2>
           <ul class="line">${multi[1].map((s) => `<li>${esc(SN(s))}</li>`).join("")}</ul>
@@ -498,7 +501,7 @@
     <section class="cta2">
       <h2 class="display c2-title line">${t("cta_t")}</h2>
       <p class="c2-lede line">${t("cta_l")}</p>
-      <div class="btn-row line" style="justify-content:center"><a class="btn" href="#/skills/${gapsList[0].id}" data-cursor="open">${t("hero_cta")} ${IC.arrow}</a><a class="btn btn-ghost" href="#/modules">${t("nav_modules")}</a></div>
+      <div class="btn-row line" style="justify-content:center"><a class="btn" href="${ctaHref}" data-cursor="open">${t("hero_cta")} ${IC.arrow}</a><a class="btn btn-ghost" href="#/modules">${t("nav_modules")}</a></div>
       <figure class="c2-shot">${img("bridge", 'data-par="6"')}${credit("bridge")}</figure>
     </section>`;
   }
@@ -507,7 +510,7 @@
   function viewSkills() {
     const sk = skills();
     const nGap = sk.filter((s) => s.coverage.status === "gap").length, nPart = sk.filter((s) => s.coverage.status === "partial").length;
-    return rsHero({ ph: state.spec === "electro" ? "city" : "jack", eyebrow: `${esc(t("region"))}<em>/</em>${specLabel()}`, lede: esc(t("sk_lead_short")), title: esc(t("sk_title")),
+    return rsHero({ ph: spec().photo || "jack", eyebrow: `${esc(t("region"))}<em>/</em>${specLabel()}`, lede: esc(t("sk_lead_short")), title: esc(t("sk_title")),
       meta: kv(sk.length, t("skills_n")) + kv(nGap, t("st_gap")) + kv(nPart, t("st_partial")) }) +
       `<section class="sec"><div class="sec-body" style="padding-top:clamp(70px,11vh,130px)">${ixList(sk)}</div></section>`;
   }
@@ -523,7 +526,9 @@
     const f = D.method.gap_factor[s.coverage.status];
     const p = s.proposal, mod = p && p.module_hint ? moduleById(p.module_hint) : null;
     const relIds = new Set(s.coverage.related.map((r) => r.outcome)), covIds = new Set(s.coverage.covered_by.map((r) => r.outcome));
-    const outcomeText = (oid) => { for (const m of D.modules) { const o = m.outcomes.find((x) => x.id === oid); if (o) return L(o); } return ""; };
+    const outcomeOf = (oid) => { for (const m of D.modules) { const o = m.outcomes.find((x) => x.id === oid); if (o) return { m, o }; } return null; };
+    const outcomeText = (oid) => { const r = outcomeOf(oid); return r ? L(r.o) : ""; };
+    const outcomeCode = (oid) => { const r = outcomeOf(oid); return r ? `${mc(r.m)} · ${oc(r.o)}` : oid; };
     const realV = s.vacancies.filter((v) => vacById(v).provenance === "real").length;
     const evEntries = Object.entries(byVac).sort((x, y) => (vacById(x[0]).provenance === "real" ? 0 : 1) - (vacById(y[0]).provenance === "real" ? 0 : 1));
     const ph = phOf(s.id), q = quoteOf(s);
@@ -551,8 +556,8 @@
         </div>
         <aside class="side">
           <div class="line"><p class="eyebrow">${t("k_prog")}</p><h3>${t("cov_title")}</h3>
-            ${s.coverage.covered_by.length ? `<p class="small muted">${t("cov_covered")}</p><ul class="outs">${[...covIds].map((o) => `<li><code>${esc(o)}</code><span>${esc(outcomeText(o))}</span></li>`).join("")}</ul>` : ""}
-            ${!s.coverage.covered_by.length && s.coverage.related.length ? `<p class="small muted">${t("cov_related")}</p><ul class="outs">${[...relIds].map((o) => `<li class="is-rel"><code>${esc(o)}</code><span>${esc(outcomeText(o))}</span></li>`).join("")}</ul>` : ""}
+            ${s.coverage.covered_by.length ? `<p class="small muted">${t("cov_covered")}</p><ul class="outs">${[...covIds].map((o) => `<li><code>${esc(outcomeCode(o))}</code><span>${esc(outcomeText(o))}</span></li>`).join("")}</ul>` : ""}
+            ${!s.coverage.covered_by.length && s.coverage.related.length ? `<p class="small muted">${t("cov_related")}</p><ul class="outs">${[...relIds].map((o) => `<li class="is-rel"><code>${esc(outcomeCode(o))}</code><span>${esc(outcomeText(o))}</span></li>`).join("")}</ul>` : ""}
             ${s.coverage.status === "gap" && !s.coverage.related.length ? `<p class="small">${t("cov_gap")}</p>` : ""}</div>
           <div class="line"><h3>${t("merged_title")}</h3><p class="small muted">${t("merged_terms")}</p>
             <div class="terms">${s.terms.map((x) => `<span class="term">${esc(x)}</span>`).join("")}</div></div>
@@ -563,9 +568,9 @@
       ${!p ? `<section class="rs-say"><p class="eyebrow">${t("k_do")}</p><p class="lede">${t("no_prop")}</p></section>` : `
       <section class="sec sec--white"><div class="ba">
         <div class="ba-head"><div><p class="eyebrow line">${t("k_do")}</p><h2 class="display line">${t("prop_title")}</h2></div>
-          <p class="line" style="margin:0"><strong>${mod ? `${esc(mod.id)} «${esc(L(mod.name))}»` : t("prop_general")}</strong>${mod ? ` · ${mod.hours} ${hrs()}` : ""} · ${esc(t("hours", { t: p.hours.theory, p: p.hours.practice }))}</p></div>
-        <div class="before line"><h3>${t("before")}</h3><ul class="outs">${mod ? mod.outcomes.map((o) => `<li class="${relIds.has(o.id) ? "is-rel" : ""}"><code>${o.id}</code><span>${esc(L(o))}</span></li>`).join("") : "<li><code>—</code><span>—</span></li>"}</ul></div>
-        <div class="after line"><h3>${t("after")}</h3><ul class="outs">${mod ? mod.outcomes.map((o) => `<li><code>${o.id}</code><span>${esc(L(o))}</span></li>`).join("") : ""}
+          <p class="line" style="margin:0"><strong>${mod ? `${esc(mc(mod))} «${esc(L(mod.name))}»` : t("prop_general")}</strong>${mod ? ` · ${mod.hours} ${hrs()}` : ""} · ${esc(t("hours", { t: p.hours.theory, p: p.hours.practice }))}</p></div>
+        <div class="before line"><h3>${t("before")}</h3><ul class="outs">${mod ? mod.outcomes.map((o) => `<li class="${relIds.has(o.id) ? "is-rel" : ""}"><code>${oc(o)}</code><span>${esc(L(o))}</span></li>`).join("") : "<li><code>—</code><span>—</span></li>"}</ul></div>
+        <div class="after line"><h3>${t("after")}</h3><ul class="outs">${mod ? mod.outcomes.map((o) => `<li><code>${oc(o)}</code><span>${esc(L(o))}</span></li>`).join("") : ""}
           <li class="is-new"><code>${t("new_outcome")}</code><span>${esc(L(p.outcome))}</span></li></ul></div>
       </div></section>
 
@@ -580,7 +585,7 @@
         <div class="rs-specs-l"><p class="eyebrow line">${t("file_t")}</p>
           <div class="btn-row no-print line"><button type="button" class="btn" data-act="md" data-id="${s.id}">${IC.download}${t("download_md")}</button>
             <button type="button" class="btn btn-ghost" data-act="print">${IC.print}${t("print")}</button></div></div>
-        <dl class="rs-table">${[[t("prop_module"), mod ? mod.id : "—"], [t("col_status"), t("st_" + s.coverage.status)], [t("d_employers"), s.n_employers], [t("real_of", { n: "" }).replace(/[:\s]+$/, ""), s.n_employers_real], [t("d_vacancies"), s.vacancies.length], [t("d_reviews"), s.n_reviews], [t("col_prio"), fmtP(s.priority)], [t("hours", { t: "", p: "" }).split(":")[0], `${p.hours.theory} + ${p.hours.practice}`]]
+        <dl class="rs-table">${[[t("prop_module"), mod ? mc(mod) : "—"], [t("col_status"), t("st_" + s.coverage.status)], [t("d_employers"), s.n_employers], [t("real_of", { n: "" }).replace(/[:\s]+$/, ""), s.n_employers_real], [t("d_vacancies"), s.vacancies.length], [t("d_reviews"), s.n_reviews], [t("col_prio"), fmtP(s.priority)], [t("hours", { t: "", p: "" }).split(":")[0], `${p.hours.theory} + ${p.hours.practice}`]]
           .map(([a, b]) => `<div class="rs-row line"><dt>${esc(a)}</dt><dd class="num">${esc(b)}</dd></div>`).join("")}</dl>
       </section>`}
 
@@ -602,10 +607,10 @@
         <p class="lede line">${t("mod_lead")}</p><p class="note line">${esc(L(spec().college_note))}</p></header>
       <section class="sec-body">${modules().map((m) => { const props = sk.filter((s) => s.target_module === m.id); const sc = ms[m.id];
         return `<section class="mod" aria-labelledby="m-${m.id}">
-          <div class="line"><div class="mod-id">${m.id}</div><div class="mod-name" id="m-${m.id}">${esc(L(m.name))}</div><div class="small muted">${m.hours} ${hrs()}</div>
+          <div class="line"><div class="mod-id">${esc(mc(m))}</div><div class="mod-name" id="m-${m.id}">${esc(L(m.name))}</div><div class="small muted">${m.hours} ${hrs()}</div>
             ${sc ? `<div class="score"><div class="score-track" role="img" aria-label="${t("mod_avg")}: ${sc.avg}"><div class="score-fill ${sc.avg < 70 ? "is-low" : ""}" style="width:${sc.avg}%" data-grow></div></div>
               <div class="score-txt"><span>${t("mod_avg")} <b class="num">${sc.avg}</b></span><span>${t("mod_low")}: ${sc.low}/${sc.n}</span></div></div>` : ""}</div>
-          <div class="line"><h3>${t("before")}</h3><ul class="outs">${m.outcomes.map((o) => `<li><code>${o.id}</code><span>${esc(L(o))}</span></li>`).join("")}</ul></div>
+          <div class="line"><h3>${t("before")}</h3><ul class="outs">${m.outcomes.map((o) => `<li><code>${oc(o)}</code><span>${esc(L(o))}</span></li>`).join("")}</ul></div>
           <div class="line"><h3>${t("mod_props")}</h3>
             ${props.length ? props.map((s) => `<div class="prop">${st(s.coverage.status)}<a href="#/skills/${s.id}" data-cursor="open">${esc(SN(s))}</a><p>${esc(L(s.proposal.outcome))}</p></div>`).join("") : `<p class="muted small">${t("mod_none")}</p>`}</div>
         </section>`; }).join("")}</section>`;
@@ -668,9 +673,9 @@
       <section class="sec">
         <header class="sec-head"><p class="eyebrow line">${t("k_grades")}</p><h2 class="display sec-title" style="font-size:clamp(36px,4vw,64px)"><span class="ln"><i>${t("gpa_title")}</i></span></h2>
           <p class="sec-note line">${t("gpa_lead")} ${src}</p></header>
-        <div class="sec-body"><div class="bars">${mods.map(({ m, s }) => `<div class="barrow line"><span class="lbl"><b>${esc(m.id)}</b>${esc(L(m.name))}${targeted.has(m.id) ? `<br>${st("gap").replace(esc(t("st_gap")), esc(t("has_gap")))}` : ""}</span>
-          <div class="track" role="img" aria-label="${esc(m.id)}: ${s.avg}"><div class="fill ${s.avg < 70 ? "is-low" : ""}" style="width:${s.avg}%" data-grow></div><div class="thr"></div></div><span class="v num">${s.avg}</span></div>`).join("")}</div>
-          ${weakest && targeted.has(weakest.m.id) ? `<div class="signal line"><div class="id">${esc(weakest.m.id)}</div><p>${esc(t("gpa_signal", { m: L(weakest.m.name), g: weakest.s.avg }))}</p></div>` : ""}</div>
+        <div class="sec-body"><div class="bars">${mods.map(({ m, s }) => `<div class="barrow line"><span class="lbl"><b>${esc(mc(m))}</b>${esc(L(m.name))}${targeted.has(m.id) ? `<br>${st("gap").replace(esc(t("st_gap")), esc(t("has_gap")))}` : ""}</span>
+          <div class="track" role="img" aria-label="${esc(mc(m))}: ${s.avg}"><div class="fill ${s.avg < 70 ? "is-low" : ""}" style="width:${s.avg}%" data-grow></div><div class="thr"></div></div><span class="v num">${s.avg}</span></div>`).join("")}</div>
+          ${weakest && targeted.has(weakest.m.id) ? `<div class="signal line"><div class="id">${esc(mc(weakest.m))}</div><p>${esc(t("gpa_signal", { m: L(weakest.m.name), g: weakest.s.avg }))}</p></div>` : ""}</div>
       </section>
 
       <section class="sec sec--white no-print"><div class="sec-body" style="padding-top:clamp(80px,12vh,140px);max-width:980px;margin-left:0">

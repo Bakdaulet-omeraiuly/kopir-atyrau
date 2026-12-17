@@ -5,3 +5,4 @@ site/.vercel/
 raw/**/*.html
 raw/**/*.pdf
 __pycache__/
+raw/**/*.txt

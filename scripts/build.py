@@ -15,6 +15,7 @@ PII = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+|\+?\d[\d ()-]{8,}\d")
 GAP_FACTOR = {"gap": 1.0, "partial": 0.6, "covered": 0.1}
 MENTOR_WEIGHT = 0.5
 DUP_THRESHOLD = 0.8
+SYNTH_CUTOFF = 20
 
 
 def rx(p: str) -> re.Pattern:
@@ -51,10 +52,15 @@ def main(project: Path) -> None:
     raw = json.loads((project / "raw/enbek/vacancies_raw.json").read_text(encoding="utf-8"))
     specs = json.loads((data / "specialties.json").read_text(encoding="utf-8"))
     skills = json.loads((data / "skills.json").read_text(encoding="utf-8"))["skills"]
-    modules = json.loads((data / "modules.json").read_text(encoding="utf-8"))["modules"]
+    mod_doc = json.loads((data / "modules.json").read_text(encoding="utf-8"))
+    modules, programs = mod_doc["modules"], mod_doc.get("programs", [])
     reviews = json.loads((data / "reviews.json").read_text(encoding="utf-8"))["reviews"]
     stats = json.loads((data / "stats.json").read_text(encoding="utf-8"))
     college = json.loads((data / "college_demo.json").read_text(encoding="utf-8"))
+    ext_path = data / "stats_ext.json"
+    stats_ext = json.loads(ext_path.read_text(encoding="utf-8")) if ext_path.exists() else {}
+    for code, row in stats_ext.get("specialty_national", {}).items():
+        stats["specialty_national"].setdefault(code, row)
 
     prof2spec = {p: s["id"] for s in specs for p in s["vacancy_professions"]}
 
@@ -83,10 +89,16 @@ def main(project: Path) -> None:
         for r in json.loads(hh_path.read_text(encoding="utf-8")):
             vacancies.append({**r, "specialty": prof2spec[r["profession"]], "provenance": "real",
                               "lines": [re.sub(r"\s+", " ", l).strip() for l in r["lines"]]})
+    # Synthetic demo postings exist only to reach the case minimum (20-30 postings) for a specialty;
+    # once a specialty has SYNTH_CUTOFF real postings they are dropped from it.
     syn = json.loads((data / "vacancies_synthetic.json").read_text(encoding="utf-8"))["vacancies"]
+    n_real = {sp["id"]: sum(v["specialty"] == sp["id"] for v in vacancies) for sp in specs}
     for r in syn:
+        sp = r.get("specialty", "kipia")
+        if n_real.get(sp, 0) >= SYNTH_CUTOFF:
+            continue
         vacancies.append({**r, "url": None, "collected_at": None, "profession": None, "salary": None,
-                          "specialty": "kipia", "provenance": "synthetic", "source": "demo"})
+                          "specialty": sp, "provenance": "synthetic", "source": "demo"})
 
     # 2. dedup: same employer + near-identical text
     for v in vacancies:
@@ -175,15 +187,15 @@ def main(project: Path) -> None:
     site = {
         "generated": max(v["collected_at"] for v in vacancies if v["collected_at"]),
         "region": {"kk": "Атырау облысы", "ru": "Атырауская область"},
-        "specialties": specs, "modules": modules, "reviews": reviews,
+        "specialties": specs, "modules": modules, "programs": programs, "reviews": reviews, "stats_ext": stats_ext,
         "vacancies": vacancies, "excluded": excluded, "skills": out_skills, "stats": stats, "college_demo": college,
-        "method": {"gap_factor": GAP_FACTOR, "mentor_weight": MENTOR_WEIGHT, "dup_threshold": DUP_THRESHOLD},
+        "method": {"gap_factor": GAP_FACTOR, "mentor_weight": MENTOR_WEIGHT, "dup_threshold": DUP_THRESHOLD, "synth_cutoff": SYNTH_CUTOFF},
     }
     out = project / "site" / "data.js"
     out.parent.mkdir(exist_ok=True)
     out.write_text("window.APP_DATA = " + json.dumps(site, ensure_ascii=False) + ";\n", encoding="utf-8")
 
-    for sp in ("kipia", "electro"):
+    for sp in [x["id"] for x in specs]:
         vs = [v for v in vacancies if v["specialty"] == sp]
         print(f"[{sp}] vacancies={len(vs)} real={sum(v['provenance']=='real' for v in vs)} unique={sum(v['duplicate_of'] is None for v in vs)} "
               f"employers={len({v['employer'] for v in vs})}")

@@ -30,13 +30,13 @@
    "student": "KI-05",
    "specialty": "kipia",
    "year": 2026,
-   "status": "unemployed"
+   "status": "other"
   },
   {
    "student": "KI-06",
    "specialty": "kipia",
    "year": 2026,
-   "status": "study"
+   "status": "specialty"
   },
   {
    "student": "KI-07",
@@ -48,25 +48,25 @@
    "student": "KI-08",
    "specialty": "kipia",
    "year": 2026,
-   "status": "specialty"
+   "status": "study"
   },
   {
    "student": "KI-09",
    "specialty": "kipia",
    "year": 2026,
-   "status": "study"
+   "status": "unemployed"
   },
   {
    "student": "KI-10",
    "specialty": "kipia",
    "year": 2026,
-   "status": "other"
+   "status": "specialty"
   },
   {
    "student": "KI-11",
    "specialty": "kipia",
    "year": 2026,
-   "status": "unemployed"
+   "status": "other"
   },
   {
    "student": "KI-12",
@@ -84,7 +84,7 @@
    "student": "KI-14",
    "specialty": "kipia",
    "year": 2026,
-   "status": "specialty"
+   "status": "study"
   },
   {
    "student": "KI-15",
@@ -108,7 +108,7 @@
    "student": "KI-18",
    "specialty": "kipia",
    "year": 2026,
-   "status": "other"
+   "status": "study"
   },
   {
    "student": "KI-19",
@@ -120,25 +120,25 @@
    "student": "KI-20",
    "specialty": "kipia",
    "year": 2026,
-   "status": "unemployed"
+   "status": "other"
   },
   {
    "student": "KI-21",
    "specialty": "kipia",
    "year": 2026,
-   "status": "study"
+   "status": "specialty"
   },
   {
    "student": "KI-22",
    "specialty": "kipia",
    "year": 2026,
-   "status": "unemployed"
+   "status": "specialty"
   },
   {
    "student": "KI-23",
    "specialty": "kipia",
    "year": 2026,
-   "status": "unemployed"
+   "status": "specialty"
   },
   {
    "student": "KI-24",
@@ -162,55 +162,55 @@
    "student": "EL-03",
    "specialty": "electro",
    "year": 2026,
-   "status": "specialty"
+   "status": "study"
   },
   {
    "student": "EL-04",
    "specialty": "electro",
    "year": 2026,
-   "status": "other"
+   "status": "specialty"
   },
   {
    "student": "EL-05",
    "specialty": "electro",
    "year": 2026,
-   "status": "specialty"
+   "status": "other"
   },
   {
    "student": "EL-06",
    "specialty": "electro",
    "year": 2026,
-   "status": "specialty"
+   "status": "study"
   },
   {
    "student": "EL-07",
    "specialty": "electro",
    "year": 2026,
-   "status": "specialty"
+   "status": "other"
   },
   {
    "student": "EL-08",
    "specialty": "electro",
    "year": 2026,
-   "status": "study"
+   "status": "unemployed"
   },
   {
    "student": "EL-09",
    "specialty": "electro",
    "year": 2026,
-   "status": "specialty"
+   "status": "other"
   },
   {
    "student": "EL-10",
    "specialty": "electro",
    "year": 2026,
-   "status": "other"
+   "status": "specialty"
   },
   {
    "student": "EL-11",
    "specialty": "electro",
    "year": 2026,
-   "status": "specialty"
+   "status": "other"
   },
   {
    "student": "EL-12",
@@ -234,25 +234,25 @@
    "student": "EL-15",
    "specialty": "electro",
    "year": 2026,
-   "status": "unemployed"
+   "status": "specialty"
   },
   {
    "student": "EL-16",
    "specialty": "electro",
    "year": 2026,
-   "status": "specialty"
+   "status": "unemployed"
   },
   {
    "student": "EL-17",
    "specialty": "electro",
    "year": 2026,
-   "status": "specialty"
+   "status": "other"
   },
   {
    "student": "EL-18",
    "specialty": "electro",
    "year": 2026,
-   "status": "specialty"
+   "status": "other"
   },
   {
    "student": "EL-19",
@@ -264,909 +264,3033 @@
    "student": "EL-20",
    "specialty": "electro",
    "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "RF-01",
+   "specialty": "refining",
+   "year": 2026,
    "status": "other"
+  },
+  {
+   "student": "RF-02",
+   "specialty": "refining",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "RF-03",
+   "specialty": "refining",
+   "year": 2026,
+   "status": "study"
+  },
+  {
+   "student": "RF-04",
+   "specialty": "refining",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "RF-05",
+   "specialty": "refining",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "RF-06",
+   "specialty": "refining",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "RF-07",
+   "specialty": "refining",
+   "year": 2026,
+   "status": "study"
+  },
+  {
+   "student": "RF-08",
+   "specialty": "refining",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "RF-09",
+   "specialty": "refining",
+   "year": 2026,
+   "status": "unemployed"
+  },
+  {
+   "student": "RF-10",
+   "specialty": "refining",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "RF-11",
+   "specialty": "refining",
+   "year": 2026,
+   "status": "study"
+  },
+  {
+   "student": "RF-12",
+   "specialty": "refining",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "RF-13",
+   "specialty": "refining",
+   "year": 2026,
+   "status": "unemployed"
+  },
+  {
+   "student": "RF-14",
+   "specialty": "refining",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "RF-15",
+   "specialty": "refining",
+   "year": 2026,
+   "status": "study"
+  },
+  {
+   "student": "RF-16",
+   "specialty": "refining",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "RF-17",
+   "specialty": "refining",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "RF-18",
+   "specialty": "refining",
+   "year": 2026,
+   "status": "study"
+  },
+  {
+   "student": "PR-01",
+   "specialty": "production",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "PR-02",
+   "specialty": "production",
+   "year": 2026,
+   "status": "unemployed"
+  },
+  {
+   "student": "PR-03",
+   "specialty": "production",
+   "year": 2026,
+   "status": "study"
+  },
+  {
+   "student": "PR-04",
+   "specialty": "production",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "PR-05",
+   "specialty": "production",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "PR-06",
+   "specialty": "production",
+   "year": 2026,
+   "status": "study"
+  },
+  {
+   "student": "PR-07",
+   "specialty": "production",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "PR-08",
+   "specialty": "production",
+   "year": 2026,
+   "status": "study"
+  },
+  {
+   "student": "PR-09",
+   "specialty": "production",
+   "year": 2026,
+   "status": "unemployed"
+  },
+  {
+   "student": "PR-10",
+   "specialty": "production",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "PR-11",
+   "specialty": "production",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "PR-12",
+   "specialty": "production",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "PR-13",
+   "specialty": "production",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "PR-14",
+   "specialty": "production",
+   "year": 2026,
+   "status": "study"
+  },
+  {
+   "student": "PR-15",
+   "specialty": "production",
+   "year": 2026,
+   "status": "unemployed"
+  },
+  {
+   "student": "PR-16",
+   "specialty": "production",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "PR-17",
+   "specialty": "production",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "PR-18",
+   "specialty": "production",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "PR-19",
+   "specialty": "production",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "PR-20",
+   "specialty": "production",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "PR-21",
+   "specialty": "production",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "PR-22",
+   "specialty": "production",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "DR-01",
+   "specialty": "drilling",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "DR-02",
+   "specialty": "drilling",
+   "year": 2026,
+   "status": "unemployed"
+  },
+  {
+   "student": "DR-03",
+   "specialty": "drilling",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "DR-04",
+   "specialty": "drilling",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "DR-05",
+   "specialty": "drilling",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "DR-06",
+   "specialty": "drilling",
+   "year": 2026,
+   "status": "study"
+  },
+  {
+   "student": "DR-07",
+   "specialty": "drilling",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "DR-08",
+   "specialty": "drilling",
+   "year": 2026,
+   "status": "study"
+  },
+  {
+   "student": "DR-09",
+   "specialty": "drilling",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "DR-10",
+   "specialty": "drilling",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "DR-11",
+   "specialty": "drilling",
+   "year": 2026,
+   "status": "other"
+  },
+  {
+   "student": "DR-12",
+   "specialty": "drilling",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "DR-13",
+   "specialty": "drilling",
+   "year": 2026,
+   "status": "specialty"
+  },
+  {
+   "student": "DR-14",
+   "specialty": "drilling",
+   "year": 2026,
+   "status": "specialty"
   }
  ],
  "grades": [
   {
    "student": "KI-01",
-   "module": "KIP-M1",
-   "score": 86
-  },
-  {
-   "student": "KI-01",
-   "module": "KIP-M2",
-   "score": 75
-  },
-  {
-   "student": "KI-01",
-   "module": "KIP-M3",
-   "score": 65
-  },
-  {
-   "student": "KI-01",
-   "module": "KIP-M4",
-   "score": 86
-  },
-  {
-   "student": "KI-01",
-   "module": "KIP-M5",
-   "score": 80
-  },
-  {
-   "student": "KI-02",
-   "module": "KIP-M1",
-   "score": 62
-  },
-  {
-   "student": "KI-02",
-   "module": "KIP-M2",
-   "score": 72
-  },
-  {
-   "student": "KI-02",
-   "module": "KIP-M3",
-   "score": 63
-  },
-  {
-   "student": "KI-02",
-   "module": "KIP-M4",
-   "score": 72
-  },
-  {
-   "student": "KI-02",
-   "module": "KIP-M5",
-   "score": 93
-  },
-  {
-   "student": "KI-03",
-   "module": "KIP-M1",
-   "score": 83
-  },
-  {
-   "student": "KI-03",
-   "module": "KIP-M2",
+   "module": "KIP-ПМ1",
    "score": 88
   },
   {
-   "student": "KI-03",
-   "module": "KIP-M3",
-   "score": 54
-  },
-  {
-   "student": "KI-03",
-   "module": "KIP-M4",
-   "score": 68
-  },
-  {
-   "student": "KI-03",
-   "module": "KIP-M5",
-   "score": 77
-  },
-  {
-   "student": "KI-04",
-   "module": "KIP-M1",
-   "score": 70
-  },
-  {
-   "student": "KI-04",
-   "module": "KIP-M2",
-   "score": 79
-  },
-  {
-   "student": "KI-04",
-   "module": "KIP-M3",
-   "score": 45
-  },
-  {
-   "student": "KI-04",
-   "module": "KIP-M4",
-   "score": 67
-  },
-  {
-   "student": "KI-04",
-   "module": "KIP-M5",
-   "score": 89
-  },
-  {
-   "student": "KI-05",
-   "module": "KIP-M1",
-   "score": 77
-  },
-  {
-   "student": "KI-05",
-   "module": "KIP-M2",
-   "score": 78
-  },
-  {
-   "student": "KI-05",
-   "module": "KIP-M3",
-   "score": 81
-  },
-  {
-   "student": "KI-05",
-   "module": "KIP-M4",
-   "score": 81
-  },
-  {
-   "student": "KI-05",
-   "module": "KIP-M5",
-   "score": 77
-  },
-  {
-   "student": "KI-06",
-   "module": "KIP-M1",
-   "score": 69
-  },
-  {
-   "student": "KI-06",
-   "module": "KIP-M2",
-   "score": 48
-  },
-  {
-   "student": "KI-06",
-   "module": "KIP-M3",
-   "score": 55
-  },
-  {
-   "student": "KI-06",
-   "module": "KIP-M4",
-   "score": 61
-  },
-  {
-   "student": "KI-06",
-   "module": "KIP-M5",
-   "score": 91
-  },
-  {
-   "student": "KI-07",
-   "module": "KIP-M1",
-   "score": 66
-  },
-  {
-   "student": "KI-07",
-   "module": "KIP-M2",
-   "score": 61
-  },
-  {
-   "student": "KI-07",
-   "module": "KIP-M3",
-   "score": 45
-  },
-  {
-   "student": "KI-07",
-   "module": "KIP-M4",
-   "score": 63
-  },
-  {
-   "student": "KI-07",
-   "module": "KIP-M5",
-   "score": 90
-  },
-  {
-   "student": "KI-08",
-   "module": "KIP-M1",
-   "score": 81
-  },
-  {
-   "student": "KI-08",
-   "module": "KIP-M2",
-   "score": 80
-  },
-  {
-   "student": "KI-08",
-   "module": "KIP-M3",
-   "score": 66
-  },
-  {
-   "student": "KI-08",
-   "module": "KIP-M4",
+   "student": "KI-01",
+   "module": "KIP-ПМ2",
    "score": 76
   },
   {
-   "student": "KI-08",
-   "module": "KIP-M5",
-   "score": 89
+   "student": "KI-01",
+   "module": "KIP-ПМ3",
+   "score": 66
   },
   {
-   "student": "KI-09",
-   "module": "KIP-M1",
-   "score": 73
+   "student": "KI-01",
+   "module": "KIP-ПМ4",
+   "score": 86
   },
   {
-   "student": "KI-09",
-   "module": "KIP-M2",
-   "score": 81
-  },
-  {
-   "student": "KI-09",
-   "module": "KIP-M3",
-   "score": 64
-  },
-  {
-   "student": "KI-09",
-   "module": "KIP-M4",
-   "score": 78
-  },
-  {
-   "student": "KI-09",
-   "module": "KIP-M5",
-   "score": 94
-  },
-  {
-   "student": "KI-10",
-   "module": "KIP-M1",
-   "score": 74
-  },
-  {
-   "student": "KI-10",
-   "module": "KIP-M2",
-   "score": 82
-  },
-  {
-   "student": "KI-10",
-   "module": "KIP-M3",
-   "score": 79
-  },
-  {
-   "student": "KI-10",
-   "module": "KIP-M4",
+   "student": "KI-01",
+   "module": "KIP-ПМ5",
    "score": 75
   },
   {
-   "student": "KI-10",
-   "module": "KIP-M5",
-   "score": 91
-  },
-  {
-   "student": "KI-11",
-   "module": "KIP-M1",
-   "score": 72
-  },
-  {
-   "student": "KI-11",
-   "module": "KIP-M2",
-   "score": 64
-  },
-  {
-   "student": "KI-11",
-   "module": "KIP-M3",
-   "score": 53
-  },
-  {
-   "student": "KI-11",
-   "module": "KIP-M4",
-   "score": 52
-  },
-  {
-   "student": "KI-11",
-   "module": "KIP-M5",
-   "score": 87
-  },
-  {
-   "student": "KI-12",
-   "module": "KIP-M1",
-   "score": 73
-  },
-  {
-   "student": "KI-12",
-   "module": "KIP-M2",
-   "score": 71
-  },
-  {
-   "student": "KI-12",
-   "module": "KIP-M3",
-   "score": 71
-  },
-  {
-   "student": "KI-12",
-   "module": "KIP-M4",
-   "score": 76
-  },
-  {
-   "student": "KI-12",
-   "module": "KIP-M5",
-   "score": 100
-  },
-  {
-   "student": "KI-13",
-   "module": "KIP-M1",
-   "score": 74
-  },
-  {
-   "student": "KI-13",
-   "module": "KIP-M2",
-   "score": 87
-  },
-  {
-   "student": "KI-13",
-   "module": "KIP-M3",
-   "score": 41
-  },
-  {
-   "student": "KI-13",
-   "module": "KIP-M4",
-   "score": 84
-  },
-  {
-   "student": "KI-13",
-   "module": "KIP-M5",
-   "score": 81
-  },
-  {
-   "student": "KI-14",
-   "module": "KIP-M1",
-   "score": 81
-  },
-  {
-   "student": "KI-14",
-   "module": "KIP-M2",
-   "score": 67
-  },
-  {
-   "student": "KI-14",
-   "module": "KIP-M3",
+   "student": "KI-01",
+   "module": "KIP-ПМ6",
    "score": 58
   },
   {
-   "student": "KI-14",
-   "module": "KIP-M4",
-   "score": 52
-  },
-  {
-   "student": "KI-14",
-   "module": "KIP-M5",
-   "score": 80
-  },
-  {
-   "student": "KI-15",
-   "module": "KIP-M1",
-   "score": 85
-  },
-  {
-   "student": "KI-15",
-   "module": "KIP-M2",
-   "score": 100
-  },
-  {
-   "student": "KI-15",
-   "module": "KIP-M3",
-   "score": 57
-  },
-  {
-   "student": "KI-15",
-   "module": "KIP-M4",
-   "score": 70
-  },
-  {
-   "student": "KI-15",
-   "module": "KIP-M5",
-   "score": 89
-  },
-  {
-   "student": "KI-16",
-   "module": "KIP-M1",
-   "score": 80
-  },
-  {
-   "student": "KI-16",
-   "module": "KIP-M2",
+   "student": "KI-01",
+   "module": "KIP-ПМ7",
    "score": 77
   },
   {
-   "student": "KI-16",
-   "module": "KIP-M3",
-   "score": 50
+   "student": "KI-02",
+   "module": "KIP-ПМ1",
+   "score": 85
   },
   {
-   "student": "KI-16",
-   "module": "KIP-M4",
+   "student": "KI-02",
+   "module": "KIP-ПМ2",
+   "score": 77
+  },
+  {
+   "student": "KI-02",
+   "module": "KIP-ПМ3",
+   "score": 75
+  },
+  {
+   "student": "KI-02",
+   "module": "KIP-ПМ4",
+   "score": 77
+  },
+  {
+   "student": "KI-02",
+   "module": "KIP-ПМ5",
+   "score": 85
+  },
+  {
+   "student": "KI-02",
+   "module": "KIP-ПМ6",
+   "score": 70
+  },
+  {
+   "student": "KI-02",
+   "module": "KIP-ПМ7",
+   "score": 58
+  },
+  {
+   "student": "KI-03",
+   "module": "KIP-ПМ1",
+   "score": 65
+  },
+  {
+   "student": "KI-03",
+   "module": "KIP-ПМ2",
+   "score": 65
+  },
+  {
+   "student": "KI-03",
+   "module": "KIP-ПМ3",
+   "score": 81
+  },
+  {
+   "student": "KI-03",
+   "module": "KIP-ПМ4",
+   "score": 71
+  },
+  {
+   "student": "KI-03",
+   "module": "KIP-ПМ5",
+   "score": 81
+  },
+  {
+   "student": "KI-03",
+   "module": "KIP-ПМ6",
+   "score": 68
+  },
+  {
+   "student": "KI-03",
+   "module": "KIP-ПМ7",
+   "score": 82
+  },
+  {
+   "student": "KI-04",
+   "module": "KIP-ПМ1",
+   "score": 100
+  },
+  {
+   "student": "KI-04",
+   "module": "KIP-ПМ2",
    "score": 79
   },
   {
-   "student": "KI-16",
-   "module": "KIP-M5",
-   "score": 88
+   "student": "KI-04",
+   "module": "KIP-ПМ3",
+   "score": 65
   },
   {
-   "student": "KI-17",
-   "module": "KIP-M1",
+   "student": "KI-04",
+   "module": "KIP-ПМ4",
+   "score": 78
+  },
+  {
+   "student": "KI-04",
+   "module": "KIP-ПМ5",
+   "score": 73
+  },
+  {
+   "student": "KI-04",
+   "module": "KIP-ПМ6",
+   "score": 83
+  },
+  {
+   "student": "KI-04",
+   "module": "KIP-ПМ7",
+   "score": 53
+  },
+  {
+   "student": "KI-05",
+   "module": "KIP-ПМ1",
+   "score": 90
+  },
+  {
+   "student": "KI-05",
+   "module": "KIP-ПМ2",
+   "score": 73
+  },
+  {
+   "student": "KI-05",
+   "module": "KIP-ПМ3",
+   "score": 45
+  },
+  {
+   "student": "KI-05",
+   "module": "KIP-ПМ4",
+   "score": 64
+  },
+  {
+   "student": "KI-05",
+   "module": "KIP-ПМ5",
+   "score": 69
+  },
+  {
+   "student": "KI-05",
+   "module": "KIP-ПМ6",
+   "score": 64
+  },
+  {
+   "student": "KI-05",
+   "module": "KIP-ПМ7",
+   "score": 54
+  },
+  {
+   "student": "KI-06",
+   "module": "KIP-ПМ1",
+   "score": 73
+  },
+  {
+   "student": "KI-06",
+   "module": "KIP-ПМ2",
+   "score": 76
+  },
+  {
+   "student": "KI-06",
+   "module": "KIP-ПМ3",
+   "score": 71
+  },
+  {
+   "student": "KI-06",
+   "module": "KIP-ПМ4",
+   "score": 76
+  },
+  {
+   "student": "KI-06",
+   "module": "KIP-ПМ5",
+   "score": 87
+  },
+  {
+   "student": "KI-06",
+   "module": "KIP-ПМ6",
+   "score": 83
+  },
+  {
+   "student": "KI-06",
+   "module": "KIP-ПМ7",
+   "score": 73
+  },
+  {
+   "student": "KI-07",
+   "module": "KIP-ПМ1",
+   "score": 74
+  },
+  {
+   "student": "KI-07",
+   "module": "KIP-ПМ2",
+   "score": 82
+  },
+  {
+   "student": "KI-07",
+   "module": "KIP-ПМ3",
+   "score": 65
+  },
+  {
+   "student": "KI-07",
+   "module": "KIP-ПМ4",
+   "score": 78
+  },
+  {
+   "student": "KI-07",
+   "module": "KIP-ПМ5",
+   "score": 97
+  },
+  {
+   "student": "KI-07",
+   "module": "KIP-ПМ6",
+   "score": 71
+  },
+  {
+   "student": "KI-07",
+   "module": "KIP-ПМ7",
+   "score": 63
+  },
+  {
+   "student": "KI-08",
+   "module": "KIP-ПМ1",
+   "score": 76
+  },
+  {
+   "student": "KI-08",
+   "module": "KIP-ПМ2",
+   "score": 80
+  },
+  {
+   "student": "KI-08",
+   "module": "KIP-ПМ3",
+   "score": 71
+  },
+  {
+   "student": "KI-08",
+   "module": "KIP-ПМ4",
+   "score": 84
+  },
+  {
+   "student": "KI-08",
+   "module": "KIP-ПМ5",
+   "score": 83
+  },
+  {
+   "student": "KI-08",
+   "module": "KIP-ПМ6",
+   "score": 63
+  },
+  {
+   "student": "KI-08",
+   "module": "KIP-ПМ7",
+   "score": 63
+  },
+  {
+   "student": "KI-09",
+   "module": "KIP-ПМ1",
+   "score": 81
+  },
+  {
+   "student": "KI-09",
+   "module": "KIP-ПМ2",
+   "score": 68
+  },
+  {
+   "student": "KI-09",
+   "module": "KIP-ПМ3",
+   "score": 72
+  },
+  {
+   "student": "KI-09",
+   "module": "KIP-ПМ4",
+   "score": 72
+  },
+  {
+   "student": "KI-09",
+   "module": "KIP-ПМ5",
+   "score": 83
+  },
+  {
+   "student": "KI-09",
+   "module": "KIP-ПМ6",
+   "score": 84
+  },
+  {
+   "student": "KI-09",
+   "module": "KIP-ПМ7",
+   "score": 87
+  },
+  {
+   "student": "KI-10",
+   "module": "KIP-ПМ1",
+   "score": 73
+  },
+  {
+   "student": "KI-10",
+   "module": "KIP-ПМ2",
+   "score": 69
+  },
+  {
+   "student": "KI-10",
+   "module": "KIP-ПМ3",
    "score": 55
   },
   {
-   "student": "KI-17",
-   "module": "KIP-M2",
-   "score": 69
-  },
-  {
-   "student": "KI-17",
-   "module": "KIP-M3",
-   "score": 63
-  },
-  {
-   "student": "KI-17",
-   "module": "KIP-M4",
-   "score": 69
-  },
-  {
-   "student": "KI-17",
-   "module": "KIP-M5",
-   "score": 84
-  },
-  {
-   "student": "KI-18",
-   "module": "KIP-M1",
-   "score": 66
-  },
-  {
-   "student": "KI-18",
-   "module": "KIP-M2",
-   "score": 72
-  },
-  {
-   "student": "KI-18",
-   "module": "KIP-M3",
-   "score": 79
-  },
-  {
-   "student": "KI-18",
-   "module": "KIP-M4",
-   "score": 78
-  },
-  {
-   "student": "KI-18",
-   "module": "KIP-M5",
-   "score": 90
-  },
-  {
-   "student": "KI-19",
-   "module": "KIP-M1",
-   "score": 97
-  },
-  {
-   "student": "KI-19",
-   "module": "KIP-M2",
-   "score": 68
-  },
-  {
-   "student": "KI-19",
-   "module": "KIP-M3",
-   "score": 61
-  },
-  {
-   "student": "KI-19",
-   "module": "KIP-M4",
-   "score": 82
-  },
-  {
-   "student": "KI-19",
-   "module": "KIP-M5",
-   "score": 92
-  },
-  {
-   "student": "KI-20",
-   "module": "KIP-M1",
-   "score": 97
-  },
-  {
-   "student": "KI-20",
-   "module": "KIP-M2",
-   "score": 70
-  },
-  {
-   "student": "KI-20",
-   "module": "KIP-M3",
-   "score": 78
-  },
-  {
-   "student": "KI-20",
-   "module": "KIP-M4",
-   "score": 66
-  },
-  {
-   "student": "KI-20",
-   "module": "KIP-M5",
-   "score": 84
-  },
-  {
-   "student": "KI-21",
-   "module": "KIP-M1",
-   "score": 64
-  },
-  {
-   "student": "KI-21",
-   "module": "KIP-M2",
-   "score": 70
-  },
-  {
-   "student": "KI-21",
-   "module": "KIP-M3",
-   "score": 62
-  },
-  {
-   "student": "KI-21",
-   "module": "KIP-M4",
-   "score": 70
-  },
-  {
-   "student": "KI-21",
-   "module": "KIP-M5",
-   "score": 85
-  },
-  {
-   "student": "KI-22",
-   "module": "KIP-M1",
-   "score": 81
-  },
-  {
-   "student": "KI-22",
-   "module": "KIP-M2",
-   "score": 88
-  },
-  {
-   "student": "KI-22",
-   "module": "KIP-M3",
-   "score": 46
-  },
-  {
-   "student": "KI-22",
-   "module": "KIP-M4",
-   "score": 69
-  },
-  {
-   "student": "KI-22",
-   "module": "KIP-M5",
-   "score": 88
-  },
-  {
-   "student": "KI-23",
-   "module": "KIP-M1",
-   "score": 83
-  },
-  {
-   "student": "KI-23",
-   "module": "KIP-M2",
-   "score": 73
-  },
-  {
-   "student": "KI-23",
-   "module": "KIP-M3",
-   "score": 57
-  },
-  {
-   "student": "KI-23",
-   "module": "KIP-M4",
-   "score": 70
-  },
-  {
-   "student": "KI-23",
-   "module": "KIP-M5",
-   "score": 87
-  },
-  {
-   "student": "KI-24",
-   "module": "KIP-M1",
-   "score": 64
-  },
-  {
-   "student": "KI-24",
-   "module": "KIP-M2",
-   "score": 62
-  },
-  {
-   "student": "KI-24",
-   "module": "KIP-M3",
-   "score": 64
-  },
-  {
-   "student": "KI-24",
-   "module": "KIP-M4",
-   "score": 68
-  },
-  {
-   "student": "KI-24",
-   "module": "KIP-M5",
-   "score": 98
-  },
-  {
-   "student": "EL-01",
-   "module": "EL-M1",
-   "score": 76
-  },
-  {
-   "student": "EL-01",
-   "module": "EL-M2",
-   "score": 82
-  },
-  {
-   "student": "EL-01",
-   "module": "EL-M3",
-   "score": 83
-  },
-  {
-   "student": "EL-02",
-   "module": "EL-M1",
-   "score": 66
-  },
-  {
-   "student": "EL-02",
-   "module": "EL-M2",
-   "score": 85
-  },
-  {
-   "student": "EL-02",
-   "module": "EL-M3",
-   "score": 84
-  },
-  {
-   "student": "EL-03",
-   "module": "EL-M1",
-   "score": 68
-  },
-  {
-   "student": "EL-03",
-   "module": "EL-M2",
-   "score": 68
-  },
-  {
-   "student": "EL-03",
-   "module": "EL-M3",
-   "score": 85
-  },
-  {
-   "student": "EL-04",
-   "module": "EL-M1",
-   "score": 82
-  },
-  {
-   "student": "EL-04",
-   "module": "EL-M2",
-   "score": 70
-  },
-  {
-   "student": "EL-04",
-   "module": "EL-M3",
-   "score": 89
-  },
-  {
-   "student": "EL-05",
-   "module": "EL-M1",
-   "score": 68
-  },
-  {
-   "student": "EL-05",
-   "module": "EL-M2",
-   "score": 63
-  },
-  {
-   "student": "EL-05",
-   "module": "EL-M3",
-   "score": 95
-  },
-  {
-   "student": "EL-06",
-   "module": "EL-M1",
-   "score": 62
-  },
-  {
-   "student": "EL-06",
-   "module": "EL-M2",
-   "score": 70
-  },
-  {
-   "student": "EL-06",
-   "module": "EL-M3",
-   "score": 94
-  },
-  {
-   "student": "EL-07",
-   "module": "EL-M1",
-   "score": 89
-  },
-  {
-   "student": "EL-07",
-   "module": "EL-M2",
-   "score": 88
-  },
-  {
-   "student": "EL-07",
-   "module": "EL-M3",
-   "score": 77
-  },
-  {
-   "student": "EL-08",
-   "module": "EL-M1",
-   "score": 68
-  },
-  {
-   "student": "EL-08",
-   "module": "EL-M2",
-   "score": 72
-  },
-  {
-   "student": "EL-08",
-   "module": "EL-M3",
+   "student": "KI-10",
+   "module": "KIP-ПМ4",
    "score": 80
   },
   {
-   "student": "EL-09",
-   "module": "EL-M1",
+   "student": "KI-10",
+   "module": "KIP-ПМ5",
+   "score": 78
+  },
+  {
+   "student": "KI-10",
+   "module": "KIP-ПМ6",
+   "score": 76
+  },
+  {
+   "student": "KI-10",
+   "module": "KIP-ПМ7",
+   "score": 75
+  },
+  {
+   "student": "KI-11",
+   "module": "KIP-ПМ1",
+   "score": 79
+  },
+  {
+   "student": "KI-11",
+   "module": "KIP-ПМ2",
+   "score": 88
+  },
+  {
+   "student": "KI-11",
+   "module": "KIP-ПМ3",
+   "score": 71
+  },
+  {
+   "student": "KI-11",
+   "module": "KIP-ПМ4",
+   "score": 64
+  },
+  {
+   "student": "KI-11",
+   "module": "KIP-ПМ5",
+   "score": 91
+  },
+  {
+   "student": "KI-11",
+   "module": "KIP-ПМ6",
+   "score": 100
+  },
+  {
+   "student": "KI-11",
+   "module": "KIP-ПМ7",
+   "score": 64
+  },
+  {
+   "student": "KI-12",
+   "module": "KIP-ПМ1",
+   "score": 80
+  },
+  {
+   "student": "KI-12",
+   "module": "KIP-ПМ2",
+   "score": 86
+  },
+  {
+   "student": "KI-12",
+   "module": "KIP-ПМ3",
+   "score": 72
+  },
+  {
+   "student": "KI-12",
+   "module": "KIP-ПМ4",
+   "score": 73
+  },
+  {
+   "student": "KI-12",
+   "module": "KIP-ПМ5",
+   "score": 74
+  },
+  {
+   "student": "KI-12",
+   "module": "KIP-ПМ6",
+   "score": 86
+  },
+  {
+   "student": "KI-12",
+   "module": "KIP-ПМ7",
+   "score": 72
+  },
+  {
+   "student": "KI-13",
+   "module": "KIP-ПМ1",
+   "score": 54
+  },
+  {
+   "student": "KI-13",
+   "module": "KIP-ПМ2",
+   "score": 70
+  },
+  {
+   "student": "KI-13",
+   "module": "KIP-ПМ3",
+   "score": 64
+  },
+  {
+   "student": "KI-13",
+   "module": "KIP-ПМ4",
+   "score": 69
+  },
+  {
+   "student": "KI-13",
+   "module": "KIP-ПМ5",
+   "score": 81
+  },
+  {
+   "student": "KI-13",
+   "module": "KIP-ПМ6",
+   "score": 62
+  },
+  {
+   "student": "KI-13",
+   "module": "KIP-ПМ7",
+   "score": 60
+  },
+  {
+   "student": "KI-14",
+   "module": "KIP-ПМ1",
+   "score": 78
+  },
+  {
+   "student": "KI-14",
+   "module": "KIP-ПМ2",
+   "score": 83
+  },
+  {
+   "student": "KI-14",
+   "module": "KIP-ПМ3",
+   "score": 70
+  },
+  {
+   "student": "KI-14",
+   "module": "KIP-ПМ4",
+   "score": 46
+  },
+  {
+   "student": "KI-14",
+   "module": "KIP-ПМ5",
+   "score": 91
+  },
+  {
+   "student": "KI-14",
+   "module": "KIP-ПМ6",
+   "score": 83
+  },
+  {
+   "student": "KI-14",
+   "module": "KIP-ПМ7",
    "score": 63
   },
   {
+   "student": "KI-15",
+   "module": "KIP-ПМ1",
+   "score": 90
+  },
+  {
+   "student": "KI-15",
+   "module": "KIP-ПМ2",
+   "score": 95
+  },
+  {
+   "student": "KI-15",
+   "module": "KIP-ПМ3",
+   "score": 69
+  },
+  {
+   "student": "KI-15",
+   "module": "KIP-ПМ4",
+   "score": 64
+  },
+  {
+   "student": "KI-15",
+   "module": "KIP-ПМ5",
+   "score": 75
+  },
+  {
+   "student": "KI-15",
+   "module": "KIP-ПМ6",
+   "score": 66
+  },
+  {
+   "student": "KI-15",
+   "module": "KIP-ПМ7",
+   "score": 78
+  },
+  {
+   "student": "KI-16",
+   "module": "KIP-ПМ1",
+   "score": 94
+  },
+  {
+   "student": "KI-16",
+   "module": "KIP-ПМ2",
+   "score": 77
+  },
+  {
+   "student": "KI-16",
+   "module": "KIP-ПМ3",
+   "score": 51
+  },
+  {
+   "student": "KI-16",
+   "module": "KIP-ПМ4",
+   "score": 79
+  },
+  {
+   "student": "KI-16",
+   "module": "KIP-ПМ5",
+   "score": 84
+  },
+  {
+   "student": "KI-16",
+   "module": "KIP-ПМ6",
+   "score": 100
+  },
+  {
+   "student": "KI-16",
+   "module": "KIP-ПМ7",
+   "score": 71
+  },
+  {
+   "student": "KI-17",
+   "module": "KIP-ПМ1",
+   "score": 84
+  },
+  {
+   "student": "KI-17",
+   "module": "KIP-ПМ2",
+   "score": 68
+  },
+  {
+   "student": "KI-17",
+   "module": "KIP-ПМ3",
+   "score": 82
+  },
+  {
+   "student": "KI-17",
+   "module": "KIP-ПМ4",
+   "score": 77
+  },
+  {
+   "student": "KI-17",
+   "module": "KIP-ПМ5",
+   "score": 88
+  },
+  {
+   "student": "KI-17",
+   "module": "KIP-ПМ6",
+   "score": 76
+  },
+  {
+   "student": "KI-17",
+   "module": "KIP-ПМ7",
+   "score": 64
+  },
+  {
+   "student": "KI-18",
+   "module": "KIP-ПМ1",
+   "score": 80
+  },
+  {
+   "student": "KI-18",
+   "module": "KIP-ПМ2",
+   "score": 76
+  },
+  {
+   "student": "KI-18",
+   "module": "KIP-ПМ3",
+   "score": 58
+  },
+  {
+   "student": "KI-18",
+   "module": "KIP-ПМ4",
+   "score": 58
+  },
+  {
+   "student": "KI-18",
+   "module": "KIP-ПМ5",
+   "score": 86
+  },
+  {
+   "student": "KI-18",
+   "module": "KIP-ПМ6",
+   "score": 75
+  },
+  {
+   "student": "KI-18",
+   "module": "KIP-ПМ7",
+   "score": 88
+  },
+  {
+   "student": "KI-19",
+   "module": "KIP-ПМ1",
+   "score": 83
+  },
+  {
+   "student": "KI-19",
+   "module": "KIP-ПМ2",
+   "score": 87
+  },
+  {
+   "student": "KI-19",
+   "module": "KIP-ПМ3",
+   "score": 62
+  },
+  {
+   "student": "KI-19",
+   "module": "KIP-ПМ4",
+   "score": 63
+  },
+  {
+   "student": "KI-19",
+   "module": "KIP-ПМ5",
+   "score": 72
+  },
+  {
+   "student": "KI-19",
+   "module": "KIP-ПМ6",
+   "score": 100
+  },
+  {
+   "student": "KI-19",
+   "module": "KIP-ПМ7",
+   "score": 62
+  },
+  {
+   "student": "KI-20",
+   "module": "KIP-ПМ1",
+   "score": 71
+  },
+  {
+   "student": "KI-20",
+   "module": "KIP-ПМ2",
+   "score": 80
+  },
+  {
+   "student": "KI-20",
+   "module": "KIP-ПМ3",
+   "score": 68
+  },
+  {
+   "student": "KI-20",
+   "module": "KIP-ПМ4",
+   "score": 63
+  },
+  {
+   "student": "KI-20",
+   "module": "KIP-ПМ5",
+   "score": 95
+  },
+  {
+   "student": "KI-20",
+   "module": "KIP-ПМ6",
+   "score": 78
+  },
+  {
+   "student": "KI-20",
+   "module": "KIP-ПМ7",
+   "score": 75
+  },
+  {
+   "student": "KI-21",
+   "module": "KIP-ПМ1",
+   "score": 75
+  },
+  {
+   "student": "KI-21",
+   "module": "KIP-ПМ2",
+   "score": 70
+  },
+  {
+   "student": "KI-21",
+   "module": "KIP-ПМ3",
+   "score": 79
+  },
+  {
+   "student": "KI-21",
+   "module": "KIP-ПМ4",
+   "score": 59
+  },
+  {
+   "student": "KI-21",
+   "module": "KIP-ПМ5",
+   "score": 91
+  },
+  {
+   "student": "KI-21",
+   "module": "KIP-ПМ6",
+   "score": 80
+  },
+  {
+   "student": "KI-21",
+   "module": "KIP-ПМ7",
+   "score": 65
+  },
+  {
+   "student": "KI-22",
+   "module": "KIP-ПМ1",
+   "score": 74
+  },
+  {
+   "student": "KI-22",
+   "module": "KIP-ПМ2",
+   "score": 87
+  },
+  {
+   "student": "KI-22",
+   "module": "KIP-ПМ3",
+   "score": 58
+  },
+  {
+   "student": "KI-22",
+   "module": "KIP-ПМ4",
+   "score": 53
+  },
+  {
+   "student": "KI-22",
+   "module": "KIP-ПМ5",
+   "score": 87
+  },
+  {
+   "student": "KI-22",
+   "module": "KIP-ПМ6",
+   "score": 79
+  },
+  {
+   "student": "KI-22",
+   "module": "KIP-ПМ7",
+   "score": 62
+  },
+  {
+   "student": "KI-23",
+   "module": "KIP-ПМ1",
+   "score": 70
+  },
+  {
+   "student": "KI-23",
+   "module": "KIP-ПМ2",
+   "score": 79
+  },
+  {
+   "student": "KI-23",
+   "module": "KIP-ПМ3",
+   "score": 47
+  },
+  {
+   "student": "KI-23",
+   "module": "KIP-ПМ4",
+   "score": 73
+  },
+  {
+   "student": "KI-23",
+   "module": "KIP-ПМ5",
+   "score": 71
+  },
+  {
+   "student": "KI-23",
+   "module": "KIP-ПМ6",
+   "score": 51
+  },
+  {
+   "student": "KI-23",
+   "module": "KIP-ПМ7",
+   "score": 76
+  },
+  {
+   "student": "KI-24",
+   "module": "KIP-ПМ1",
+   "score": 86
+  },
+  {
+   "student": "KI-24",
+   "module": "KIP-ПМ2",
+   "score": 80
+  },
+  {
+   "student": "KI-24",
+   "module": "KIP-ПМ3",
+   "score": 57
+  },
+  {
+   "student": "KI-24",
+   "module": "KIP-ПМ4",
+   "score": 74
+  },
+  {
+   "student": "KI-24",
+   "module": "KIP-ПМ5",
+   "score": 94
+  },
+  {
+   "student": "KI-24",
+   "module": "KIP-ПМ6",
+   "score": 70
+  },
+  {
+   "student": "KI-24",
+   "module": "KIP-ПМ7",
+   "score": 72
+  },
+  {
+   "student": "EL-01",
+   "module": "EL-ПМ1",
+   "score": 84
+  },
+  {
+   "student": "EL-01",
+   "module": "EL-ПМ2",
+   "score": 76
+  },
+  {
+   "student": "EL-01",
+   "module": "EL-ПМ3",
+   "score": 77
+  },
+  {
+   "student": "EL-01",
+   "module": "EL-ПМ4",
+   "score": 62
+  },
+  {
+   "student": "EL-02",
+   "module": "EL-ПМ1",
+   "score": 93
+  },
+  {
+   "student": "EL-02",
+   "module": "EL-ПМ2",
+   "score": 81
+  },
+  {
+   "student": "EL-02",
+   "module": "EL-ПМ3",
+   "score": 91
+  },
+  {
+   "student": "EL-02",
+   "module": "EL-ПМ4",
+   "score": 68
+  },
+  {
+   "student": "EL-03",
+   "module": "EL-ПМ1",
+   "score": 80
+  },
+  {
+   "student": "EL-03",
+   "module": "EL-ПМ2",
+   "score": 91
+  },
+  {
+   "student": "EL-03",
+   "module": "EL-ПМ3",
+   "score": 71
+  },
+  {
+   "student": "EL-03",
+   "module": "EL-ПМ4",
+   "score": 82
+  },
+  {
+   "student": "EL-04",
+   "module": "EL-ПМ1",
+   "score": 53
+  },
+  {
+   "student": "EL-04",
+   "module": "EL-ПМ2",
+   "score": 100
+  },
+  {
+   "student": "EL-04",
+   "module": "EL-ПМ3",
+   "score": 67
+  },
+  {
+   "student": "EL-04",
+   "module": "EL-ПМ4",
+   "score": 89
+  },
+  {
+   "student": "EL-05",
+   "module": "EL-ПМ1",
+   "score": 52
+  },
+  {
+   "student": "EL-05",
+   "module": "EL-ПМ2",
+   "score": 93
+  },
+  {
+   "student": "EL-05",
+   "module": "EL-ПМ3",
+   "score": 82
+  },
+  {
+   "student": "EL-05",
+   "module": "EL-ПМ4",
+   "score": 72
+  },
+  {
+   "student": "EL-06",
+   "module": "EL-ПМ1",
+   "score": 79
+  },
+  {
+   "student": "EL-06",
+   "module": "EL-ПМ2",
+   "score": 88
+  },
+  {
+   "student": "EL-06",
+   "module": "EL-ПМ3",
+   "score": 82
+  },
+  {
+   "student": "EL-06",
+   "module": "EL-ПМ4",
+   "score": 69
+  },
+  {
+   "student": "EL-07",
+   "module": "EL-ПМ1",
+   "score": 74
+  },
+  {
+   "student": "EL-07",
+   "module": "EL-ПМ2",
+   "score": 78
+  },
+  {
+   "student": "EL-07",
+   "module": "EL-ПМ3",
+   "score": 59
+  },
+  {
+   "student": "EL-07",
+   "module": "EL-ПМ4",
+   "score": 66
+  },
+  {
+   "student": "EL-08",
+   "module": "EL-ПМ1",
+   "score": 88
+  },
+  {
+   "student": "EL-08",
+   "module": "EL-ПМ2",
+   "score": 100
+  },
+  {
+   "student": "EL-08",
+   "module": "EL-ПМ3",
+   "score": 75
+  },
+  {
+   "student": "EL-08",
+   "module": "EL-ПМ4",
+   "score": 75
+  },
+  {
    "student": "EL-09",
-   "module": "EL-M2",
+   "module": "EL-ПМ1",
+   "score": 71
+  },
+  {
+   "student": "EL-09",
+   "module": "EL-ПМ2",
    "score": 74
   },
   {
    "student": "EL-09",
-   "module": "EL-M3",
+   "module": "EL-ПМ3",
+   "score": 84
+  },
+  {
+   "student": "EL-09",
+   "module": "EL-ПМ4",
+   "score": 86
+  },
+  {
+   "student": "EL-10",
+   "module": "EL-ПМ1",
+   "score": 62
+  },
+  {
+   "student": "EL-10",
+   "module": "EL-ПМ2",
    "score": 73
   },
   {
    "student": "EL-10",
-   "module": "EL-M1",
-   "score": 76
+   "module": "EL-ПМ3",
+   "score": 57
   },
   {
    "student": "EL-10",
-   "module": "EL-M2",
+   "module": "EL-ПМ4",
+   "score": 78
+  },
+  {
+   "student": "EL-11",
+   "module": "EL-ПМ1",
+   "score": 80
+  },
+  {
+   "student": "EL-11",
+   "module": "EL-ПМ2",
+   "score": 78
+  },
+  {
+   "student": "EL-11",
+   "module": "EL-ПМ3",
+   "score": 67
+  },
+  {
+   "student": "EL-11",
+   "module": "EL-ПМ4",
+   "score": 65
+  },
+  {
+   "student": "EL-12",
+   "module": "EL-ПМ1",
+   "score": 70
+  },
+  {
+   "student": "EL-12",
+   "module": "EL-ПМ2",
    "score": 74
   },
   {
-   "student": "EL-10",
-   "module": "EL-M3",
-   "score": 84
-  },
-  {
-   "student": "EL-11",
-   "module": "EL-M1",
+   "student": "EL-12",
+   "module": "EL-ПМ3",
    "score": 62
   },
   {
-   "student": "EL-11",
-   "module": "EL-M2",
-   "score": 88
-  },
-  {
-   "student": "EL-11",
-   "module": "EL-M3",
-   "score": 84
-  },
-  {
    "student": "EL-12",
-   "module": "EL-M1",
-   "score": 79
-  },
-  {
-   "student": "EL-12",
-   "module": "EL-M2",
-   "score": 61
-  },
-  {
-   "student": "EL-12",
-   "module": "EL-M3",
+   "module": "EL-ПМ4",
    "score": 87
   },
   {
    "student": "EL-13",
-   "module": "EL-M1",
-   "score": 83
+   "module": "EL-ПМ1",
+   "score": 39
   },
   {
    "student": "EL-13",
-   "module": "EL-M2",
-   "score": 63
+   "module": "EL-ПМ2",
+   "score": 90
   },
   {
    "student": "EL-13",
-   "module": "EL-M3",
-   "score": 90
+   "module": "EL-ПМ3",
+   "score": 73
+  },
+  {
+   "student": "EL-13",
+   "module": "EL-ПМ4",
+   "score": 72
   },
   {
    "student": "EL-14",
-   "module": "EL-M1",
-   "score": 63
+   "module": "EL-ПМ1",
+   "score": 72
   },
   {
    "student": "EL-14",
-   "module": "EL-M2",
-   "score": 90
+   "module": "EL-ПМ2",
+   "score": 100
   },
   {
    "student": "EL-14",
-   "module": "EL-M3",
+   "module": "EL-ПМ3",
+   "score": 84
+  },
+  {
+   "student": "EL-14",
+   "module": "EL-ПМ4",
+   "score": 58
+  },
+  {
+   "student": "EL-15",
+   "module": "EL-ПМ1",
    "score": 84
   },
   {
    "student": "EL-15",
-   "module": "EL-M1",
-   "score": 90
+   "module": "EL-ПМ2",
+   "score": 97
   },
   {
    "student": "EL-15",
-   "module": "EL-M2",
+   "module": "EL-ПМ3",
+   "score": 65
+  },
+  {
+   "student": "EL-15",
+   "module": "EL-ПМ4",
    "score": 59
   },
   {
-   "student": "EL-15",
-   "module": "EL-M3",
-   "score": 88
+   "student": "EL-16",
+   "module": "EL-ПМ1",
+   "score": 73
   },
   {
    "student": "EL-16",
-   "module": "EL-M1",
-   "score": 83
+   "module": "EL-ПМ2",
+   "score": 80
   },
   {
    "student": "EL-16",
-   "module": "EL-M2",
-   "score": 66
-  },
-  {
-   "student": "EL-16",
-   "module": "EL-M3",
-   "score": 85
-  },
-  {
-   "student": "EL-17",
-   "module": "EL-M1",
-   "score": 81
-  },
-  {
-   "student": "EL-17",
-   "module": "EL-M2",
-   "score": 68
-  },
-  {
-   "student": "EL-17",
-   "module": "EL-M3",
-   "score": 86
-  },
-  {
-   "student": "EL-18",
-   "module": "EL-M1",
-   "score": 62
-  },
-  {
-   "student": "EL-18",
-   "module": "EL-M2",
-   "score": 100
-  },
-  {
-   "student": "EL-18",
-   "module": "EL-M3",
-   "score": 78
-  },
-  {
-   "student": "EL-19",
-   "module": "EL-M1",
+   "module": "EL-ПМ3",
    "score": 72
   },
   {
-   "student": "EL-19",
-   "module": "EL-M2",
-   "score": 63
+   "student": "EL-16",
+   "module": "EL-ПМ4",
+   "score": 64
   },
   {
-   "student": "EL-19",
-   "module": "EL-M3",
+   "student": "EL-17",
+   "module": "EL-ПМ1",
    "score": 79
   },
   {
+   "student": "EL-17",
+   "module": "EL-ПМ2",
+   "score": 79
+  },
+  {
+   "student": "EL-17",
+   "module": "EL-ПМ3",
+   "score": 73
+  },
+  {
+   "student": "EL-17",
+   "module": "EL-ПМ4",
+   "score": 75
+  },
+  {
+   "student": "EL-18",
+   "module": "EL-ПМ1",
+   "score": 72
+  },
+  {
+   "student": "EL-18",
+   "module": "EL-ПМ2",
+   "score": 94
+  },
+  {
+   "student": "EL-18",
+   "module": "EL-ПМ3",
+   "score": 68
+  },
+  {
+   "student": "EL-18",
+   "module": "EL-ПМ4",
+   "score": 65
+  },
+  {
+   "student": "EL-19",
+   "module": "EL-ПМ1",
+   "score": 73
+  },
+  {
+   "student": "EL-19",
+   "module": "EL-ПМ2",
+   "score": 93
+  },
+  {
+   "student": "EL-19",
+   "module": "EL-ПМ3",
+   "score": 85
+  },
+  {
+   "student": "EL-19",
+   "module": "EL-ПМ4",
+   "score": 61
+  },
+  {
    "student": "EL-20",
-   "module": "EL-M1",
+   "module": "EL-ПМ1",
+   "score": 67
+  },
+  {
+   "student": "EL-20",
+   "module": "EL-ПМ2",
+   "score": 85
+  },
+  {
+   "student": "EL-20",
+   "module": "EL-ПМ3",
+   "score": 86
+  },
+  {
+   "student": "EL-20",
+   "module": "EL-ПМ4",
+   "score": 72
+  },
+  {
+   "student": "RF-01",
+   "module": "REF-ПМ1",
+   "score": 77
+  },
+  {
+   "student": "RF-01",
+   "module": "REF-ПМ2",
+   "score": 88
+  },
+  {
+   "student": "RF-01",
+   "module": "REF-ПМ3",
+   "score": 65
+  },
+  {
+   "student": "RF-01",
+   "module": "REF-ПМ4",
+   "score": 63
+  },
+  {
+   "student": "RF-01",
+   "module": "REF-ПМ5",
+   "score": 84
+  },
+  {
+   "student": "RF-01",
+   "module": "REF-ПМ6",
+   "score": 71
+  },
+  {
+   "student": "RF-01",
+   "module": "REF-ПМ7",
+   "score": 90
+  },
+  {
+   "student": "RF-02",
+   "module": "REF-ПМ1",
+   "score": 63
+  },
+  {
+   "student": "RF-02",
+   "module": "REF-ПМ2",
+   "score": 79
+  },
+  {
+   "student": "RF-02",
+   "module": "REF-ПМ3",
+   "score": 64
+  },
+  {
+   "student": "RF-02",
+   "module": "REF-ПМ4",
+   "score": 69
+  },
+  {
+   "student": "RF-02",
+   "module": "REF-ПМ5",
+   "score": 84
+  },
+  {
+   "student": "RF-02",
+   "module": "REF-ПМ6",
+   "score": 63
+  },
+  {
+   "student": "RF-02",
+   "module": "REF-ПМ7",
+   "score": 94
+  },
+  {
+   "student": "RF-03",
+   "module": "REF-ПМ1",
+   "score": 92
+  },
+  {
+   "student": "RF-03",
+   "module": "REF-ПМ2",
+   "score": 56
+  },
+  {
+   "student": "RF-03",
+   "module": "REF-ПМ3",
+   "score": 77
+  },
+  {
+   "student": "RF-03",
+   "module": "REF-ПМ4",
+   "score": 73
+  },
+  {
+   "student": "RF-03",
+   "module": "REF-ПМ5",
+   "score": 94
+  },
+  {
+   "student": "RF-03",
+   "module": "REF-ПМ6",
+   "score": 81
+  },
+  {
+   "student": "RF-03",
+   "module": "REF-ПМ7",
+   "score": 82
+  },
+  {
+   "student": "RF-04",
+   "module": "REF-ПМ1",
+   "score": 71
+  },
+  {
+   "student": "RF-04",
+   "module": "REF-ПМ2",
+   "score": 85
+  },
+  {
+   "student": "RF-04",
+   "module": "REF-ПМ3",
+   "score": 94
+  },
+  {
+   "student": "RF-04",
+   "module": "REF-ПМ4",
+   "score": 84
+  },
+  {
+   "student": "RF-04",
+   "module": "REF-ПМ5",
+   "score": 59
+  },
+  {
+   "student": "RF-04",
+   "module": "REF-ПМ6",
+   "score": 79
+  },
+  {
+   "student": "RF-04",
+   "module": "REF-ПМ7",
+   "score": 55
+  },
+  {
+   "student": "RF-05",
+   "module": "REF-ПМ1",
+   "score": 77
+  },
+  {
+   "student": "RF-05",
+   "module": "REF-ПМ2",
+   "score": 63
+  },
+  {
+   "student": "RF-05",
+   "module": "REF-ПМ3",
+   "score": 91
+  },
+  {
+   "student": "RF-05",
+   "module": "REF-ПМ4",
+   "score": 58
+  },
+  {
+   "student": "RF-05",
+   "module": "REF-ПМ5",
+   "score": 92
+  },
+  {
+   "student": "RF-05",
+   "module": "REF-ПМ6",
+   "score": 57
+  },
+  {
+   "student": "RF-05",
+   "module": "REF-ПМ7",
+   "score": 72
+  },
+  {
+   "student": "RF-06",
+   "module": "REF-ПМ1",
+   "score": 95
+  },
+  {
+   "student": "RF-06",
+   "module": "REF-ПМ2",
+   "score": 86
+  },
+  {
+   "student": "RF-06",
+   "module": "REF-ПМ3",
+   "score": 61
+  },
+  {
+   "student": "RF-06",
+   "module": "REF-ПМ4",
+   "score": 69
+  },
+  {
+   "student": "RF-06",
+   "module": "REF-ПМ5",
    "score": 98
   },
   {
-   "student": "EL-20",
-   "module": "EL-M2",
+   "student": "RF-06",
+   "module": "REF-ПМ6",
+   "score": 63
+  },
+  {
+   "student": "RF-06",
+   "module": "REF-ПМ7",
+   "score": 76
+  },
+  {
+   "student": "RF-07",
+   "module": "REF-ПМ1",
+   "score": 78
+  },
+  {
+   "student": "RF-07",
+   "module": "REF-ПМ2",
+   "score": 74
+  },
+  {
+   "student": "RF-07",
+   "module": "REF-ПМ3",
+   "score": 78
+  },
+  {
+   "student": "RF-07",
+   "module": "REF-ПМ4",
+   "score": 74
+  },
+  {
+   "student": "RF-07",
+   "module": "REF-ПМ5",
+   "score": 97
+  },
+  {
+   "student": "RF-07",
+   "module": "REF-ПМ6",
    "score": 51
   },
   {
-   "student": "EL-20",
-   "module": "EL-M3",
+   "student": "RF-07",
+   "module": "REF-ПМ7",
+   "score": 71
+  },
+  {
+   "student": "RF-08",
+   "module": "REF-ПМ1",
+   "score": 92
+  },
+  {
+   "student": "RF-08",
+   "module": "REF-ПМ2",
+   "score": 84
+  },
+  {
+   "student": "RF-08",
+   "module": "REF-ПМ3",
+   "score": 74
+  },
+  {
+   "student": "RF-08",
+   "module": "REF-ПМ4",
+   "score": 71
+  },
+  {
+   "student": "RF-08",
+   "module": "REF-ПМ5",
+   "score": 78
+  },
+  {
+   "student": "RF-08",
+   "module": "REF-ПМ6",
+   "score": 77
+  },
+  {
+   "student": "RF-08",
+   "module": "REF-ПМ7",
+   "score": 73
+  },
+  {
+   "student": "RF-09",
+   "module": "REF-ПМ1",
+   "score": 78
+  },
+  {
+   "student": "RF-09",
+   "module": "REF-ПМ2",
+   "score": 77
+  },
+  {
+   "student": "RF-09",
+   "module": "REF-ПМ3",
+   "score": 60
+  },
+  {
+   "student": "RF-09",
+   "module": "REF-ПМ4",
+   "score": 72
+  },
+  {
+   "student": "RF-09",
+   "module": "REF-ПМ5",
+   "score": 75
+  },
+  {
+   "student": "RF-09",
+   "module": "REF-ПМ6",
+   "score": 84
+  },
+  {
+   "student": "RF-09",
+   "module": "REF-ПМ7",
+   "score": 64
+  },
+  {
+   "student": "RF-10",
+   "module": "REF-ПМ1",
+   "score": 77
+  },
+  {
+   "student": "RF-10",
+   "module": "REF-ПМ2",
+   "score": 72
+  },
+  {
+   "student": "RF-10",
+   "module": "REF-ПМ3",
+   "score": 91
+  },
+  {
+   "student": "RF-10",
+   "module": "REF-ПМ4",
+   "score": 89
+  },
+  {
+   "student": "RF-10",
+   "module": "REF-ПМ5",
+   "score": 80
+  },
+  {
+   "student": "RF-10",
+   "module": "REF-ПМ6",
+   "score": 56
+  },
+  {
+   "student": "RF-10",
+   "module": "REF-ПМ7",
+   "score": 70
+  },
+  {
+   "student": "RF-11",
+   "module": "REF-ПМ1",
+   "score": 73
+  },
+  {
+   "student": "RF-11",
+   "module": "REF-ПМ2",
+   "score": 64
+  },
+  {
+   "student": "RF-11",
+   "module": "REF-ПМ3",
+   "score": 88
+  },
+  {
+   "student": "RF-11",
+   "module": "REF-ПМ4",
+   "score": 72
+  },
+  {
+   "student": "RF-11",
+   "module": "REF-ПМ5",
+   "score": 76
+  },
+  {
+   "student": "RF-11",
+   "module": "REF-ПМ6",
+   "score": 79
+  },
+  {
+   "student": "RF-11",
+   "module": "REF-ПМ7",
+   "score": 83
+  },
+  {
+   "student": "RF-12",
+   "module": "REF-ПМ1",
+   "score": 65
+  },
+  {
+   "student": "RF-12",
+   "module": "REF-ПМ2",
+   "score": 68
+  },
+  {
+   "student": "RF-12",
+   "module": "REF-ПМ3",
+   "score": 85
+  },
+  {
+   "student": "RF-12",
+   "module": "REF-ПМ4",
+   "score": 59
+  },
+  {
+   "student": "RF-12",
+   "module": "REF-ПМ5",
+   "score": 85
+  },
+  {
+   "student": "RF-12",
+   "module": "REF-ПМ6",
+   "score": 78
+  },
+  {
+   "student": "RF-12",
+   "module": "REF-ПМ7",
    "score": 81
+  },
+  {
+   "student": "RF-13",
+   "module": "REF-ПМ1",
+   "score": 68
+  },
+  {
+   "student": "RF-13",
+   "module": "REF-ПМ2",
+   "score": 53
+  },
+  {
+   "student": "RF-13",
+   "module": "REF-ПМ3",
+   "score": 69
+  },
+  {
+   "student": "RF-13",
+   "module": "REF-ПМ4",
+   "score": 60
+  },
+  {
+   "student": "RF-13",
+   "module": "REF-ПМ5",
+   "score": 80
+  },
+  {
+   "student": "RF-13",
+   "module": "REF-ПМ6",
+   "score": 71
+  },
+  {
+   "student": "RF-13",
+   "module": "REF-ПМ7",
+   "score": 72
+  },
+  {
+   "student": "RF-14",
+   "module": "REF-ПМ1",
+   "score": 88
+  },
+  {
+   "student": "RF-14",
+   "module": "REF-ПМ2",
+   "score": 66
+  },
+  {
+   "student": "RF-14",
+   "module": "REF-ПМ3",
+   "score": 66
+  },
+  {
+   "student": "RF-14",
+   "module": "REF-ПМ4",
+   "score": 60
+  },
+  {
+   "student": "RF-14",
+   "module": "REF-ПМ5",
+   "score": 82
+  },
+  {
+   "student": "RF-14",
+   "module": "REF-ПМ6",
+   "score": 50
+  },
+  {
+   "student": "RF-14",
+   "module": "REF-ПМ7",
+   "score": 78
+  },
+  {
+   "student": "RF-15",
+   "module": "REF-ПМ1",
+   "score": 80
+  },
+  {
+   "student": "RF-15",
+   "module": "REF-ПМ2",
+   "score": 76
+  },
+  {
+   "student": "RF-15",
+   "module": "REF-ПМ3",
+   "score": 61
+  },
+  {
+   "student": "RF-15",
+   "module": "REF-ПМ4",
+   "score": 65
+  },
+  {
+   "student": "RF-15",
+   "module": "REF-ПМ5",
+   "score": 71
+  },
+  {
+   "student": "RF-15",
+   "module": "REF-ПМ6",
+   "score": 87
+  },
+  {
+   "student": "RF-15",
+   "module": "REF-ПМ7",
+   "score": 74
+  },
+  {
+   "student": "RF-16",
+   "module": "REF-ПМ1",
+   "score": 63
+  },
+  {
+   "student": "RF-16",
+   "module": "REF-ПМ2",
+   "score": 73
+  },
+  {
+   "student": "RF-16",
+   "module": "REF-ПМ3",
+   "score": 77
+  },
+  {
+   "student": "RF-16",
+   "module": "REF-ПМ4",
+   "score": 66
+  },
+  {
+   "student": "RF-16",
+   "module": "REF-ПМ5",
+   "score": 91
+  },
+  {
+   "student": "RF-16",
+   "module": "REF-ПМ6",
+   "score": 73
+  },
+  {
+   "student": "RF-16",
+   "module": "REF-ПМ7",
+   "score": 71
+  },
+  {
+   "student": "RF-17",
+   "module": "REF-ПМ1",
+   "score": 73
+  },
+  {
+   "student": "RF-17",
+   "module": "REF-ПМ2",
+   "score": 67
+  },
+  {
+   "student": "RF-17",
+   "module": "REF-ПМ3",
+   "score": 71
+  },
+  {
+   "student": "RF-17",
+   "module": "REF-ПМ4",
+   "score": 55
+  },
+  {
+   "student": "RF-17",
+   "module": "REF-ПМ5",
+   "score": 81
+  },
+  {
+   "student": "RF-17",
+   "module": "REF-ПМ6",
+   "score": 86
+  },
+  {
+   "student": "RF-17",
+   "module": "REF-ПМ7",
+   "score": 91
+  },
+  {
+   "student": "RF-18",
+   "module": "REF-ПМ1",
+   "score": 79
+  },
+  {
+   "student": "RF-18",
+   "module": "REF-ПМ2",
+   "score": 80
+  },
+  {
+   "student": "RF-18",
+   "module": "REF-ПМ3",
+   "score": 82
+  },
+  {
+   "student": "RF-18",
+   "module": "REF-ПМ4",
+   "score": 77
+  },
+  {
+   "student": "RF-18",
+   "module": "REF-ПМ5",
+   "score": 100
+  },
+  {
+   "student": "RF-18",
+   "module": "REF-ПМ6",
+   "score": 68
+  },
+  {
+   "student": "RF-18",
+   "module": "REF-ПМ7",
+   "score": 74
+  },
+  {
+   "student": "PR-01",
+   "module": "PRD-ПМ1",
+   "score": 82
+  },
+  {
+   "student": "PR-01",
+   "module": "PRD-ПМ2",
+   "score": 62
+  },
+  {
+   "student": "PR-01",
+   "module": "PRD-ПМ3",
+   "score": 79
+  },
+  {
+   "student": "PR-01",
+   "module": "PRD-ПМ4",
+   "score": 50
+  },
+  {
+   "student": "PR-01",
+   "module": "PRD-ПМ5",
+   "score": 98
+  },
+  {
+   "student": "PR-02",
+   "module": "PRD-ПМ1",
+   "score": 75
+  },
+  {
+   "student": "PR-02",
+   "module": "PRD-ПМ2",
+   "score": 82
+  },
+  {
+   "student": "PR-02",
+   "module": "PRD-ПМ3",
+   "score": 65
+  },
+  {
+   "student": "PR-02",
+   "module": "PRD-ПМ4",
+   "score": 62
+  },
+  {
+   "student": "PR-02",
+   "module": "PRD-ПМ5",
+   "score": 73
+  },
+  {
+   "student": "PR-03",
+   "module": "PRD-ПМ1",
+   "score": 56
+  },
+  {
+   "student": "PR-03",
+   "module": "PRD-ПМ2",
+   "score": 65
+  },
+  {
+   "student": "PR-03",
+   "module": "PRD-ПМ3",
+   "score": 74
+  },
+  {
+   "student": "PR-03",
+   "module": "PRD-ПМ4",
+   "score": 53
+  },
+  {
+   "student": "PR-03",
+   "module": "PRD-ПМ5",
+   "score": 85
+  },
+  {
+   "student": "PR-04",
+   "module": "PRD-ПМ1",
+   "score": 84
+  },
+  {
+   "student": "PR-04",
+   "module": "PRD-ПМ2",
+   "score": 72
+  },
+  {
+   "student": "PR-04",
+   "module": "PRD-ПМ3",
+   "score": 62
+  },
+  {
+   "student": "PR-04",
+   "module": "PRD-ПМ4",
+   "score": 58
+  },
+  {
+   "student": "PR-04",
+   "module": "PRD-ПМ5",
+   "score": 79
+  },
+  {
+   "student": "PR-05",
+   "module": "PRD-ПМ1",
+   "score": 74
+  },
+  {
+   "student": "PR-05",
+   "module": "PRD-ПМ2",
+   "score": 79
+  },
+  {
+   "student": "PR-05",
+   "module": "PRD-ПМ3",
+   "score": 69
+  },
+  {
+   "student": "PR-05",
+   "module": "PRD-ПМ4",
+   "score": 75
+  },
+  {
+   "student": "PR-05",
+   "module": "PRD-ПМ5",
+   "score": 90
+  },
+  {
+   "student": "PR-06",
+   "module": "PRD-ПМ1",
+   "score": 82
+  },
+  {
+   "student": "PR-06",
+   "module": "PRD-ПМ2",
+   "score": 70
+  },
+  {
+   "student": "PR-06",
+   "module": "PRD-ПМ3",
+   "score": 70
+  },
+  {
+   "student": "PR-06",
+   "module": "PRD-ПМ4",
+   "score": 54
+  },
+  {
+   "student": "PR-06",
+   "module": "PRD-ПМ5",
+   "score": 92
+  },
+  {
+   "student": "PR-07",
+   "module": "PRD-ПМ1",
+   "score": 79
+  },
+  {
+   "student": "PR-07",
+   "module": "PRD-ПМ2",
+   "score": 81
+  },
+  {
+   "student": "PR-07",
+   "module": "PRD-ПМ3",
+   "score": 85
+  },
+  {
+   "student": "PR-07",
+   "module": "PRD-ПМ4",
+   "score": 57
+  },
+  {
+   "student": "PR-07",
+   "module": "PRD-ПМ5",
+   "score": 78
+  },
+  {
+   "student": "PR-08",
+   "module": "PRD-ПМ1",
+   "score": 57
+  },
+  {
+   "student": "PR-08",
+   "module": "PRD-ПМ2",
+   "score": 70
+  },
+  {
+   "student": "PR-08",
+   "module": "PRD-ПМ3",
+   "score": 75
+  },
+  {
+   "student": "PR-08",
+   "module": "PRD-ПМ4",
+   "score": 54
+  },
+  {
+   "student": "PR-08",
+   "module": "PRD-ПМ5",
+   "score": 98
+  },
+  {
+   "student": "PR-09",
+   "module": "PRD-ПМ1",
+   "score": 86
+  },
+  {
+   "student": "PR-09",
+   "module": "PRD-ПМ2",
+   "score": 68
+  },
+  {
+   "student": "PR-09",
+   "module": "PRD-ПМ3",
+   "score": 74
+  },
+  {
+   "student": "PR-09",
+   "module": "PRD-ПМ4",
+   "score": 51
+  },
+  {
+   "student": "PR-09",
+   "module": "PRD-ПМ5",
+   "score": 79
+  },
+  {
+   "student": "PR-10",
+   "module": "PRD-ПМ1",
+   "score": 72
+  },
+  {
+   "student": "PR-10",
+   "module": "PRD-ПМ2",
+   "score": 69
+  },
+  {
+   "student": "PR-10",
+   "module": "PRD-ПМ3",
+   "score": 75
+  },
+  {
+   "student": "PR-10",
+   "module": "PRD-ПМ4",
+   "score": 56
+  },
+  {
+   "student": "PR-10",
+   "module": "PRD-ПМ5",
+   "score": 98
+  },
+  {
+   "student": "PR-11",
+   "module": "PRD-ПМ1",
+   "score": 82
+  },
+  {
+   "student": "PR-11",
+   "module": "PRD-ПМ2",
+   "score": 81
+  },
+  {
+   "student": "PR-11",
+   "module": "PRD-ПМ3",
+   "score": 84
+  },
+  {
+   "student": "PR-11",
+   "module": "PRD-ПМ4",
+   "score": 74
+  },
+  {
+   "student": "PR-11",
+   "module": "PRD-ПМ5",
+   "score": 95
+  },
+  {
+   "student": "PR-12",
+   "module": "PRD-ПМ1",
+   "score": 78
+  },
+  {
+   "student": "PR-12",
+   "module": "PRD-ПМ2",
+   "score": 85
+  },
+  {
+   "student": "PR-12",
+   "module": "PRD-ПМ3",
+   "score": 76
+  },
+  {
+   "student": "PR-12",
+   "module": "PRD-ПМ4",
+   "score": 71
+  },
+  {
+   "student": "PR-12",
+   "module": "PRD-ПМ5",
+   "score": 93
+  },
+  {
+   "student": "PR-13",
+   "module": "PRD-ПМ1",
+   "score": 71
+  },
+  {
+   "student": "PR-13",
+   "module": "PRD-ПМ2",
+   "score": 76
+  },
+  {
+   "student": "PR-13",
+   "module": "PRD-ПМ3",
+   "score": 66
+  },
+  {
+   "student": "PR-13",
+   "module": "PRD-ПМ4",
+   "score": 79
+  },
+  {
+   "student": "PR-13",
+   "module": "PRD-ПМ5",
+   "score": 73
+  },
+  {
+   "student": "PR-14",
+   "module": "PRD-ПМ1",
+   "score": 87
+  },
+  {
+   "student": "PR-14",
+   "module": "PRD-ПМ2",
+   "score": 71
+  },
+  {
+   "student": "PR-14",
+   "module": "PRD-ПМ3",
+   "score": 78
+  },
+  {
+   "student": "PR-14",
+   "module": "PRD-ПМ4",
+   "score": 76
+  },
+  {
+   "student": "PR-14",
+   "module": "PRD-ПМ5",
+   "score": 87
+  },
+  {
+   "student": "PR-15",
+   "module": "PRD-ПМ1",
+   "score": 67
+  },
+  {
+   "student": "PR-15",
+   "module": "PRD-ПМ2",
+   "score": 83
+  },
+  {
+   "student": "PR-15",
+   "module": "PRD-ПМ3",
+   "score": 77
+  },
+  {
+   "student": "PR-15",
+   "module": "PRD-ПМ4",
+   "score": 50
+  },
+  {
+   "student": "PR-15",
+   "module": "PRD-ПМ5",
+   "score": 86
+  },
+  {
+   "student": "PR-16",
+   "module": "PRD-ПМ1",
+   "score": 52
+  },
+  {
+   "student": "PR-16",
+   "module": "PRD-ПМ2",
+   "score": 77
+  },
+  {
+   "student": "PR-16",
+   "module": "PRD-ПМ3",
+   "score": 75
+  },
+  {
+   "student": "PR-16",
+   "module": "PRD-ПМ4",
+   "score": 74
+  },
+  {
+   "student": "PR-16",
+   "module": "PRD-ПМ5",
+   "score": 96
+  },
+  {
+   "student": "PR-17",
+   "module": "PRD-ПМ1",
+   "score": 79
+  },
+  {
+   "student": "PR-17",
+   "module": "PRD-ПМ2",
+   "score": 86
+  },
+  {
+   "student": "PR-17",
+   "module": "PRD-ПМ3",
+   "score": 75
+  },
+  {
+   "student": "PR-17",
+   "module": "PRD-ПМ4",
+   "score": 58
+  },
+  {
+   "student": "PR-17",
+   "module": "PRD-ПМ5",
+   "score": 72
+  },
+  {
+   "student": "PR-18",
+   "module": "PRD-ПМ1",
+   "score": 66
+  },
+  {
+   "student": "PR-18",
+   "module": "PRD-ПМ2",
+   "score": 82
+  },
+  {
+   "student": "PR-18",
+   "module": "PRD-ПМ3",
+   "score": 51
+  },
+  {
+   "student": "PR-18",
+   "module": "PRD-ПМ4",
+   "score": 66
+  },
+  {
+   "student": "PR-18",
+   "module": "PRD-ПМ5",
+   "score": 86
+  },
+  {
+   "student": "PR-19",
+   "module": "PRD-ПМ1",
+   "score": 65
+  },
+  {
+   "student": "PR-19",
+   "module": "PRD-ПМ2",
+   "score": 48
+  },
+  {
+   "student": "PR-19",
+   "module": "PRD-ПМ3",
+   "score": 61
+  },
+  {
+   "student": "PR-19",
+   "module": "PRD-ПМ4",
+   "score": 74
+  },
+  {
+   "student": "PR-19",
+   "module": "PRD-ПМ5",
+   "score": 99
+  },
+  {
+   "student": "PR-20",
+   "module": "PRD-ПМ1",
+   "score": 83
+  },
+  {
+   "student": "PR-20",
+   "module": "PRD-ПМ2",
+   "score": 85
+  },
+  {
+   "student": "PR-20",
+   "module": "PRD-ПМ3",
+   "score": 84
+  },
+  {
+   "student": "PR-20",
+   "module": "PRD-ПМ4",
+   "score": 72
+  },
+  {
+   "student": "PR-20",
+   "module": "PRD-ПМ5",
+   "score": 74
+  },
+  {
+   "student": "PR-21",
+   "module": "PRD-ПМ1",
+   "score": 93
+  },
+  {
+   "student": "PR-21",
+   "module": "PRD-ПМ2",
+   "score": 69
+  },
+  {
+   "student": "PR-21",
+   "module": "PRD-ПМ3",
+   "score": 68
+  },
+  {
+   "student": "PR-21",
+   "module": "PRD-ПМ4",
+   "score": 73
+  },
+  {
+   "student": "PR-21",
+   "module": "PRD-ПМ5",
+   "score": 77
+  },
+  {
+   "student": "PR-22",
+   "module": "PRD-ПМ1",
+   "score": 85
+  },
+  {
+   "student": "PR-22",
+   "module": "PRD-ПМ2",
+   "score": 82
+  },
+  {
+   "student": "PR-22",
+   "module": "PRD-ПМ3",
+   "score": 59
+  },
+  {
+   "student": "PR-22",
+   "module": "PRD-ПМ4",
+   "score": 84
+  },
+  {
+   "student": "PR-22",
+   "module": "PRD-ПМ5",
+   "score": 100
+  },
+  {
+   "student": "DR-01",
+   "module": "DRL-ПМ1",
+   "score": 80
+  },
+  {
+   "student": "DR-01",
+   "module": "DRL-ПМ2",
+   "score": 54
+  },
+  {
+   "student": "DR-01",
+   "module": "DRL-ПМ3",
+   "score": 55
+  },
+  {
+   "student": "DR-01",
+   "module": "DRL-ПМ4",
+   "score": 88
+  },
+  {
+   "student": "DR-02",
+   "module": "DRL-ПМ1",
+   "score": 71
+  },
+  {
+   "student": "DR-02",
+   "module": "DRL-ПМ2",
+   "score": 86
+  },
+  {
+   "student": "DR-02",
+   "module": "DRL-ПМ3",
+   "score": 59
+  },
+  {
+   "student": "DR-02",
+   "module": "DRL-ПМ4",
+   "score": 79
+  },
+  {
+   "student": "DR-03",
+   "module": "DRL-ПМ1",
+   "score": 72
+  },
+  {
+   "student": "DR-03",
+   "module": "DRL-ПМ2",
+   "score": 60
+  },
+  {
+   "student": "DR-03",
+   "module": "DRL-ПМ3",
+   "score": 81
+  },
+  {
+   "student": "DR-03",
+   "module": "DRL-ПМ4",
+   "score": 67
+  },
+  {
+   "student": "DR-04",
+   "module": "DRL-ПМ1",
+   "score": 79
+  },
+  {
+   "student": "DR-04",
+   "module": "DRL-ПМ2",
+   "score": 63
+  },
+  {
+   "student": "DR-04",
+   "module": "DRL-ПМ3",
+   "score": 57
+  },
+  {
+   "student": "DR-04",
+   "module": "DRL-ПМ4",
+   "score": 85
+  },
+  {
+   "student": "DR-05",
+   "module": "DRL-ПМ1",
+   "score": 92
+  },
+  {
+   "student": "DR-05",
+   "module": "DRL-ПМ2",
+   "score": 71
+  },
+  {
+   "student": "DR-05",
+   "module": "DRL-ПМ3",
+   "score": 73
+  },
+  {
+   "student": "DR-05",
+   "module": "DRL-ПМ4",
+   "score": 88
+  },
+  {
+   "student": "DR-06",
+   "module": "DRL-ПМ1",
+   "score": 62
+  },
+  {
+   "student": "DR-06",
+   "module": "DRL-ПМ2",
+   "score": 85
+  },
+  {
+   "student": "DR-06",
+   "module": "DRL-ПМ3",
+   "score": 68
+  },
+  {
+   "student": "DR-06",
+   "module": "DRL-ПМ4",
+   "score": 74
+  },
+  {
+   "student": "DR-07",
+   "module": "DRL-ПМ1",
+   "score": 77
+  },
+  {
+   "student": "DR-07",
+   "module": "DRL-ПМ2",
+   "score": 67
+  },
+  {
+   "student": "DR-07",
+   "module": "DRL-ПМ3",
+   "score": 68
+  },
+  {
+   "student": "DR-07",
+   "module": "DRL-ПМ4",
+   "score": 71
+  },
+  {
+   "student": "DR-08",
+   "module": "DRL-ПМ1",
+   "score": 68
+  },
+  {
+   "student": "DR-08",
+   "module": "DRL-ПМ2",
+   "score": 55
+  },
+  {
+   "student": "DR-08",
+   "module": "DRL-ПМ3",
+   "score": 52
+  },
+  {
+   "student": "DR-08",
+   "module": "DRL-ПМ4",
+   "score": 83
+  },
+  {
+   "student": "DR-09",
+   "module": "DRL-ПМ1",
+   "score": 76
+  },
+  {
+   "student": "DR-09",
+   "module": "DRL-ПМ2",
+   "score": 83
+  },
+  {
+   "student": "DR-09",
+   "module": "DRL-ПМ3",
+   "score": 65
+  },
+  {
+   "student": "DR-09",
+   "module": "DRL-ПМ4",
+   "score": 94
+  },
+  {
+   "student": "DR-10",
+   "module": "DRL-ПМ1",
+   "score": 63
+  },
+  {
+   "student": "DR-10",
+   "module": "DRL-ПМ2",
+   "score": 66
+  },
+  {
+   "student": "DR-10",
+   "module": "DRL-ПМ3",
+   "score": 70
+  },
+  {
+   "student": "DR-10",
+   "module": "DRL-ПМ4",
+   "score": 73
+  },
+  {
+   "student": "DR-11",
+   "module": "DRL-ПМ1",
+   "score": 72
+  },
+  {
+   "student": "DR-11",
+   "module": "DRL-ПМ2",
+   "score": 76
+  },
+  {
+   "student": "DR-11",
+   "module": "DRL-ПМ3",
+   "score": 75
+  },
+  {
+   "student": "DR-11",
+   "module": "DRL-ПМ4",
+   "score": 86
+  },
+  {
+   "student": "DR-12",
+   "module": "DRL-ПМ1",
+   "score": 56
+  },
+  {
+   "student": "DR-12",
+   "module": "DRL-ПМ2",
+   "score": 64
+  },
+  {
+   "student": "DR-12",
+   "module": "DRL-ПМ3",
+   "score": 73
+  },
+  {
+   "student": "DR-12",
+   "module": "DRL-ПМ4",
+   "score": 88
+  },
+  {
+   "student": "DR-13",
+   "module": "DRL-ПМ1",
+   "score": 69
+  },
+  {
+   "student": "DR-13",
+   "module": "DRL-ПМ2",
+   "score": 41
+  },
+  {
+   "student": "DR-13",
+   "module": "DRL-ПМ3",
+   "score": 62
+  },
+  {
+   "student": "DR-13",
+   "module": "DRL-ПМ4",
+   "score": 81
+  },
+  {
+   "student": "DR-14",
+   "module": "DRL-ПМ1",
+   "score": 75
+  },
+  {
+   "student": "DR-14",
+   "module": "DRL-ПМ2",
+   "score": 75
+  },
+  {
+   "student": "DR-14",
+   "module": "DRL-ПМ3",
+   "score": 71
+  },
+  {
+   "student": "DR-14",
+   "module": "DRL-ПМ4",
+   "score": 84
   }
  ]
 }

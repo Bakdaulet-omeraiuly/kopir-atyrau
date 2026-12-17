@@ -1,0 +1,685 @@
+{
+ "source_workbook": "https://stat.gov.kz/api/iblock/element/471200/file/ru/",
+ "source_timeseries": "https://stat.gov.kz/ru/open-data/stat-edu-science-inno/474257/",
+ "source_registry": "https://map.talap.edu.kz/requests",
+ "regions": [
+  {
+   "name": "Северо-Казахстанская",
+   "graduates": 3476,
+   "continued": 550,
+   "continued_university": 364,
+   "continued_college": 186,
+   "employed": 2460,
+   "employed_fulltime": 2318,
+   "employment_rate": 70.8,
+   "continued_rate": 15.8,
+   "honours": 284,
+   "honours_rate": 8.2
+  },
+  {
+   "name": "Костанайская",
+   "graduates": 6275,
+   "continued": 925,
+   "continued_university": 776,
+   "continued_college": 149,
+   "employed": 4308,
+   "employed_fulltime": 3998,
+   "employment_rate": 68.7,
+   "continued_rate": 14.7,
+   "honours": 484,
+   "honours_rate": 7.7
+  },
+  {
+   "name": "Павлодарская",
+   "graduates": 6946,
+   "continued": 1454,
+   "continued_university": 1356,
+   "continued_college": 98,
+   "employed": 4671,
+   "employed_fulltime": 4345,
+   "employment_rate": 67.2,
+   "continued_rate": 20.9,
+   "honours": 653,
+   "honours_rate": 9.4
+  },
+  {
+   "name": "Восточно-Казахстанская",
+   "graduates": 5414,
+   "continued": 1228,
+   "continued_university": 894,
+   "continued_college": 334,
+   "employed": 3547,
+   "employed_fulltime": 3226,
+   "employment_rate": 65.5,
+   "continued_rate": 22.7,
+   "honours": 604,
+   "honours_rate": 11.2
+  },
+  {
+   "name": "Туркестанская",
+   "graduates": 13287,
+   "continued": 796,
+   "continued_university": 616,
+   "continued_college": 180,
+   "employed": 8553,
+   "employed_fulltime": 8467,
+   "employment_rate": 64.4,
+   "continued_rate": 6.0,
+   "honours": 593,
+   "honours_rate": 4.5
+  },
+  {
+   "name": "Абай",
+   "graduates": 7377,
+   "continued": 1345,
+   "continued_university": 876,
+   "continued_college": 469,
+   "employed": 4706,
+   "employed_fulltime": 4498,
+   "employment_rate": 63.8,
+   "continued_rate": 18.2,
+   "honours": 548,
+   "honours_rate": 7.4
+  },
+  {
+   "name": "Карагандинская",
+   "graduates": 10742,
+   "continued": 2143,
+   "continued_university": 1758,
+   "continued_college": 385,
+   "employed": 6795,
+   "employed_fulltime": 6357,
+   "employment_rate": 63.3,
+   "continued_rate": 19.9,
+   "honours": 889,
+   "honours_rate": 8.3
+  },
+  {
+   "name": "Актюбинская",
+   "graduates": 9077,
+   "continued": 945,
+   "continued_university": 772,
+   "continued_college": 173,
+   "employed": 5672,
+   "employed_fulltime": 5067,
+   "employment_rate": 62.5,
+   "continued_rate": 10.4,
+   "honours": 795,
+   "honours_rate": 8.8
+  },
+  {
+   "name": "город Шымкент",
+   "graduates": 16672,
+   "continued": 1701,
+   "continued_university": 1629,
+   "continued_college": 72,
+   "employed": 10352,
+   "employed_fulltime": 9965,
+   "employment_rate": 62.1,
+   "continued_rate": 10.2,
+   "honours": 1014,
+   "honours_rate": 6.1
+  },
+  {
+   "name": "Жетісу",
+   "graduates": 4960,
+   "continued": 695,
+   "continued_university": 574,
+   "continued_college": 121,
+   "employed": 3049,
+   "employed_fulltime": 2927,
+   "employment_rate": 61.5,
+   "continued_rate": 14.0,
+   "honours": 526,
+   "honours_rate": 10.6
+  },
+  {
+   "name": "Атырауская",
+   "graduates": 5841,
+   "continued": 1148,
+   "continued_university": 1105,
+   "continued_college": 43,
+   "employed": 3576,
+   "employed_fulltime": 3485,
+   "employment_rate": 61.2,
+   "continued_rate": 19.7,
+   "honours": 378,
+   "honours_rate": 6.5
+  },
+  {
+   "name": "Алматинская",
+   "graduates": 5891,
+   "continued": 604,
+   "continued_university": 524,
+   "continued_college": 80,
+   "employed": 3576,
+   "employed_fulltime": 3546,
+   "employment_rate": 60.7,
+   "continued_rate": 10.3,
+   "honours": 547,
+   "honours_rate": 9.3
+  },
+  {
+   "name": "Западно-Казахстанская",
+   "graduates": 5241,
+   "continued": 875,
+   "continued_university": 776,
+   "continued_college": 99,
+   "employed": 3179,
+   "employed_fulltime": 2951,
+   "employment_rate": 60.7,
+   "continued_rate": 16.7,
+   "honours": 346,
+   "honours_rate": 6.6
+  },
+  {
+   "name": "Акмолинская",
+   "graduates": 6900,
+   "continued": 1682,
+   "continued_university": 1342,
+   "continued_college": 340,
+   "employed": 4183,
+   "employed_fulltime": 3724,
+   "employment_rate": 60.6,
+   "continued_rate": 24.4,
+   "honours": 620,
+   "honours_rate": 9.0
+  },
+  {
+   "name": "город Алматы",
+   "graduates": 27934,
+   "continued": 6601,
+   "continued_university": 5227,
+   "continued_college": 1374,
+   "employed": 16921,
+   "employed_fulltime": 16498,
+   "employment_rate": 60.6,
+   "continued_rate": 23.6,
+   "honours": 2807,
+   "honours_rate": 10.0
+  },
+  {
+   "name": "город Астана",
+   "graduates": 12083,
+   "continued": 2976,
+   "continued_university": 2561,
+   "continued_college": 415,
+   "employed": 6813,
+   "employed_fulltime": 6641,
+   "employment_rate": 56.4,
+   "continued_rate": 24.6,
+   "honours": 1778,
+   "honours_rate": 14.7
+  },
+  {
+   "name": "Ұлытау",
+   "graduates": 1761,
+   "continued": 270,
+   "continued_university": 215,
+   "continued_college": 55,
+   "employed": 987,
+   "employed_fulltime": 885,
+   "employment_rate": 56.0,
+   "continued_rate": 15.3,
+   "honours": 92,
+   "honours_rate": 5.2
+  },
+  {
+   "name": "Кызылординская",
+   "graduates": 5533,
+   "continued": 933,
+   "continued_university": 808,
+   "continued_college": 125,
+   "employed": 2970,
+   "employed_fulltime": 2902,
+   "employment_rate": 53.7,
+   "continued_rate": 16.9,
+   "honours": 107,
+   "honours_rate": 1.9
+  },
+  {
+   "name": "Мангистауская",
+   "graduates": 6177,
+   "continued": 889,
+   "continued_university": 744,
+   "continued_college": 145,
+   "employed": 3189,
+   "employed_fulltime": 2938,
+   "employment_rate": 51.6,
+   "continued_rate": 14.4,
+   "honours": 343,
+   "honours_rate": 5.6
+  },
+  {
+   "name": "Жамбылская",
+   "graduates": 7694,
+   "continued": 669,
+   "continued_university": 594,
+   "continued_college": 75,
+   "employed": 2809,
+   "employed_fulltime": 2524,
+   "employment_rate": 36.5,
+   "continued_rate": 8.7,
+   "honours": 427,
+   "honours_rate": 5.5
+  }
+ ],
+ "specialty_national": {
+  "07110500": {
+   "name": "Технология переработки нефти и газа",
+   "admitted": 644,
+   "enrolled": 2004,
+   "graduated": 428
+  },
+  "07130100": {
+   "name": "Электрооборудование (по видам и отраслям)",
+   "admitted": 2932,
+   "enrolled": 7758,
+   "graduated": 2351
+  },
+  "07140100": {
+   "name": "Автоматизация и управление технологическими процессами (по профилю)",
+   "admitted": 2124,
+   "enrolled": 6141,
+   "graduated": 1848
+  },
+  "07240700": {
+   "name": "Бурение нефтяных и газовых скважин и технология буровых работ",
+   "admitted": 87,
+   "enrolled": 184,
+   "graduated": 25
+  },
+  "07240900": {
+   "name": "Эксплуатация нефтяных и газовых месторождений",
+   "admitted": 505,
+   "enrolled": 1281,
+   "graduated": 316
+  }
+ },
+ "graduates_trend": {
+  "АТЫРАУСКАЯ ОБЛАСТЬ": {
+   "2020": 4837,
+   "2021": 4692,
+   "2022": 4841,
+   "2023": 5267,
+   "2024": 6068,
+   "2025": 5841
+  },
+  "РЕСПУБЛИКА КАЗАХСТАН": {
+   "2020": 146094,
+   "2021": 146494,
+   "2022": 138760,
+   "2023": 141013,
+   "2024": 158733,
+   "2025": 169281
+  },
+  "КЗЫЛКОГИНСКИЙ РАЙОН": {
+   "2020": 40,
+   "2021": 55,
+   "2022": 46,
+   "2023": 67,
+   "2024": 46,
+   "2025": 56
+  },
+  "ИНДЕРСКИЙ РАЙОН": {
+   "2020": 98,
+   "2021": 76,
+   "2022": 70,
+   "2023": 85,
+   "2024": 90,
+   "2025": 96
+  },
+  "МАХАМБЕТСКИЙ РАЙОН": {
+   "2020": 58,
+   "2021": 32,
+   "2022": 45,
+   "2023": 50,
+   "2024": 39,
+   "2025": 54
+  },
+  "МАКАТСКИЙ РАЙОН": {
+   "2020": 113,
+   "2021": 88,
+   "2022": 120,
+   "2023": 232,
+   "2024": 126,
+   "2025": 180
+  },
+  "КУРМАНГАЗИНСКИЙ РАЙОН": {
+   "2020": 90,
+   "2021": 67,
+   "2022": 83,
+   "2023": 115,
+   "2024": 116,
+   "2025": 80
+  },
+  "ЖЫЛЫОЙСКИЙ РАЙОН": {
+   "2020": 254,
+   "2021": 298,
+   "2022": 284,
+   "2023": 307,
+   "2024": 308,
+   "2025": 352
+  },
+  "АТЫРАУ Г.А.": {
+   "2020": 4184,
+   "2021": 4076,
+   "2022": 4193,
+   "2023": 4411,
+   "2024": 5343,
+   "2025": 5023
+  }
+ },
+ "registry_atyrau": {
+  "07140100": [
+   {
+    "org": "\"АРЕС PetrоTechnic жоғары колледж\" ЖШС",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "3W07140101 Бақылау-өлшеу аспаптары мен автоматикаға қызмет көрсету және жөндеу жөніндегі слесарь",
+     "4S07140102 Техник-электромеханик"
+    ]
+   },
+   {
+    "org": "\"Атырау инженерлік-гуманитарлық институтының колледжі\" мекеме",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "4S07140102 Техник-электромеханик"
+    ]
+   },
+   {
+    "org": "\"Каспий өңірінің көпсалалы жоғары колледжі\" ЖБМ",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "4S07140102 Техник-электромеханик"
+    ]
+   },
+   {
+    "org": "\"Оңайбай Көшеков атындағы Атырау аграрлы-техникалық колледжі\" КМҚК",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "3W07140101 Бақылау-өлшеу аспаптары мен автоматикаға қызмет көрсету және жөндеу жөніндегі слесарь",
+     "4S07140102 Техник-электромеханик"
+    ]
+   },
+   {
+    "org": "\"Саламат Мұқашев атындағы Атырау политехникалық жоғары колледжі\" КМҚК",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "3W07140101 Бақылау-өлшеу аспаптары мен автоматикаға қызмет көрсету және жөндеу жөніндегі слесарь",
+     "4S07140102 Техник-электромеханик"
+    ]
+   },
+   {
+    "org": "\"Сафи Өтебаев атындағы Жылыой мұнай және газ технологиялық колледжі\" КМҚК",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "3W07140101 Бақылау-өлшеу аспаптары мен автоматикаға қызмет көрсету және жөндеу жөніндегі слесарь",
+     "4S07140102 Техник-электромеханик"
+    ]
+   },
+   {
+    "org": "КГКП \"Атырауский политехнический высший колледж имени Саламата Мукашева\"",
+    "langs": [
+     "Русский"
+    ],
+    "qualifications": [
+     "4S07140102 Техник-электромеханик"
+    ]
+   },
+   {
+    "org": "Учреждение \"Колледж Атырауского инженерно-гуманитарного института\"",
+    "langs": [
+     "Русский"
+    ],
+    "qualifications": [
+     "4S07140102 Техник-электромеханик"
+    ]
+   },
+   {
+    "org": "ЧУО \"Прикаспийский многопрофильный высший колледж\"",
+    "langs": [
+     "Русский"
+    ],
+    "qualifications": [
+     "4S07140102 Техник-электромеханик"
+    ]
+   }
+  ],
+  "07240900": [
+   {
+    "org": "\"АРЕС PetrоTechnic жоғары колледж\" ЖШС",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "3W07240901 Оператор",
+     "4S07240902 Техник-технолог"
+    ]
+   },
+   {
+    "org": "\"Каспий өңірінің көпсалалы жоғары колледжі\" ЖБМ",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "4S07240902 Техник-технолог"
+    ]
+   },
+   {
+    "org": "\"Мақат мұнай және газ технологиялық колледжі\" КМҚК",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "3W07240901 Оператор"
+    ]
+   },
+   {
+    "org": "\"Саламат Мұқашев атындағы Атырау политехникалық жоғары колледжі\" КМҚК",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "3W07240901 Оператор",
+     "4S07240902 Техник-технолог"
+    ]
+   },
+   {
+    "org": "\"Сафи Өтебаев атындағы Жылыой мұнай және газ технологиялық колледжі\" КМҚК",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "3W07240901 Оператор",
+     "4S07240902 Техник-технолог"
+    ]
+   },
+   {
+    "org": "КГКП \"Жылыойский технологический колледж нефти и газа имени Сафи Утебаева\"",
+    "langs": [
+     "Русский"
+    ],
+    "qualifications": [
+     "4S07240902 Техник-технолог"
+    ]
+   },
+   {
+    "org": "Темірхан Байсырымов атындағы \"Құлсары гуманитарлық-техникалық колледжі\" ЖММ",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "4S07240902 Техник-технолог"
+    ]
+   },
+   {
+    "org": "ЧУО \"Прикаспийский многопрофильный высший колледж\"",
+    "langs": [
+     "Русский"
+    ],
+    "qualifications": [
+     "4S07240902 Техник-технолог"
+    ]
+   }
+  ],
+  "07110500": [
+   {
+    "org": "\"Каспий өңірінің көпсалалы жоғары колледжі\" ЖБМ",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "4S07110502 Техник-технолог"
+    ]
+   },
+   {
+    "org": "\"Саламат Мұқашев атындағы Атырау политехникалық жоғары колледжі\" КМҚК",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "3W07110501 Технологиялық қондырғылардың операторы",
+     "4S07110502 Техник-технолог"
+    ]
+   },
+   {
+    "org": "ЧУО \"Прикаспийский многопрофильный высший колледж\"",
+    "langs": [
+     "Русский"
+    ],
+    "qualifications": [
+     "4S07110502 Техник-технолог"
+    ]
+   }
+  ],
+  "07130100": [
+   {
+    "org": "\"Атырау энергетика және құрылыс колледжі\" КМҚК",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "4S07130103 Техник-электрик"
+    ]
+   },
+   {
+    "org": "\"Индер көп бейінді ауыл шаруашылық колледжі\" КМҚК",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "3W07130101 Электромонтер (түрлері және салалары бойынша)"
+    ]
+   },
+   {
+    "org": "\"Каспий өңірінің көпсалалы жоғары колледжі\" ЖБМ",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "4S07130103 Техник-электрик"
+    ]
+   },
+   {
+    "org": "\"Оңайбай Көшеков атындағы Атырау аграрлы-техникалық колледжі\" КМҚК",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "3W07130101 Электромонтер (түрлері және салалары бойынша)",
+     "4S07130103 Техник-электрик"
+    ]
+   },
+   {
+    "org": "\"Сафи Өтебаев атындағы Жылыой мұнай және газ технологиялық колледжі\" КМҚК",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "3W07130101 Электромонтер (түрлері және салалары бойынша)",
+     "4S07130103 Техник-электрик"
+    ]
+   },
+   {
+    "org": "\"Қызылқоға аграрлы-техникалық колледжі\" КМҚК",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "3W07130101 Электромонтер (түрлері және салалары бойынша)"
+    ]
+   },
+   {
+    "org": "КГКП \"Атырауский аграрно-технический колледж имени Унайбая Кушекова\"",
+    "langs": [
+     "Русский"
+    ],
+    "qualifications": [
+     "4S07130103 Техник-электрик"
+    ]
+   },
+   {
+    "org": "КГКП \"Атырауский колледж энергетики и строительства\"",
+    "langs": [
+     "Русский"
+    ],
+    "qualifications": [
+     "3W07130101 Электромонтер (по видам и отраслям)",
+     "4S07130103 Техник-электрик"
+    ]
+   },
+   {
+    "org": "КГКП \"Жылыойский технологический колледж нефти и газа имени Сафи Утебаева\"",
+    "langs": [
+     "Русский"
+    ],
+    "qualifications": [
+     "4S07130103 Техник-электрик"
+    ]
+   },
+   {
+    "org": "ЧУО \"Прикаспийский многопрофильный высший колледж\"",
+    "langs": [
+     "Русский"
+    ],
+    "qualifications": [
+     "4S07130103 Техник-электрик"
+    ]
+   }
+  ],
+  "07240700": [
+   {
+    "org": "\"АРЕС PetrоTechnic жоғары колледж\" ЖШС",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "3W07240701 Бұрғылаушы",
+     "4S07240702 Техник-технолог"
+    ]
+   },
+   {
+    "org": "\"Сафи Өтебаев атындағы Жылыой мұнай және газ технологиялық колледжі\" КМҚК",
+    "langs": [
+     "Қазақ"
+    ],
+    "qualifications": [
+     "3W07240701 Бұрғылаушы"
+    ]
+   }
+  ]
+ }
+}
