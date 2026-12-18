@@ -73,3 +73,15 @@ https://kopir-atyrau.vercel.app — `site/` папкасынан `vercel deploy 
   - Registry colleges per specialty and vacancy statistics.
   - A worked trace of one vacancy line on the method page.
   - Foreign standards counted in vacancy text (reference only).
+
+## Curriculum development tools (17 December 2026)
+
+- **Learning videos.** 20 external YouTube videos for 12 proposals (`data/videos.json`). Every ID was checked with YouTube oEmbed (it exists and can be embedded). Title and channel come from oEmbed. Thumbnails load first; the iframe (youtube-nocookie) loads only on click. The videos are not made by Көпір and are labelled as such.
+- **Update path.** The overview shows 5 steps (gap → hours → bench task → equipment → Word for the council). Each step links to the tool that does it.
+- **Workspace tools.** All data is stored in this browser only; there is no backend.
+  - **A. Hours donor.** When the hours budget is exceeded, the workspace suggests the subject module with the least demand per hour, and one click moves the hours. This is a suggestion, not a decision.
+  - **B. Employer survey.** A Word form and a CSV template. Answers are entered by hand or uploaded as CSV. An optional switch adds firms that rated a skill 4–5 to its demand with weight 0.5, the same weight as a mentor review. The skills ranking page stays vacancy-based.
+  - **C. Approval route.** Проект → кафедра → Индустриальный совет → утверждено, with a dated history. The current status is included in the Word export. The whole specialty state can be exported and imported as JSON.
+  - **D. Impact tracking.** A before/after form. The only pre-filled value is the demo module grade, and it is labelled «Пример». The site makes no predictions.
+  - **E. Professional standard.** Paste the text of the standard; the same rules find which demanded skills it requires and compare them with the program. No standard text is bundled: the KAZENERGY copies of the Atameken standards returned 404, and adilet was unreachable, so nothing was invented.
+- **Tests.** `node tests/parsers.js` also covers the survey CSV parser.

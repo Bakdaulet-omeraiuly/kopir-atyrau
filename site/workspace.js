@@ -93,6 +93,63 @@
   };
   const w = (k, vars) => { const lang = K().state.lang; let s = (W[lang] && W[lang][k]) ?? W.ru[k] ?? k; if (vars) s = s.replace(/\{(\w+)\}/g, (_, v) => vars[v] ?? ""); return s; };
 
+
+  Object.assign(W.kk, {
+    t_k: "Методист құралдары", t_title: "Бағдарламаны дамыту", t_note: "Барлық деректер осы браузерде ғана сақталады. Серверге ештеңе жіберілмейді.",
+    t_survey: "Жұмыс беруші сауалнамасы", t_appr: "Бекіту жолы", t_impact: "Әсерді бақылау", t_std: "Кәсіби стандарт",
+    a_k: "Сағатты қайдан алуға болады", a_take: "{m} модулінен {d} сағ. ({m}: {h} сағ., оның нәтижелеріне қатысты сұраныс {x}).",
+    a_btn: "{m} модулінен {d} сағ. алу", a_why: "Сұранысы сағатына шаққанда ең аз пәндік модуль таңдалады. Бұл — тек ұсыныс: модуль мазмұнын қысқартуды методист шешеді.",
+    a_none: "Сағат алуға болатын модуль табылмады (әр модульде кемінде 24 сағ. қалуы керек).", a_done: "Сағат қайта бөлінді",
+    b_lead: "Кәсіпорынға форманы жіберіңіз: әр дағды қаншалықты маңызды, 1-ден 5-ке дейін. Толтырылған жауаптарды осында енгізіңіз немесе CSV арқылы жүктеңіз.",
+    b_form: "Сауалнама формасы (Word)", b_csv: "CSV үлгісі", b_up: "Жауаптарды жүктеу (CSV)", b_manual: "Бір кәсіпорынның жауабын қолмен енгізу",
+    b_org: "Кәсіпорын", b_add: "Жауапты қосу", b_res: "Жауаптар: {n}", b_n: "Жауап", b_avg: "Орташа",
+    b_use: "Сауалнаманы сұранысқа қосу", b_formula: "Қосылса: сұраныс = жұмыс берушілер + 0,5 × (тәлімгер пікірлері + 4–5 баға қойған кәсіпорындар). Дағдылар рейтингі беті вакансиялар бойынша қала береді.",
+    b_clear: "Тазалау", b_need: "Кемінде бір дағдыны бағалаңыз.", b_ok: "Сақталды. Барлық жауап: {n}",
+    b_doc_t: "Жұмыс беруші сауалнамасы", b_doc_l: "Әр дағды сіздің кәсіпорныңыздағы жаңа маман үшін қаншалықты маңызды? Бір ұяшықты белгілеңіз.", b_doc_scale: "1 — маңызды емес, 3 — пайдалы, 5 — міндетті.",
+    c_s0: "Жоба", c_s1: "Кафедрада қаралды", c_s2: "Өндірістік кеңесте келісілді", c_s3: "Бекітілді",
+    c_note: "Ескертпе (міндетті емес)", c_note_ph: "мысалы, хаттама №4, 12.01", c_next: "Келесі кезең: {s}", c_back: "Бір кезең кері",
+    c_local: "Мәртебе мен тарих осы браузерде сақталады. Басқа компьютерге көшіру үшін JSON файлын экспорттап, сол жерде импорттаңыз.",
+    c_exp: "Жұмысты сақтау (JSON)", c_imp: "Жұмысты ашу (JSON)", c_hist: "Тарих", c_empty: "Әзірге жазба жоқ.", c_now: "Қазіргі кезең",
+    c_wrong: "файл басқа мамандыққа арналған: {s}",
+    d_lead: "Жаңартудың пайдасын дәлелдеу үшін көрсеткіштерді жаңартуға дейін және кейін енгізіңіз. Жаңартудан кейінгі деректер келесі оқу жылында пайда болады.",
+    d_metric: "Көрсеткіш", d_before: "Дейін", d_after: "Кейін", d_save: "Сақтау", d_ok: "Сақталды",
+    d_grade: "{m} бойынша орташа балл", d_bench: "Стенд тапсырмасын орындағандар, %", d_job: "Мамандығы бойынша жұмысқа орналасқандар, %", d_emp: "Жұмыс берушінің қанағаты (сауалнама, 1–5)",
+    d_warn: "«Мысал» белгісі бар сан — оқу мысалындағы (синтетикалық) колледж бағасы. Нақты колледж өз деректерін енгізуі керек. Сайт нәтижені болжамайды.",
+    d_how: "Δ = кейін − дейін. Бір жылдағы өзгеріс басқа себептерге де байланысты болуы мүмкін; тұжырым жасау үшін кемінде екі түлек тобын салыстырыңыз.",
+    e_lead: "Кәсіби стандарттың еңбек функциялары мен дағдыларын қойыңыз (бір жолға біреу). Сайт сол ережелермен стандарт қандай дағдыларды талап ететінін тауып, бағдарламамен салыстырады.",
+    e_paste: "Стандарт мәтіні", e_ph: "Мысалы:\nБақылау-өлшеу аспаптарын тексеру және баптау\nАвтоматтандыру жүйелерінің ақауларын анықтау\n…", e_run: "Салыстыру",
+    e_where: "Қазақстанның кәсіби стандарттары «Атамекен» ҰКП тізілімінде (atameken.kz) жарияланады. Сайт стандарт мәтінін өзі ойдан құрастырмайды.",
+    e_res: "{n} жол · стандарт талап ететін дағдылар: {r}", e_in_std: "Стандартта", e_in_prog: "Бағдарламада",
+    e_none: "Стандарт мәтінінде біздің дағдылардың ешқайсысы табылмады.", e_limit: "Тек осы мамандықтың дағдылары тексеріледі. Стандарттағы басқа функцияларды методист өзі қарауы керек.", e_wait: "Нәтиже мәтінді қойып, «Салыстыру» басқаннан кейін шығады.",
+  });
+  Object.assign(W.ru, {
+    t_k: "Инструменты методиста", t_title: "Развитие программы", t_note: "Все данные хранятся только в этом браузере. На сервер ничего не отправляется.",
+    t_survey: "Опрос работодателей", t_appr: "Маршрут утверждения", t_impact: "Контроль эффекта", t_std: "Профстандарт",
+    a_k: "Откуда взять часы", a_take: "{d} ч из модуля {m} ({m}: {h} ч, спрос на его результаты {x}).",
+    a_btn: "Взять {d} ч из {m}", a_why: "Выбирается предметный модуль с наименьшим спросом на час. Это только подсказка: сокращать содержание модуля решает методист.",
+    a_none: "Не найден модуль, из которого можно взять часы (в каждом должно остаться не меньше 24 ч).", a_done: "Часы перераспределены",
+    b_lead: "Отправьте форму предприятию: насколько важен каждый навык, от 1 до 5. Заполненные ответы введите здесь или загрузите CSV.",
+    b_form: "Форма опроса (Word)", b_csv: "Шаблон CSV", b_up: "Загрузить ответы (CSV)", b_manual: "Ввести ответ одного предприятия вручную",
+    b_org: "Предприятие", b_add: "Добавить ответ", b_res: "Ответов: {n}", b_n: "Ответов", b_avg: "Среднее",
+    b_use: "Учитывать опрос в спросе", b_formula: "Если включено: спрос = работодатели + 0,5 × (отзывы наставников + предприятия с оценкой 4–5). Страница рейтинга навыков остаётся по вакансиям.",
+    b_clear: "Очистить", b_need: "Оцените хотя бы один навык.", b_ok: "Сохранено. Всего ответов: {n}",
+    b_doc_t: "Опрос работодателя", b_doc_l: "Насколько важен каждый навык для нового специалиста на вашем предприятии? Отметьте одну клетку.", b_doc_scale: "1 — не важно, 3 — полезно, 5 — обязательно.",
+    c_s0: "Проект", c_s1: "Рассмотрено на кафедре", c_s2: "Согласовано с Индустриальным советом", c_s3: "Утверждено",
+    c_note: "Примечание (необязательно)", c_note_ph: "например, протокол №4 от 12.01", c_next: "Следующий этап: {s}", c_back: "На этап назад",
+    c_local: "Статус и история хранятся в этом браузере. Чтобы перенести на другой компьютер, экспортируйте JSON и импортируйте его там.",
+    c_exp: "Сохранить работу (JSON)", c_imp: "Открыть работу (JSON)", c_hist: "История", c_empty: "Записей пока нет.", c_now: "Текущий этап",
+    c_wrong: "файл для другой специальности: {s}",
+    d_lead: "Чтобы доказать пользу обновления, введите показатели до и после. Данные «после» появятся в следующем учебном году.",
+    d_metric: "Показатель", d_before: "До", d_after: "После", d_save: "Сохранить", d_ok: "Сохранено",
+    d_grade: "Средний балл по {m}", d_bench: "Выполнили задание на стенде, %", d_job: "Трудоустроены по специальности, %", d_emp: "Удовлетворённость работодателя (опрос, 1–5)",
+    d_warn: "Число с пометкой «Пример» — оценка колледжа из учебного примера (синтетика). Реальный колледж вводит свои данные. Сайт не прогнозирует результат.",
+    d_how: "Δ = после − до. Изменение за один год может иметь и другие причины; для вывода сравните хотя бы два выпуска.",
+    e_lead: "Вставьте трудовые функции и навыки профстандарта (по одной на строку). Сайт теми же правилами найдёт, какие навыки требует стандарт, и сравнит с программой.",
+    e_paste: "Текст стандарта", e_ph: "Например:\nПроверка и настройка контрольно-измерительных приборов\nВыявление неисправностей систем автоматизации\n…", e_run: "Сравнить",
+    e_where: "Профстандарты Казахстана публикуются в реестре НПП «Атамекен» (atameken.kz). Сайт не сочиняет текст стандарта сам.",
+    e_res: "{n} строк · навыков, которые требует стандарт: {r}", e_in_std: "В стандарте", e_in_prog: "В программе",
+    e_none: "В тексте стандарта не найдено ни одного из наших навыков.", e_limit: "Проверяются только навыки этой специальности. Остальные функции стандарта методист смотрит сам.", e_wait: "Результат появится после вставки текста и нажатия «Сравнить».",
+  });
   /* ---------- program model ---------- */
   const keyProg = () => "kopir.prog." + K().state.spec;
   const keyScen = (x) => `kopir.scen.${K().state.spec}.${x}`;
@@ -130,8 +187,17 @@
     return list;
   }
   function skillsForEngine() {
-    return K().skills().map((s) => ({ id: s.id, n_employers: s.n_employers, n_reviews: s.n_reviews, rules: s.rules || { cover: [], related: [] } }));
+    const sv = survey(), hi = sv.use ? surveyHigh(sv) : {};
+    // optional survey term: every employer who rated the skill 4–5 counts like one mentor review (weight 0.5)
+    return K().skills().map((s) => ({ id: s.id, n_employers: s.n_employers, n_reviews: s.n_reviews + (hi[s.id] || 0), rules: s.rules || { cover: [], related: [] } }));
   }
+  /* ---------- local stores for the tools (this browser only) ---------- */
+  const jget = (key, dflt) => { try { return JSON.parse(localStorage.getItem(key) || "null") || dflt; } catch (e) { return dflt; } };
+  const keyT = (x) => `kopir.${x}.${K().state.spec}`;
+  const survey = () => jget(keyT("survey"), { use: false, resp: [] });
+  const surveyHigh = (sv) => { const h = {}; sv.resp.forEach((r) => Object.entries(r.ratings || {}).forEach(([id, v]) => { if (Number(v) >= 4) h[id] = (h[id] || 0) + 1; })); return h; };
+  const appr = () => jget(keyT("appr"), { status: 0, history: [] });
+  const impact = () => jget(keyT("impact"), {});
   function evaluate(scen) { return window.Engine.evaluate(skillsForEngine(), outcomesOf(ws().base, scen)); }
 
   /* ---------- parsers ---------- */
@@ -251,6 +317,11 @@
           <div id="ws-mods"></div>
         </div>
       </div>
+    </section>
+    <section class="sec ws-tools" aria-labelledby="wt-h">
+      <header class="sec-head"><p class="eyebrow line">${w("t_k")}</p><h2 class="display sec-title" id="wt-h"><span class="ln"><i>${w("t_title")}</i></span></h2><p class="sec-note line">${w("t_note")}</p></header>
+      <div class="sec-body"><div class="wt-tabs" role="tablist" aria-label="${w("t_title")}">${["survey", "appr", "impact", "std"].map((x, i) => `<button type="button" role="tab" id="wt-tab-${x}" aria-controls="wt-panel" aria-selected="${i === 0}" data-wt="${x}"><span class="wt-l">${"BCDE"[i]}</span>${w("t_" + x)}</button>`).join("")}</div>
+      <div class="wt-panel" id="wt-panel" role="tabpanel" aria-labelledby="wt-tab-survey"></div></div>
     </section>`;
   };
 
@@ -265,6 +336,7 @@
         <span><small>${w("w_after")}</small><b class="num ${after.score > before.score ? "is-up" : after.score < before.score ? "is-down" : ""}">${scoreTxt(after.score)}</b></span></div>
       <div class="ws-meter" role="img" aria-label="${scoreTxt(before.score)} → ${scoreTxt(after.score)}"><i style="width:${before.score}%"></i><i class="is-after" style="width:${after.score}%"></i></div>
       <p class="small"><b>${w("w_budget")}:</b> ${budget0} → ${budget1} ${w("w_hours")} · ${d === 0 ? w("w_budget_ok") : `<span class="ws-warn">${w("w_budget_bad", { d: (d > 0 ? "+" : "") + d })}</span>`}</p>
+      ${d > 0 ? donorHtml(base, scen, after, d) : ""}
       <p class="small muted">${w("w_score_note")}</p>`;
     // suggestions
     const sugg = proposalsFor();
@@ -289,6 +361,7 @@
       <form class="ws-addf" data-ws-form="${m.id}"><input type="text" name="t" placeholder="${w("w_add_ph")}" aria-label="${w("w_add_ph")}" maxlength="400"><button class="btn btn-ghost btn-sm">${w("w_add")}</button></form>
     </section>`).join("");
     drawScen();
+    drawTool();
   }
   function drawScen() {
     const el = document.getElementById("ws-scen"); if (!el) return;
@@ -334,6 +407,9 @@
       L.push("");
     });
     if (gained.length) { L.push(`## ${w("w_changes")}`, ""); gained.forEach((x) => { const b = before.skills.find((y) => y.id === x.id); L.push(`- ${k.SN(k.D.skills.find((s) => s.id === x.id))}: ${k.t("st_" + b.status)} → ${k.t("st_" + x.status)}`); }); L.push(""); }
+    const ap = appr();
+    L.push(`## ${w("t_appr")}`, "", `${w("c_now")}: ${w("c_s" + ap.status)}`);
+    ap.history.forEach((h) => L.push(`- ${h.at} — ${w("c_s" + h.s)}${h.note ? `: ${h.note}` : ""}`));
     L.push("", w("w_doc_sign"));
     return L.join("\n");
   }
@@ -406,6 +482,201 @@
     const msg = document.getElementById("ws-msg"); if (msg) msg.textContent = w("w_up_ok", { m: p.modules.length, o: n });
   }
 
+
+  /* ================= tools A–E ================= */
+  /* A. where to take hours from: the subject module whose outcomes serve the least demand per hour */
+  function donorHtml(base, scen, ev, d) {
+    const k = K();
+    const recv = new Set(scen.added.map((a) => a.module));
+    const dem = {};
+    ev.skills.forEach((x) => { const mods = new Set([...x.covered_by, ...x.related].map((c) => c.module)); mods.forEach((m) => { dem[m] = (dem[m] || 0) + x.demand; }); });
+    const cand = base.modules.filter((m) => !recv.has(m.id) && !/ООД|ЖБП|ООМ|БМ/.test(m.code))
+      .map((m) => ({ m, h: Number(scen.hours[m.id] ?? m.hours) || 0, dem: dem[m.id] || 0 }))
+      .filter((x) => x.h - d >= 24)
+      .sort((p, q) => p.dem / p.h - q.dem / q.h || q.h - p.h);
+    const c = cand[0];
+    if (!c) return `<p class="note">${w("a_none")}</p>`;
+    return `<div class="ws-donor"><p class="small"><b>${w("a_k")}:</b> ${w("a_take", { m: k.esc(c.m.code), d, h: c.h, x: k.fmtP(c.dem) })}</p>
+      <button class="btn btn-sm" data-ws="take" data-id="${c.m.id}" data-h="${d}">${w("a_btn", { m: k.esc(c.m.code), d })}</button>
+      <p class="small muted">${w("a_why")}</p></div>`;
+  }
+
+  let TAB = "survey";
+  function drawTool() {
+    const box = document.getElementById("wt-panel"); if (!box) return;
+    document.querySelectorAll("[data-wt]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.wt === TAB)));
+    box.setAttribute("aria-labelledby", "wt-tab-" + TAB);
+    box.innerHTML = TAB === "survey" ? surveyHtml() : TAB === "appr" ? apprHtml() : TAB === "impact" ? impactHtml() : stdHtml();
+  }
+
+  /* B. employer survey: printable form + CSV; answers typed in by the methodologist */
+  function surveyHtml() {
+    const k = K(), sv = survey(), sk = k.skills(), hi = surveyHigh(sv);
+    const stat = (id) => { const v = sv.resp.map((r) => Number((r.ratings || {})[id])).filter((x) => x >= 1 && x <= 5); return v.length ? { n: v.length, avg: v.reduce((a, b) => a + b, 0) / v.length } : null; };
+    return `<div class="wt-grid"><div>
+      <p>${w("b_lead")}</p>
+      <div class="btn-row"><button class="btn btn-sm" data-ws="sv-form">${k.IC.download} ${w("b_form")}</button><button class="btn btn-ghost btn-sm" data-ws="sv-csv">${w("b_csv")}</button>
+        <label class="btn btn-ghost btn-sm ws-file">${w("b_up")}<input type="file" id="sv-file" accept=".csv,text/csv" class="sr-only"></label></div>
+      <form class="wt-form" id="sv-add"><p class="eyebrow">${w("b_manual")}</p>
+        <label class="wt-f">${w("b_org")}<input name="org" required maxlength="120"></label>
+        <div class="wt-rates">${sk.map((s) => `<label class="wt-rate"><span>${k.esc(k.SN(s))}</span><select name="r_${s.id}"><option value="">—</option>${[1, 2, 3, 4, 5].map((n) => `<option>${n}</option>`).join("")}</select></label>`).join("")}</div>
+        <button class="btn btn-sm">${w("b_add")}</button></form>
+      <p class="small" id="sv-msg" role="status" aria-live="polite"></p>
+    </div><div>
+      <p class="eyebrow">${w("b_res", { n: sv.resp.length })}</p>
+      <table class="ws-table"><thead><tr><th>${w("w_col_skill")}</th><th class="num">${w("b_n")}</th><th class="num">${w("b_avg")}</th><th class="num">4–5</th></tr></thead><tbody>
+        ${sk.map((s) => { const x = stat(s.id); return `<tr><td>${k.esc(k.SN(s))}</td><td class="num">${x ? x.n : "—"}</td><td class="num">${x ? k.fmtP(Math.round(x.avg * 10) / 10) : "—"}</td><td class="num">${hi[s.id] || 0}</td></tr>`; }).join("")}</tbody></table>
+      <label class="wt-check"><input type="checkbox" id="sv-use" ${sv.use ? "checked" : ""} ${sv.resp.length ? "" : "disabled"}> ${w("b_use")}</label>
+      <p class="small muted">${w("b_formula")}</p>
+      ${sv.resp.length ? `<button class="btn btn-ghost btn-sm" data-ws="sv-clear">${w("b_clear")}</button>` : ""}
+    </div></div>`;
+  }
+
+  /* C. approval route with dated history */
+  function apprHtml() {
+    const k = K(), ap = appr();
+    return `<div class="wt-grid"><div>
+      <ol class="wt-route">${[0, 1, 2, 3].map((i) => `<li class="${i < ap.status ? "is-done" : i === ap.status ? "is-now" : ""}"><span>${i + 1}</span>${w("c_s" + i)}</li>`).join("")}</ol>
+      <form class="wt-form" id="ap-form"><label class="wt-f">${w("c_note")}<input name="note" maxlength="200" placeholder="${w("c_note_ph")}"></label>
+        <div class="btn-row">${ap.status < 3 ? `<button class="btn btn-sm" name="go" value="next">${w("c_next", { s: w("c_s" + (ap.status + 1)) })}</button>` : ""}
+          ${ap.status > 0 ? `<button class="btn btn-ghost btn-sm" name="go" value="back">${w("c_back")}</button>` : ""}</div></form>
+      <p class="small muted">${w("c_local")}</p>
+      <div class="btn-row"><button class="btn btn-ghost btn-sm" data-ws="st-export">${k.IC.download} ${w("c_exp")}</button>
+        <label class="btn btn-ghost btn-sm ws-file">${w("c_imp")}<input type="file" id="st-file" accept=".json,application/json" class="sr-only"></label></div>
+      <p class="small" id="ap-msg" role="status" aria-live="polite"></p>
+    </div><div>
+      <p class="eyebrow">${w("c_hist")}</p>
+      ${ap.history.length ? `<ul class="wt-hist">${ap.history.slice().reverse().map((h) => `<li><time>${k.esc(h.at)}</time><b>${w("c_s" + h.s)}</b>${h.note ? `<span>${k.esc(h.note)}</span>` : ""}</li>`).join("")}</ul>` : `<p class="muted">${w("c_empty")}</p>`}
+    </div></div>`;
+  }
+
+  /* D. impact: before/after figures typed in; the demo baseline is labelled */
+  function impactMetrics() {
+    const k = K(), { scen } = ws();
+    const mods = [...new Set(scen.added.map((a) => a.module))];
+    const m = mods[0] || (proposalsFor()[0] && targetIn(ws().base, proposalsFor()[0]));
+    const mm = m ? ws().base.modules.find((x) => x.id === m) : null;
+    const g = k.D.college_demo.grades.filter((x) => x.module === m);
+    const demo = g.length && ws().base.source !== "upload" ? Math.round(g.reduce((a, b) => a + b.score, 0) / g.length) : "";
+    return [
+      { id: "grade", label: w("d_grade", { m: mm ? mm.code : "—" }), demo },
+      { id: "bench", label: w("d_bench"), demo: "" },
+      { id: "job", label: w("d_job"), demo: "" },
+      { id: "emp", label: w("d_emp"), demo: "" },
+    ];
+  }
+  function impactHtml() {
+    const k = K(), im = impact(), ms = impactMetrics();
+    return `<div class="wt-grid"><div>
+      <p>${w("d_lead")}</p>
+      <form id="im-form"><table class="ws-table wt-im"><thead><tr><th>${w("d_metric")}</th><th class="num">${w("d_before")}</th><th class="num">${w("d_after")}</th><th class="num">Δ</th></tr></thead><tbody>
+        ${ms.map((x) => { const r = im[x.id] || {}; const b = r.before ?? x.demo, a = r.after ?? ""; const both = b !== "" && a !== "";
+          return `<tr><td>${k.esc(x.label)}${r.before == null && x.demo !== "" ? ` <span class="st st--partial">${k.t("prov_synth")}</span>` : ""}</td>
+          <td class="num"><input type="number" step="0.1" name="${x.id}_b" value="${k.esc(String(b))}" aria-label="${k.esc(x.label)} — ${w("d_before")}"></td>
+          <td class="num"><input type="number" step="0.1" name="${x.id}_a" value="${k.esc(String(a))}" aria-label="${k.esc(x.label)} — ${w("d_after")}"></td>
+          <td class="num">${both ? `<b class="${a - b > 0 ? "is-up" : a - b < 0 ? "is-down" : ""}">${a - b > 0 ? "+" : ""}${k.fmtP(Math.round((a - b) * 10) / 10)}</b>` : "—"}</td></tr>`; }).join("")}</tbody></table>
+        <button class="btn btn-sm">${w("d_save")}</button></form>
+      <p class="small" id="im-msg" role="status" aria-live="polite"></p>
+    </div><div><p class="note">${w("d_warn")}</p><p class="small muted">${w("d_how")}</p></div></div>`;
+  }
+
+  /* E. professional standard: paste its labour functions; the same rules find which demanded skills it requires */
+  function stdHtml() {
+    const k = K(), txt = localStorage.getItem(keyT("std")) || "";
+    let res = "";
+    if (txt.trim()) {
+      const lines = txt.split(/\r?\n/).map((l) => l.trim()).filter((l) => l.length > 3).map((l, i) => ({ id: "S" + i, module: "STD", text: l }));
+      const std = window.Engine.evaluate(skillsForEngine(), lines), prog = evaluate(ws().scen);
+      const pm = Object.fromEntries(prog.skills.map((x) => [x.id, x]));
+      const req = std.skills.filter((x) => x.status !== "gap");
+      res = `<p class="eyebrow">${w("e_res", { n: lines.length, r: req.length })}</p>
+        ${req.length ? `<table class="ws-table"><thead><tr><th>${w("w_col_skill")}</th><th>${w("e_in_std")}</th><th>${w("e_in_prog")}</th></tr></thead><tbody>
+          ${req.map((x) => { const s = k.D.skills.find((y) => y.id === x.id); const line = lines.find((l) => l.id === (x.covered_by[0] || x.related[0] || {}).id);
+            return `<tr><td><a href="#/skills/${x.id}">${k.esc(k.SN(s))}</a>${line ? `<span class="small muted wt-q">«${k.esc(line.text.slice(0, 140))}»</span>` : ""}</td><td>${k.st(x.status)}</td><td>${k.st(pm[x.id].status)}</td></tr>`; }).join("")}</tbody></table>` : `<p class="muted">${w("e_none")}</p>`}
+        <p class="small muted">${w("e_limit")}</p>`;
+    }
+    return `<div class="wt-grid"><div>
+      <p>${w("e_lead")}</p>
+      <label class="wt-f">${w("e_paste")}<textarea id="std-text" rows="9" placeholder="${w("e_ph")}">${k.esc(txt)}</textarea></label>
+      <div class="btn-row"><button class="btn btn-sm" data-ws="std-run">${w("e_run")}</button>${txt ? `<button class="btn btn-ghost btn-sm" data-ws="std-clear">${w("b_clear")}</button>` : ""}</div>
+      <p class="small muted">${w("e_where")}</p>
+    </div><div>${res || `<p class="muted">${w("e_wait")}</p>`}</div></div>`;
+  }
+
+  function surveyFormMd() {
+    const k = K();
+    const L = [`# ${w("b_doc_t")}`, "", `**${k.t("specialty")}:** ${k.spec().code} ${k.L(k.spec().name)}`, "", w("b_doc_l"), "", `${w("b_org")}: ____________________`, ""];
+    k.skills().forEach((s, i) => L.push(`${i + 1}. ${k.SN(s)} — ☐1 ☐2 ☐3 ☐4 ☐5`));
+    L.push("", w("b_doc_scale"));
+    return L.join("\n");
+  }
+  function parseSurveyCSV(text) {
+    const lines = text.replace(/^﻿/, "").split(/\r?\n/).filter((l) => l.trim());
+    const sep = (lines[0].match(/;/g) || []).length > (lines[0].match(/,/g) || []).length ? ";" : ",";
+    const head = splitCSVLine(lines[0], sep).map((h) => h.toLowerCase());
+    const io = head.indexOf("org"), is = head.indexOf("skill_id"), ir = head.indexOf("rating");
+    if (io < 0 || is < 0 || ir < 0) throw new Error("org, skill_id, rating");
+    const ids = new Set(K().skills().map((s) => s.id)), by = new Map();
+    lines.slice(1).forEach((l) => { const r = splitCSVLine(l, sep); const v = Number(r[ir]); if (!r[io] || !ids.has(r[is]) || !(v >= 1 && v <= 5)) return;
+      if (!by.has(r[io])) by.set(r[io], { org: r[io], ratings: {} }); by.get(r[io]).ratings[r[is]] = v; });
+    if (!by.size) throw new Error("0 rows");
+    return [...by.values()];
+  }
+  const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+
+  document.addEventListener("click", (e) => {
+    const tb = e.target.closest && e.target.closest("[data-wt]");
+    if (tb) { TAB = tb.dataset.wt; drawTool(); return; }
+    const b = e.target.closest && e.target.closest("[data-ws]"); if (!b) return;
+    const k = K(), act = b.dataset.ws;
+    if (act === "take") { const S = ws(); S.scen.hours[b.dataset.id] = (Number(S.scen.hours[b.dataset.id]) || 0) - Number(b.dataset.h); persist(); drawWork(); k.toast(w("a_done")); }
+    if (act === "sv-form") downloadWord(`survey_${k.state.spec}_${k.state.lang}.doc`, surveyFormMd());
+    if (act === "sv-csv") k.download(`survey_${k.state.spec}.csv`, "﻿" + [["org", "skill_id", "skill", "rating"], ...k.skills().map((s) => ["", s.id, k.SN(s), ""])].map((r) => r.map((c) => `"${String(c).replace(/"/g, '""')}"`).join(",")).join("\n"), "text/csv");
+    if (act === "sv-clear") { localStorage.removeItem(keyT("survey")); drawWork(); }
+    if (act === "st-export") {
+      const pre = `.${k.state.spec}`, dump = {};
+      for (let i = 0; i < localStorage.length; i++) { const key = localStorage.key(i); if (key.startsWith("kopir.") && (key.endsWith(pre) || key.includes(pre + "."))) dump[key] = localStorage.getItem(key); }
+      k.download(`kopir_${k.state.spec}_${today()}.json`, JSON.stringify({ kopir: 1, spec: k.state.spec, saved: today(), data: dump }, null, 1), "application/json");
+    }
+    if (act === "std-run") { localStorage.setItem(keyT("std"), document.getElementById("std-text").value.slice(0, 20000)); drawTool(); }
+    if (act === "std-clear") { localStorage.removeItem(keyT("std")); drawTool(); }
+  });
+  document.addEventListener("submit", (e) => {
+    const f = e.target;
+    if (f.id === "sv-add") {
+      e.preventDefault(); const sv = survey(); const ratings = {};
+      K().skills().forEach((s) => { const v = f["r_" + s.id].value; if (v) ratings[s.id] = Number(v); });
+      if (!Object.keys(ratings).length) { document.getElementById("sv-msg").textContent = w("b_need"); return; }
+      sv.resp.push({ org: f.org.value.trim(), ratings }); localStorage.setItem(keyT("survey"), JSON.stringify(sv)); drawWork();
+      const m = document.getElementById("sv-msg"); if (m) m.textContent = w("b_ok", { n: sv.resp.length });
+    }
+    if (f.id === "ap-form") {
+      e.preventDefault(); const ap = appr(); const go = e.submitter ? e.submitter.value : "next";
+      ap.status = Math.max(0, Math.min(3, ap.status + (go === "back" ? -1 : 1)));
+      ap.history.push({ s: ap.status, at: today(), note: f.note.value.trim().slice(0, 200) });
+      localStorage.setItem(keyT("appr"), JSON.stringify(ap)); drawTool();
+    }
+    if (f.id === "im-form") {
+      e.preventDefault(); const im = {};
+      impactMetrics().forEach((x) => { const b = f[x.id + "_b"].value, a = f[x.id + "_a"].value; im[x.id] = { before: b === "" ? null : Number(b), after: a === "" ? null : Number(a) }; });
+      localStorage.setItem(keyT("impact"), JSON.stringify(im)); drawTool();
+      const m = document.getElementById("im-msg"); if (m) m.textContent = w("d_ok");
+    }
+  });
+  document.addEventListener("change", (e) => {
+    const t = e.target;
+    if (t.id === "sv-use") { const sv = survey(); sv.use = t.checked; localStorage.setItem(keyT("survey"), JSON.stringify(sv)); drawWork(); }
+    if (t.id === "sv-file" && t.files[0]) t.files[0].text().then((txt) => {
+      try { const sv = survey(); sv.resp = sv.resp.concat(parseSurveyCSV(txt)); localStorage.setItem(keyT("survey"), JSON.stringify(sv)); drawWork(); }
+      catch (err) { const m = document.getElementById("sv-msg"); if (m) m.textContent = w("w_up_err", { e: err.message }); } });
+    if (t.id === "st-file" && t.files[0]) t.files[0].text().then((txt) => {
+      const m = () => document.getElementById("ap-msg");
+      try { const j = JSON.parse(txt); if (!j || j.kopir !== 1 || !j.data) throw new Error("format");
+        if (j.spec !== K().state.spec) throw new Error(w("c_wrong", { s: j.spec }));
+        const pre = "." + j.spec; Object.entries(j.data).forEach(([key, v]) => { if (key.startsWith("kopir.") && (key.endsWith(pre) || key.includes(pre + ".")) && typeof v === "string" && v.length < 2e6) localStorage.setItem(key, v); });
+        WS = null; K().render(); }
+      catch (err) { if (m()) m().textContent = w("w_up_err", { e: err.message }); } });
+  });
   /* ---------- assistant ---------- */
   const EQUIP = {
     kipia: ["ПЛК + HMI", "HART", "калибратор", "датчики 4–20 мА"],
@@ -629,7 +900,7 @@
     if (route === "graduates") { insert(statsHtml()); insert(foreignHtml()); }
     if (route === "method") insert(traceHtml());
   };
-  V._test = { parseRegistryText, parseProgramCSV };
+  V._test = { parseRegistryText, parseProgramCSV, parseSurveyCSV };
   /* nav labels */
   window.KopirNav = () => ({ work: w("nav_work"), assistant: w("nav_assist") });
 })();

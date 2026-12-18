@@ -2,7 +2,7 @@
 const fs = require("fs"), path = require("path");
 global.window = {}; global.document = { addEventListener() {} };
 require(path.join(__dirname, "../site/workspace.js"));
-const { parseRegistryText, parseProgramCSV } = window.KopirViews._test;
+const { parseRegistryText, parseProgramCSV, parseSurveyCSV } = window.KopirViews._test;
 const root = path.join(__dirname, "..");
 let fail = 0;
 const ok = (c, m) => { if (!c) { fail++; console.log("FAIL", m); } else console.log("ok  ", m); };
@@ -19,4 +19,7 @@ const csv = 'module_id,module_name,hours,outcome_id,outcome_text\n"ПМ 3","Ре
 const c = parseProgramCSV(csv);
 ok(c.modules.length === 2 && c.modules[0].outcomes.length === 2 && c.modules[0].name === "Ремонт, наладка", "CSV with quotes and commas");
 let threw = false; try { parseProgramCSV("a,b\n1,2"); } catch (e) { threw = true; } ok(threw, "CSV without required columns is rejected");
+window.Kopir = { skills: () => [{ id: "hart_420" }, { id: "sensors" }] };
+const sv = parseSurveyCSV('org;skill_id;skill;rating\n"ТОО А";hart_420;HART;5\nТОО А;sensors;Датчики;3\nТОО Б;hart_420;HART;4\nТОО Б;unknown;x;5\nТОО В;sensors;Датчики;9');
+ok(sv.length === 2 && sv[0].ratings.hart_420 === 5 && sv[0].ratings.sensors === 3 && !("unknown" in sv[1].ratings), "survey CSV: groups by org, drops unknown skills and out-of-range ratings");
 process.exit(fail ? 1 : 0);
