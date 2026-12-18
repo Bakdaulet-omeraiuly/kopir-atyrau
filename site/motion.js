@@ -48,6 +48,8 @@
       aim.x = e.clientX; aim.y = e.clientY;
       if (!shown) { shown = true; gsap.to(el, { autoAlpha: 1, duration: 0.5 }); }
     }, { passive: true });
+    // hide the follower when the pointer leaves the window, so it never sticks at an edge
+    document.addEventListener("mouseout", (e) => { if (!e.relatedTarget && shown) { shown = false; gsap.to(el, { autoAlpha: 0, duration: 0.3 }); } });
     gsap.ticker.add(() => {
       pos.x += (aim.x - pos.x) * 0.2; pos.y += (aim.y - pos.y) * 0.2;
       gsap.set(el, { x: pos.x, y: pos.y });

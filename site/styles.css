@@ -624,3 +624,8 @@ td .serif{font-family:var(--serif);font-size:26px;line-height:1}
 @media (max-height:780px) and (min-width:861px){ .hn-statement p{display:none} .hn-statement{bottom:clamp(30px,5vh,56px)} }
 /* the wordmark scales with width; cap its height so it never reaches the statement on wide/short screens */
 .hero-mark svg{max-height:38svh}
+/* phones: wide tables scroll inside themselves instead of widening the page */
+@media (max-width:620px){
+  main table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+}
+html,body{overflow-x:clip}
