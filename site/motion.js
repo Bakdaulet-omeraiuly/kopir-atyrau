@@ -56,8 +56,8 @@
     });
     gsap.set(ring, { scale: 0.6 });
     const setLabel = (text) => {
-      if (text) { label.textContent = text; gsap.to(label, { autoAlpha: 1, duration: 0.3 }); gsap.to(ring, { autoAlpha: 1, scale: 1, duration: 0.45 }); gsap.to(dot, { autoAlpha: 0, duration: 0.25 }); }
-      else { gsap.to(label, { autoAlpha: 0, duration: 0.25 }); gsap.to(ring, { autoAlpha: 0, scale: 0.6, duration: 0.35 }); gsap.to(dot, { autoAlpha: 1, duration: 0.25 }); }
+      if (text) { label.textContent = text; gsap.to(label, { autoAlpha: 1, duration: 0.3 }); gsap.to(ring, { autoAlpha: 1, scale: 1, duration: 0.45 }); }
+      else { gsap.to(label, { autoAlpha: 0, duration: 0.25 }); gsap.to(ring, { autoAlpha: 0, scale: 0.6, duration: 0.35 }); }
     };
     // read what is under the pointer every frame: with smooth scroll the page
     // moves under a still pointer and enter/leave events go stale
