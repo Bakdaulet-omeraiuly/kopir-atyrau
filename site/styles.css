@@ -779,3 +779,16 @@ body.menu-open .nav{background:transparent}
 .lp-n{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .lp-n span{font-size:12px;opacity:.6;letter-spacing:.06em}
 @media (max-width:720px){.lp-meta{grid-template-columns:1fr}.cx-form{flex-direction:column;align-items:stretch}.cx-m{max-width:100%}}
+/* film: header and caption share one column so a long caption can never run into the header */
+.fl-stage{height:auto;min-height:100svh;display:flex;flex-direction:column;padding:clamp(96px,15vh,150px) 0 clamp(90px,14vh,140px)}
+.fl-head{position:relative;left:auto;top:auto;padding:0 var(--pad);max-width:calc(100% - 200px)}
+.fl-caps{position:relative;left:auto;right:auto;bottom:auto;margin-top:auto;padding:clamp(28px,5vh,56px) var(--pad) 0}
+.fl-cap .v{font-size:clamp(38px,5vw,84px)}
+.fl-cap .fq{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-height:760px) and (min-width:621px){.fl-cap .fq{-webkit-line-clamp:2}.fl-cap .v{font-size:clamp(34px,4.2vw,64px)}}
+.fl-stage{padding:clamp(84px,11vh,120px) 0 clamp(72px,10vh,110px)}
+.fl-cap{gap:12px}
+.fl-cap .v{font-size:clamp(34px,4.3vw,72px);line-height:1}
+.fl-cap .fq{-webkit-line-clamp:2}
+.fl-cap .meta b{font-size:26px}
+@media (max-height:760px) and (min-width:621px){.fl-cap .v{font-size:clamp(30px,3.8vw,56px)}.fl-head .t{font-size:20px}}
