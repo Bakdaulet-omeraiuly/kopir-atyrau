@@ -617,3 +617,10 @@ td .serif{font-family:var(--serif);font-size:26px;line-height:1}
 .ws-side,.ws-main,.ws-card{min-width:0}
 .ws-card .btn{white-space:normal;text-align:left;line-height:1.35;height:auto}
 .ws-card .btn-row{min-width:0}
+/* hero statement: wide enough for a two-line title so it stays below the КӨПІР wordmark */
+.hn-statement{max-width:min(780px,60vw)}
+.hn-statement h1{font-size:clamp(28px,2.7vw,46px)}
+.hn-statement p{max-width:60ch}
+@media (max-height:780px) and (min-width:861px){ .hn-statement p{display:none} .hn-statement{bottom:clamp(30px,5vh,56px)} }
+/* the wordmark scales with width; cap its height so it never reaches the statement on wide/short screens */
+.hero-mark svg{max-height:38svh}
