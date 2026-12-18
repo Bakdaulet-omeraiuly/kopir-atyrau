@@ -781,7 +781,7 @@
       lang: k.state.lang, college: a.college || "", specialty: `${k.spec().code} ${k.spec().official_name_ru}`, level: a.level || "3W",
       program_source: r.base.source, coverage_percent: r.ev.score,
       answers: { equipment: a.equip || [], practice_base: a.base || "", dual: a.dual || "", teachers_internship: a.teach || "", hours_reserve: r.reserve },
-      skills: r.ev.skills.map((x) => { const s = k.D.skills.find((y) => y.id === x.id); return { id: x.id, name: s.name.ru, status: x.status, employers: s.n_employers, priority: x.priority,
+      skills: r.ev.skills.map((x) => { const s = k.D.skills.find((y) => y.id === x.id); return { id: x.id, name: s.name.ru, status: x.status, employers: s.n_employers, employer_names: s.employers, employer_names_real: s.employers_real, priority: x.priority,
         evidence: evidence(x.id, 3).map((e) => ({ id: e.id, text: e.text, employer: e.employer })),
         proposal: s.proposal && x.status !== "covered" ? { module: k.mc(k.moduleById(s.proposal.module_hint)), outcome: s.proposal.outcome.ru, hours: s.proposal.hours } : null }; }),
       hours_needed: r.needH, donor_module: r.donor ? `${r.donor.code} ${r.donor.name}` : null,

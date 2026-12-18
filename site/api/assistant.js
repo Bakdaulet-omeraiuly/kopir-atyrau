@@ -19,6 +19,7 @@ Rules:
 - If the facts do not answer the question, say so plainly.
 - Write in the language given by "lang" (kk = Kazakh, ru = Russian). Plain text, short paragraphs, no markdown headings.
 - Keep it practical: what to change in which module, how to check it, what the college must arrange.
+- employer_names lists every employer; those NOT in employer_names_real come from synthetic demo postings: whenever you name one, add «(мысал)» in Kazakh or «(пример)» in Russian. Never present them as real companies.
 - Evidence items carry a vacancy id. Right after a quoted evidence line write its id as [V:<id>], exactly as given. Never write an id that is not in the facts.`;
 
 module.exports = async function handler(req, res) {
