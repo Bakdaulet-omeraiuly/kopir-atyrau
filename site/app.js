@@ -419,13 +419,50 @@
     plc: { f: "img/plc.webp", w: 1600, h: 807, by: "Wikimedia Commons", lic: "CC BY-SA 3.0", src: "https://commons.wikimedia.org/wiki/File:Programmable_logic_controller.jpg", local: false, alt: { kk: "Программаланатын логикалық контроллерлер", ru: "Программируемые логические контроллеры" } },
     memorial: { f: "img/geologists-memorial.webp", w: 1280, h: 960, by: "I.musaev.06", lic: "CC0", src: "https://commons.wikimedia.org/wiki/File:Memorial_monument_honoring_geologists_and_oil_and_gas_exploration_pioneers_in_Atyrau,_Kazakhstan.jpg", local: true, alt: { kk: "Атыраудағы геологтарға арналған ескерткіш", ru: "Памятник геологам в Атырау" } },
     city: { f: "img/atyrau-city.webp", w: 1531, h: 1600, by: "Redboston", lic: "CC BY-SA 4.0", src: "https://commons.wikimedia.org/wiki/File:Atyrau_2022-10-02.jpg", local: true, alt: { kk: "Атырау қаласы жоғарыдан", ru: "Атырау с высоты" } },
+    ctrlship: { f: "img/engine-control-room.webp", w: 1600, h: 900, by: "Larry D. Moore", lic: "CC BY 4.0", src: "https://commons.wikimedia.org/wiki/File:Engine_Control_Room_Harmony_of_the_Seas_2026.jpg", local: false, alt: { kk: "Машина бөлімшесінің басқару пульті", ru: "Пульт управления машинным отделением" } },
+    sub750: { f: "img/substation-750kv.webp", w: 1600, h: 1200, by: "Novoklimov", lic: "CC BY 4.0", src: "https://commons.wikimedia.org/wiki/File:Switchyard_of_electric_substation_750kV.png", local: false, alt: { kk: "750 кВ қосалқы станцияның ашық тарату құрылғысы", ru: "ОРУ подстанции 750 кВ" } },
+    subnight: { f: "img/substation-night.webp", w: 1600, h: 1200, by: "Unnerving duck", lic: "CC BY-SA 4.0", src: "https://commons.wikimedia.org/wiki/File:Substation_in_V%C3%A4%C3%A4ksy_at_night.jpg", local: false, alt: { kk: "Түнгі қосалқы станция", ru: "Подстанция ночью" } },
+    subrail: { f: "img/substation-132kv.webp", w: 1600, h: 1067, by: "Saiphani02", lic: "CC BY 4.0", src: "https://commons.wikimedia.org/wiki/File:Electrical_substation_of_railways_in_Vizianagaram.jpg", local: false, alt: { kk: "132/25 кВ тартқыш қосалқы станция", ru: "Тяговая подстанция 132/25 кВ" } },
+    subdam: { f: "img/substation-dam.webp", w: 1600, h: 1067, by: "David Ratledge", lic: "CC BY 4.0", src: "https://commons.wikimedia.org/wiki/File:Norris_Dam_Electrical_Substation_-_Norris,_Tennessee_-_March_8,_2015.jpg", local: false, alt: { kk: "Су электр станциясы жанындағы қосалқы станция", ru: "Подстанция у ГЭС" } },
+    mangystau: { f: "img/pumpjacks-mangystau.webp", w: 1600, h: 1200, by: "IvarT", lic: "CC0", src: "https://commons.wikimedia.org/wiki/File:Oil_pumps_near_Beki,_Mangystau_Region,_Kasakhstan.jpg", local: true, alt: { kk: "Бекі маңындағы тербелмелі сорғылар, Маңғыстау облысы", ru: "Станки-качалки у Беки, Мангистауская область" } },
+    wellhead: { f: "img/wellhead.webp", w: 1600, h: 1200, by: "HartmannValves", lic: "CC BY 3.0", src: "https://commons.wikimedia.org/wiki/File:Wellhead_Bohrlochkopf.JPG", local: false, alt: { kk: "Жоғары қысымды ұңғыма сағасы арматурасы", ru: "Фонтанная арматура высокого давления" } },
+    wellheads: { f: "img/wellheads.webp", w: 1600, h: 1280, by: "U.S. Department of Energy", lic: "Public domain", src: "https://commons.wikimedia.org/wiki/File:United_States_Strategic_Petroleum_Reserve_033.jpg", local: false, alt: { kk: "Ұңғыма сағалары және ысырмалар", ru: "Устья скважин и задвижки" } },
+    jackcoast: { f: "img/pumpjack-coast.webp", w: 1600, h: 1067, by: "roy.luck", lic: "CC BY 2.0", src: "https://commons.wikimedia.org/wiki/File:Pumpjack_just_off_the_beach.jpg", local: false, alt: { kk: "Теңіз жағасындағы тербелмелі сорғы", ru: "Станок-качалка на побережье" } },
+    refbay: { f: "img/refinery-bay.webp", w: 1600, h: 1067, by: "Makubex1985", lic: "CC0", src: "https://commons.wikimedia.org/wiki/File:Petron_Bataan_Refinery_facing_Manila_Bay.jpg", local: false, alt: { kk: "Шығанақ жағасындағы мұнай өңдеу зауыты", ru: "НПЗ на берегу залива" } },
+    refmount: { f: "img/refinery-mountain.webp", w: 1600, h: 1188, by: "Walter Siegmund", lic: "CC BY 2.5", src: "https://commons.wikimedia.org/wiki/File:Anacortes_Refinery_31911.JPG", local: false, alt: { kk: "Мұнай өңдеу зауыты, айдауыш колонналар", ru: "НПЗ, ректификационные колонны" } },
+    refsea: { f: "img/refinery-shore.webp", w: 1600, h: 1057, by: "Sw257", lic: "CC BY-SA 4.0", src: "https://commons.wikimedia.org/wiki/File:Fawley_oil_refinery_viewed_from_Weston_Shore,_Southampton,_12_April_2015.jpg", local: false, alt: { kk: "Теңіз жағасынан көрінетін МӨЗ", ru: "НПЗ, вид с берега" } },
+    refcity: { f: "img/refinery-aerial.webp", w: 1600, h: 989, by: "WClarke", lic: "CC BY-SA 4.0", src: "https://commons.wikimedia.org/wiki/File:Exxon_Mobil_oil_refinery_-_Baton_Rouge,_Louisiana.jpg", local: false, alt: { kk: "Мұнай өңдеу зауыты жоғарыдан", ru: "НПЗ с высоты" } },
+    rigdesert: { f: "img/drill-rig-desert.webp", w: 1600, h: 1200, by: "BLM Nevada", lic: "Public domain", src: "https://commons.wikimedia.org/wiki/File:Pancake_Summit_21-1_002_(34805433973).jpg", local: false, alt: { kk: "Шөлейттегі бұрғылау қондырғысы мен алаң", ru: "Буровая установка и площадка в пустыне" } },
+    rigcrew: { f: "img/drill-rig-crew.webp", w: 1600, h: 1200, by: "অজয় দাস", lic: "CC BY-SA 4.0", src: "https://commons.wikimedia.org/wiki/File:Drilling_rig_at_Makum_OCS_under_Oil_India_Limited_01.jpg", local: false, alt: { kk: "Бұрғылау қондырғысы және бригада", ru: "Буровая установка и бригада" } },
+    rigfield: { f: "img/drill-rig-field.webp", w: 1600, h: 1068, by: "Achim Lammerts", lic: "CC BY-SA 4.0", src: "https://commons.wikimedia.org/wiki/File:2026-09-10_Geothermie_Insheim_Bohrplatz_Schleidberg_(Z5-10947E)_by_Achim_Lammerts.jpg", local: false, alt: { kk: "Даладағы бұрғылау мұнарасы", ru: "Буровая вышка в поле" } },
   };
-  const SKILL_PH = { ctrl_diag: "plc", hart_420: "plc", commissioning: "dusk", english: "kashagan", calibration: "plc", install: "jack", sensors: "plc", schematics: "plc", safety: "jack", el_relay: "city", el_hv: "bridge", el_fault: "city" };
-  const phOf = (id, avoid = []) => {
-    let k = SKILL_PH[id] || "jack";
-    if (avoid.includes(k)) k = ["dusk", "kashagan", "plc", "jack", "city", "bridge"].find((x) => !avoid.includes(x)) || k;
-    return k;
+  /* Photo plan per specialty: the specialty's own photos come first, then shared ones.
+     Within one specialty no photo is used twice (hero, every skill, the overview band, the bench).
+     memorial and bridge are kept out: they are fixed on the overview page. */
+  const SPEC_POOL = {
+    kipia: ["ctrlship", "plc"],
+    electro: ["sub750", "subnight", "subrail", "subdam"],
+    production: ["mangystau", "wellhead", "wellheads", "jackcoast", "jack", "dusk"],
+    refining: ["refbay", "refmount", "refsea", "refcity"],
+    drilling: ["rigdesert", "rigcrew", "rigfield"],
   };
+  const SKILL_PH = { ctrl_diag: "plc", english: "kashagan", safety: "jack" };
+  const SHARED = ["kashagan", "jack", "dusk", "city", "sunset"];
+  const NEAR = { kipia: ["refining", "production"], electro: ["kipia"], production: ["drilling", "refining"], refining: ["production", "kipia"], drilling: ["production"] };
+  let PLAN = null, PLAN_KEY = "";
+  const photoPlan = () => {
+    if (PLAN && PLAN_KEY === state.spec) return PLAN;
+    const own = SPEC_POOL[state.spec] || [];
+    const near = NEAR[state.spec] || [];
+    const rest = [...near.flatMap((k) => SPEC_POOL[k]), ...SHARED, ...Object.keys(SPEC_POOL).filter((k) => k !== state.spec && !near.includes(k)).flatMap((k) => SPEC_POOL[k])];
+    const order = [...new Set([...own, ...rest])], used = new Set();
+    const take = (pref) => { const k = pref && !used.has(pref) ? pref : order.find((x) => !used.has(x)) || "jack"; used.add(k); return k; };
+    const hero = take(own[0]), sk = {};
+    skills().forEach((s) => { sk[s.id] = take(SKILL_PH[s.id]); });
+    PLAN = { hero, skills: sk, band: take(), bench: take(), work: hero }; PLAN_KEY = state.spec;
+    return PLAN;
+  };
+  const phOf = (id) => photoPlan().skills[id] || "jack";
   const img = (k, extra = "", eager = false) => { const p = PH[k]; return `<img src="${p.f}" width="${p.w}" height="${p.h}" alt="${esc(L(p.alt))}" ${eager ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'} ${extra}>`; };
   const creditTxt = (k) => { const p = PH[k]; return `${p.local ? "" : t("ill") + " · "}${t("photo")}: ${esc(p.by)}, ${esc(p.lic)}`; };
   const credit = (k) => `<a class="credit" href="${PH[k].src}" target="_blank" rel="noopener noreferrer">${creditTxt(k)}</a>`;
@@ -493,18 +530,17 @@
     sk.filter((s) => s.target_module && s.coverage.status !== "covered").forEach((s) => { (targets[s.target_module] = targets[s.target_module] || []).push(s); });
     const multi = Object.entries(targets).sort((a, b) => b[1].length - a[1].length)[0];
     const ms = moduleStats(collegeData());
-    const used = [];
-    const filmPh = gapsList.map((s) => { const k = phOf(s.id, used); used.push(k); return k; });
+    const filmPh = gapsList.map((s) => phOf(s.id));
     const realU = uniq.filter((v) => v.provenance === "real").length;
 
     return `
     <section class="hero" data-dark>
       <div class="hero-stage" id="heroStage">
-        <div class="hero-layer hero-scene">${img("sunset", "", true)}</div>
+        <div class="hero-layer hero-scene">${img(photoPlan().hero, "", true)}</div>
         <span class="hero-glow"></span>
         <div class="hero-mark" aria-hidden="true"><svg viewBox="0 0 1000 250" preserveAspectRatio="xMidYMin meet"><text x="0" y="214" textLength="1000" lengthAdjust="spacing">КӨПІР</text></svg></div>
         <span class="hero-shade"></span>
-        ${credit("sunset")}
+        ${credit(photoPlan().hero)}
       </div>
       <div class="hero-frame on-dark">
         <div class="hn-statement"><p class="eyebrow">${esc(t("region"))}<em>/</em>${specLabel()}</p><h1>${t("hero_title")}</h1><p>${t("hero_lead")}</p></div>
@@ -553,7 +589,7 @@
     ${pathHtml(sk)}
 
     ${multi ? `<section class="band" data-dark>
-      <figure class="band-shot">${img("jack")}</figure>
+      <figure class="band-shot">${img(photoPlan().band)}</figure>
       <div class="band-grid on-dark">
         <div class="band-code line">${esc(mc(moduleById(multi[0])))}</div>
         <div><p class="eyebrow line">${t("k_do")}</p>
@@ -562,7 +598,7 @@
           ${ms[multi[0]] ? `<p class="note line">${esc(t("act_grade", { g: ms[multi[0]].avg }))}</p>` : ""}</div>
         <a class="btn btn-light line" href="#/modules" data-cursor="open">${t("open_module")} ${IC.arrow}</a>
       </div>
-      ${credit("jack")}
+      ${credit(photoPlan().band)}
     </section>` : ""}
 
     <section class="steps">
@@ -583,7 +619,7 @@
   function viewSkills() {
     const sk = skills();
     const nGap = sk.filter((s) => s.coverage.status === "gap").length, nPart = sk.filter((s) => s.coverage.status === "partial").length;
-    return rsHero({ ph: spec().photo || "jack", eyebrow: `${esc(t("region"))}<em>/</em>${specLabel()}`, lede: esc(t("sk_lead_short")), title: esc(t("sk_title")),
+    return rsHero({ ph: photoPlan().hero, eyebrow: `${esc(t("region"))}<em>/</em>${specLabel()}`, lede: esc(t("sk_lead_short")), title: esc(t("sk_title")),
       meta: kv(sk.length, t("skills_n")) + kv(nGap, t("st_gap")) + kv(nPart, t("st_partial")) }) +
       `<section class="sec"><div class="sec-body" style="padding-top:clamp(70px,11vh,130px)">${ixList(sk)}</div></section>`;
   }
@@ -606,7 +642,6 @@
     const evEntries = Object.entries(byVac).sort((x, y) => (vacById(x[0]).provenance === "real" ? 0 : 1) - (vacById(y[0]).provenance === "real" ? 0 : 1));
     const ph = phOf(s.id), q = quoteOf(s);
     const others = skills().filter((x) => x.id !== s.id).sort((a, b) => (a.coverage.status === "covered") - (b.coverage.status === "covered") || a.rank - b.rank).slice(0, 3);
-    const usedM = [ph];
 
     return rsHero({ ph, crumb: ["#/skills", t("back_skills")], eyebrow: `#${two(s.rank)}<em>/</em>${esc(spec().code)}<em>/</em>${st(s.coverage.status)}`, lede: esc(L(s.name)), title: esc(SN(s)),
         meta: kv(s.n_employers, `${t("d_employers")} · ${t("real_of", { n: s.n_employers_real })}`) + kv(s.vacancies.length, `${t("d_vacancies")} · ${t("real_of", { n: realV })}`) + kv(s.n_reviews, t("d_reviews")) + kv(fmtP(s.priority), t("col_prio")) }) + `
@@ -648,7 +683,7 @@
       </div></section>
 
       <section class="bench" data-dark>
-        <figure class="bench-shot">${img("plc")}</figure>
+        <figure class="bench-shot">${img(photoPlan().bench)}</figure>
         <div class="on-dark"><p class="eyebrow line">${t("k_lab")}</p><h2 class="display line">${t("lab_title")}</h2><p class="line">${esc(L(p.lab_task))}</p>
           <p class="eyebrow line" style="margin-top:34px">${t("topics")}</p><ul class="topics">${L(p.topics).map((x) => `<li class="line">${esc(x)}</li>`).join("")}</ul></div>
         <div class="on-dark"><p class="eyebrow line">${t("k_crit")}</p><h2 class="display line">${t("criteria")}</h2><ol class="check">${L(p.criteria).map((x) => `<li class="line">${esc(x)}</li>`).join("")}</ol></div>
@@ -665,7 +700,7 @@
 
       <section class="rs-more">
         <header class="rs-more-head"><h2 class="display rs-more-title line">${t("more_t")}</h2><a class="btn btn-ghost line" href="#/skills">${t("see_all")}</a></header>
-        <div class="rs-more-grid">${others.map((o) => { const k = phOf(o.id, usedM); usedM.push(k); return `<a class="rs-card" href="#/skills/${o.id}" data-cursor="open">
+        <div class="rs-more-grid">${others.map((o) => { const k = phOf(o.id); return `<a class="rs-card" href="#/skills/${o.id}" data-cursor="open">
           <span class="rs-card-shot">${img(k)}</span><span class="rs-card-veil" aria-hidden="true"></span>
           <span class="rs-card-n">${two(o.rank)}</span>
           <span class="rs-card-copy on-dark">${st(o.coverage.status)}<span class="rs-card-name">${esc(SN(o))}</span><span class="rs-card-place">${o.n_employers}${esc(t("emp_ask"))}</span></span></a>`; }).join("")}</div>
@@ -854,7 +889,7 @@
   });
   window.addEventListener("hashchange", () => { render(); main.focus({ preventScroll: true }); });
 
-  window.Kopir = { D, state, t, L, esc, fmt, fmtP, pct, IC, spec, skills, modules, moduleById, vacById, mc, oc, st, kv, rsHero, two, hrs, download, toast, render, specLabel, SN, quoteOf, img, credit, PH, T };
+  window.Kopir = { D, state, t, L, esc, fmt, fmtP, pct, IC, spec, skills, modules, moduleById, vacById, mc, oc, st, kv, rsHero, photoPlan, two, hrs, download, toast, render, specLabel, SN, quoteOf, img, credit, PH, T };
   if (window.Motion) window.Motion.boot();
   applyStatic();
   render();

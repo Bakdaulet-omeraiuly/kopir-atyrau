@@ -718,3 +718,5 @@ body.menu-open .nav{background:transparent}
 .ws-donor{display:grid;gap:8px;margin:6px 0 4px;padding:12px 14px;border-left:3px solid var(--bronze);background:var(--mist);border-radius:0 10px 10px 0}
 .is-up{color:#2f7d4f}.is-down{color:#a3412f}
 @media (max-width:900px){ .wt-grid{grid-template-columns:1fr} }
+/* specialty hero photos vary in brightness: keep the wordmark and statement readable */
+.hero-scene img{filter:brightness(.8) saturate(.92)}

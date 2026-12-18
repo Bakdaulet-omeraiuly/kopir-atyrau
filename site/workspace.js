@@ -280,7 +280,7 @@
   V.work = function () {
     const k = K(); const { base } = ws();
     const nOut = base.modules.reduce((a, m) => a + m.outcomes.length, 0);
-    return k.rsHero({ ph: k.spec().photo || "plc", eyebrow: `${k.esc(k.t("region"))}<em>/</em>${k.specLabel()}`, lede: k.esc(w("w_lede")), title: k.esc(w("w_title")),
+    return k.rsHero({ ph: k.photoPlan().work, eyebrow: `${k.esc(k.t("region"))}<em>/</em>${k.specLabel()}`, lede: k.esc(w("w_lede")), title: k.esc(w("w_title")),
       meta: k.kv(base.modules.length, k.state.lang === "kk" ? "модуль" : "модулей") + k.kv(nOut, k.state.lang === "kk" ? "оқыту нәтижесі" : "результатов обучения") }) + `
     <section class="sec sec--white ws">
       <div class="sec-body ws-grid" style="padding-top:clamp(60px,9vh,110px)">
