@@ -306,6 +306,46 @@
   }
 
 
+
+  /* ---------- update path: 5 steps, each one line + where the site does it ---------- */
+  const PI = {
+    rank: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
+    hours: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>',
+    bench: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M7 21h10M9 9h2M13 9h2M9 13h6"/></svg>',
+    equip: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 7l3-3 3 3-3 3M17 4v7M4 20l7-7M9 11l4 4"/></svg>',
+    doc: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg>',
+  };
+  function pathHtml(sk) {
+    const top = sk.find((x) => x.proposal);
+    if (!top) return "";
+    const m = top.target_module ? moduleById(top.target_module) : null;
+    const h = top.proposal.hours.theory + top.proposal.hours.practice;
+    const steps = [
+      ["rank", "#/skills", t("pth1"), t("pth1d", { s: SN(top), n: top.n_employers })],
+      ["hours", "#/work", t("pth2"), t("pth2d", { m: m ? mc(m) : "—", h })],
+      ["bench", `#/skills/${top.id}`, t("pth3"), t("pth3d", { c: L(top.proposal.criteria).length, v: (top.videos || []).length })],
+      ["equip", "#/assistant", t("pth4"), t("pth4d")],
+      ["doc", "#/work", t("pth5"), t("pth5d")],
+    ];
+    return `<section class="sec pth" aria-labelledby="pth-t">
+      <header class="sec-head"><p class="eyebrow line">${t("pth_k")}</p>
+        <h2 class="display sec-title" id="pth-t"><span class="ln"><i>${t("pth_t")}</i></span></h2>
+        <p class="sec-note line">${t("pth_note")}</p></header>
+      <ol class="pth-list">${steps.map(([ic, href, a, b], i) => `<li class="line"><a class="pth-step" href="${href}">
+        <span class="pth-n">${two(i + 1)}</span><span class="pth-ic">${PI[ic]}</span>
+        <span class="pth-a">${esc(a)}</span><span class="pth-b">${esc(b)}</span><span class="pth-go" aria-hidden="true">${IC.arrow || "&rarr;"}</span></a></li>`).join("")}</ol>
+    </section>`;
+  }
+  Object.assign(T.kk, { pth_k: "Жаңарту жолы", pth_t: "Бағдарламаны бес қадаммен жаңарту", pth_note: "Әр қадам сайттың нақты бөлімінде орындалады. Мысал — осы мамандықтың №1 олқылығы.",
+    pth1: "Олқылықты таңдау", pth1d: "№1: {s} — {n} жұмыс беруші сұрайды",
+    pth2: "Сағатты бөлу", pth2d: "{m} модуліне +{h} сағ.; бюджеттен асса, басқа модульден алу",
+    pth3: "Стендтегі тексеру", pth3d: "Дайын тапсырма, {c} бағалау критерийі және {v} оқу видеосы", pth4: "Жабдықты тексеру", pth4d: "Колледжде бар-жоғын белгілеу; жоқ болса — практика базасы немесе симулятор",
+    pth5: "Кеңеске құжат", pth5d: "Word: дәлелдер, ұсыныс, сағат, қол қою жолы" });
+  Object.assign(T.ru, { pth_k: "Путь обновления", pth_t: "Обновить программу за пять шагов", pth_note: "Каждый шаг выполняется в конкретном разделе сайта. Пример — разрыв №1 этой специальности.",
+    pth1: "Выбрать разрыв", pth1d: "№1: {s} — просят {n} работодателей",
+    pth2: "Распределить часы", pth2d: "+{h} ч в модуль {m}; если бюджет превышен — взять из другого модуля",
+    pth3: "Проверка на стенде", pth3d: "Готовое задание, {c} критериев оценки и {v} учебных видео", pth4: "Проверить оборудование", pth4d: "Отметить, что есть в колледже; если нет — база практики или симулятор",
+    pth5: "Документ для совета", pth5d: "Word: доказательства, предложение, часы, строка для подписи" });
   /* ---------- learning videos: thumbnail first, YouTube iframe only after a click ---------- */
   const PLAY = '<svg viewBox="0 0 68 48" aria-hidden="true"><rect width="68" height="48" rx="12" fill="rgba(14,14,17,.78)"/><path d="M27 15v18l16-9z" fill="#fff"/></svg>';
   function videosHtml(s) {
@@ -509,6 +549,8 @@
         <p class="sec-note line">${t("sk_lead_short")} <a href="#/method">${t("how_calc")}</a></p></header>
       <div class="sec-body">${ixList(sk)}</div>
     </section>
+
+    ${pathHtml(sk)}
 
     ${multi ? `<section class="band" data-dark>
       <figure class="band-shot">${img("jack")}</figure>
