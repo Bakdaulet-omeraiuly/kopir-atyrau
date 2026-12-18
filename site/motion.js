@@ -46,22 +46,31 @@
     let shown = false;
     addEventListener("pointermove", (e) => {
       aim.x = e.clientX; aim.y = e.clientY;
-      if (!shown) { shown = true; gsap.to(el, { autoAlpha: 1, duration: 0.5 }); }
+      if (!shown) { shown = true; pos.x = aim.x; pos.y = aim.y; gsap.to(el, { autoAlpha: 1, duration: 0.25 }); }
     }, { passive: true });
     // hide the follower when the pointer leaves the window, so it never sticks at an edge
-    document.addEventListener("mouseout", (e) => { if (!e.relatedTarget && shown) { shown = false; gsap.to(el, { autoAlpha: 0, duration: 0.3 }); } });
+    const hide = () => { if (shown) { shown = false; gsap.to(el, { autoAlpha: 0, duration: 0.2 }); } };
+    document.addEventListener("mouseout", (e) => { if (!e.relatedTarget) hide(); });
+    addEventListener("blur", hide);                       // e.g. screenshot tool or another app takes focus
+    document.addEventListener("visibilitychange", () => { if (document.hidden) hide(); });
+    let first = true;
     gsap.ticker.add(() => {
-      pos.x += (aim.x - pos.x) * 0.2; pos.y += (aim.y - pos.y) * 0.2;
+      // jump straight to the pointer on first show; otherwise follow closely (no visible lag)
+      const k = first ? 1 : 0.55; first = false;
+      pos.x += (aim.x - pos.x) * k; pos.y += (aim.y - pos.y) * k;
+      if (Math.abs(aim.x - pos.x) < 0.3 && Math.abs(aim.y - pos.y) < 0.3) { pos.x = aim.x; pos.y = aim.y; }
       gsap.set(el, { x: pos.x, y: pos.y });
     });
     gsap.set(ring, { scale: 0.6 });
     const setLabel = (text) => {
-      if (text) { label.textContent = text; gsap.to(label, { autoAlpha: 1, duration: 0.3 }); gsap.to(ring, { autoAlpha: 1, scale: 1, duration: 0.45 }); }
-      else { gsap.to(label, { autoAlpha: 0, duration: 0.25 }); gsap.to(ring, { autoAlpha: 0, scale: 0.6, duration: 0.35 }); }
+      if (text) { label.textContent = text; gsap.to(label, { autoAlpha: 1, duration: 0.3 }); gsap.to(ring, { autoAlpha: 1, scale: 1, duration: 0.45 }); gsap.to(dot, { autoAlpha: 0, duration: 0.25 }); }
+      else { gsap.to(label, { autoAlpha: 0, duration: 0.25 }); gsap.to(ring, { autoAlpha: 0, scale: 0.6, duration: 0.35 }); gsap.to(dot, { autoAlpha: 1, duration: 0.25 }); }
     };
     // read what is under the pointer every frame: with smooth scroll the page
     // moves under a still pointer and enter/leave events go stale
     let now = "", lx = -1, ly = -1, ls = -1;
+    // page content changes under a still pointer on route change: force a re-check
+    addEventListener("hashchange", () => { lx = -1; setTimeout(() => { lx = -1; }, 400); });
     gsap.ticker.add(() => {
       const sy = scrollY;
       if (aim.x === lx && aim.y === ly && sy === ls) return;

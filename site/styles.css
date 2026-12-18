@@ -629,8 +629,6 @@ td .serif{font-family:var(--serif);font-size:26px;line-height:1}
   main table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
 }
 html,body{overflow-x:clip}
-/* no stray follower dot: the native cursor is enough; the ring + label still appear over photos and cards */
-.cursor-dot{display:none}
 /* stuck nav gets a frosted bar at every width so page text never shows through the pills */
 .nav.is-stuck{background:rgba(240,240,243,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
 .nav.is-stuck.is-dark{background:rgba(14,14,17,.76)}
