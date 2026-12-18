@@ -304,8 +304,8 @@
     return lines.join("\n");
   }
 
-  Object.assign(T.kk, { nav_work: "Жұмыс үстелі", nav_assist: "Көмекші" });
-  Object.assign(T.ru, { nav_work: "Рабочий стол", nav_assist: "Помощник" });
+  Object.assign(T.kk, { nav_work: "Жұмыс үстелі", nav_assist: "Көмекші", nav_graduates_s: "Түлектер", nav_method_s: "Әдістеме" });
+  Object.assign(T.ru, { nav_work: "Рабочий стол", nav_assist: "Помощник", nav_graduates_s: "Выпускники", nav_method_s: "Методика" });
   /* ---------- i18n additions for the Nova layout ---------- */
   Object.assign(T.kk, {
     ab_tag: "Не көрсетеді",
