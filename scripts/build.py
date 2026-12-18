@@ -55,6 +55,8 @@ def main(project: Path) -> None:
     mod_doc = json.loads((data / "modules.json").read_text(encoding="utf-8"))
     modules, programs = mod_doc["modules"], mod_doc.get("programs", [])
     reviews = json.loads((data / "reviews.json").read_text(encoding="utf-8"))["reviews"]
+    videos_path = data / "videos.json"
+    VIDEOS = json.loads(videos_path.read_text(encoding="utf-8"))["videos"] if videos_path.exists() else {}
     stats = json.loads((data / "stats.json").read_text(encoding="utf-8"))
     college = json.loads((data / "college_demo.json").read_text(encoding="utf-8"))
     ext_path = data / "stats_ext.json"
@@ -178,6 +180,7 @@ def main(project: Path) -> None:
             "demand": demand, "priority": priority, "target_module": target,
             "proposal": prop if status != "covered" else None,
             "rules": {"cover": s.get("cover", []), "related": s.get("related", [])},
+            "videos": VIDEOS.get(s["id"], []),
         })
 
     for sp in {s["specialty"] for s in out_skills}:

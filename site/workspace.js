@@ -271,7 +271,7 @@
     el("ws-sugg").innerHTML = sugg.length ? sugg.map((s) => {
       const tgt = targetIn(base, s), m = base.modules.find((x) => x.id === tgt), added = scen.added.some((a) => a.from === s.id);
       return `<article class="ws-s"><div><p class="ws-s-k">${k.st(s.coverage.status)} · ${k.esc(k.SN(s))} · ${s.n_employers} ${k.state.lang === "kk" ? "жұмыс беруші" : "работодателей"}</p>
-        <p class="ws-s-t">${k.esc(k.L(s.proposal.outcome))}</p><p class="small muted">${k.esc(k.t("hours", { t: s.proposal.hours.theory, p: s.proposal.hours.practice }))}</p></div>
+        <p class="ws-s-t">${k.esc(k.L(s.proposal.outcome))}</p><p class="small muted">${k.esc(k.t("hours", { t: s.proposal.hours.theory, p: s.proposal.hours.practice }))}${(s.videos || []).length ? ` · <a class="ws-vid" href="#/skills/${s.id}">${k.esc(k.t("k_vid"))} (${s.videos.length})</a>` : ""}</p></div>
         ${added ? `<span class="st st--covered">${w("w_added")}</span>` : `<button class="btn btn-sm" data-ws="add-prop" data-id="${s.id}">${w("w_sugg_add", { m: k.esc(m ? m.code : "") })}</button>`}</article>`;
     }).join("") : `<p class="muted">${w("w_none")}</p>`;
     // changes per skill
@@ -328,7 +328,7 @@
         const s = a.from && k.D.skills.find((x) => x.id === a.from);
         if (s) {
           L.push(`  - ${w("w_evidence")}:`); evidence(s.id).forEach((e) => L.push(`    > «${e.text}» — ${e.employer}${e.url ? `, ${e.url}` : ""}`));
-          L.push(`  - ${w("w_criteria")}:`); k.L(s.proposal.criteria).forEach((c) => L.push(`    - [ ] ${c}`));
+          L.push(`  - ${w("w_criteria")}:`); k.L(s.proposal.criteria).forEach((c) => L.push(`    - [ ] ${c}`)); (s.videos || []).forEach((v) => L.push(`  - ${k.t("k_vid")}: ${v.title} — https://www.youtube.com/watch?v=${v.id}`));
         }
       });
       L.push("");
@@ -480,6 +480,7 @@
       ${r.props.map((p) => `<article class="as-prop"><p class="eyebrow">${k.esc(k.mc(k.moduleById(p.g.s.proposal.module_hint)))} · ${p.h} ${w("w_hours")}</p>
         <p class="as-out">${k.esc(k.L(p.g.s.proposal.outcome))}</p>
         <p class="small"><b>${k.t("lab_title")}:</b> ${k.esc(k.L(p.g.s.proposal.lab_task))}</p>
+        ${(p.g.s.videos || []).length ? `<p class="small"><b>${k.esc(k.t("k_vid"))}:</b> ${p.g.s.videos.map((v) => `<a href="https://www.youtube.com/watch?v=${k.esc(v.id)}" target="_blank" rel="noopener noreferrer">${k.esc(v.title)}</a>`).join("; ")}</p>` : ""}
         <p class="note">${p.hasEq ? w("a_eq_ok") : w("a_need_eq", { e: k.esc(p.need) })}</p>
         ${a.teach === "no" ? `<p class="note">${w("a_teach_note", { s: k.esc(k.SN(p.g.s)) })}</p>` : ""}
         ${a.base === "no" ? `<p class="note">${w("a_base_note")}</p>` : ""}</article>`).join("")}
@@ -510,7 +511,7 @@
     const L = [`# ${w("a_title")}: ${k.spec().code} ${k.L(k.spec().name)}`, a.college ? `**${w("a_college")}:** ${a.college}` : "", `**${w("a_cov")}:** ${scoreTxt(r.ev.score)}`, "", `## ${w("a_top")}`];
     r.gaps.slice(0, 3).forEach((g) => { L.push(`- ${k.SN(g.s)} — ${k.t("st_" + g.status)}, ${g.s.n_employers}`); evidence(g.id, 1).forEach((e) => L.push(`  > «${e.text}» — ${e.employer}`)); });
     L.push("", `## ${w("a_props")}`);
-    r.props.forEach((p) => { L.push(`- **${k.mc(k.moduleById(p.g.s.proposal.module_hint))}:** ${k.L(p.g.s.proposal.outcome)} (${p.h} ${w("w_hours")})`, `  - ${k.t("lab_title")}: ${k.L(p.g.s.proposal.lab_task)}`, `  - ${p.hasEq ? w("a_eq_ok") : w("a_need_eq", { e: p.need })}`); });
+    r.props.forEach((p) => { L.push(`- **${k.mc(k.moduleById(p.g.s.proposal.module_hint))}:** ${k.L(p.g.s.proposal.outcome)} (${p.h} ${w("w_hours")})`, `  - ${k.t("lab_title")}: ${k.L(p.g.s.proposal.lab_task)}`, `  - ${p.hasEq ? w("a_eq_ok") : w("a_need_eq", { e: p.need })}`); (p.g.s.videos || []).forEach((v) => L.push(`  - ${k.t("k_vid")}: ${v.title} — https://www.youtube.com/watch?v=${v.id}`)); });
     const ai = document.getElementById("as-ai"); if (ai && ai.dataset.text) L.push("", "## AI", ai.dataset.text, "", `_${w("a_ai_label")}_`);
     L.push("", w("w_doc_sign"));
     return L.join("\n");

@@ -301,9 +301,38 @@
     lines.push(`**${t("new_outcome")}:** ${L(p.outcome)}`, "", t("hours", { t: p.hours.theory, p: p.hours.practice }), "",
       `**${t("topics")}:**`, ...L(p.topics).map((x) => `- ${x}`), "", `### ${t("lab_title")}`, L(p.lab_task), "",
       `**${t("criteria")}:**`, ...L(p.criteria).map((x) => `- [ ] ${x}`), "");
+    if ((s.videos || []).length) lines.push(`**${t("vid_md")}:**`, ...s.videos.map((v) => `- ${v.title} (${v.channel}) — https://www.youtube.com/watch?v=${v.id}`), "");
     return lines.join("\n");
   }
 
+
+  /* ---------- learning videos: thumbnail first, YouTube iframe only after a click ---------- */
+  const PLAY = '<svg viewBox="0 0 68 48" aria-hidden="true"><rect width="68" height="48" rx="12" fill="rgba(14,14,17,.78)"/><path d="M27 15v18l16-9z" fill="#fff"/></svg>';
+  function videosHtml(s) {
+    const vs = s.videos || [];
+    if (!vs.length) return "";
+    return `<section class="sec vid-sec"><header class="vid-head"><div><p class="eyebrow line">${t("k_vid")}</p><h2 class="display line">${t("vid_title")}</h2></div><p class="vid-note line">${t("vid_note")}</p></header>
+      <div class="vid-grid">${vs.map((v) => `<figure class="vid line">
+        <button type="button" class="vid-frame" data-yt="${esc(v.id)}" aria-label="${esc(t("vid_play"))}: ${esc(v.title)}">
+          <img src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+          <span class="vid-play">${PLAY}</span></button>
+        <figcaption><span class="vid-lang">${esc(t("vid_lang_" + v.lang))}</span><b>${esc(v.title)}</b><span class="vid-ch">${esc(v.channel)}</span><span class="vid-why">${esc(L(v.note))}</span></figcaption>
+      </figure>`).join("")}</div></section>`;
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest && e.target.closest("[data-yt]");
+    if (!b) return;
+    const f = document.createElement("iframe");
+    f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.yt)}?autoplay=1&rel=0`;
+    f.title = b.getAttribute("aria-label") || "YouTube";
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    f.className = "vid-iframe";
+    f.referrerPolicy = "strict-origin-when-cross-origin";
+    b.replaceWith(f);
+  });
+  Object.assign(T.kk, { k_vid: "Оқу видеолары", vid_title: "Іс жүзінде қалай көрінеді", vid_note: "Сыртқы YouTube видеолары, оларды Көпір жасаған жоқ. Сабаққа қосымша материал ретінде ұсынылады; алдын ала қарап шығыңыз.", vid_play: "Видеоны ашу", vid_lang_ru: "орысша", vid_lang_en: "ағылшынша", vid_lang_kk: "қазақша", vid_md: "Оқу видеолары" });
+  Object.assign(T.ru, { k_vid: "Учебные видео", vid_title: "Как это выглядит на практике", vid_note: "Внешние видео YouTube, Көпір их не создавал. Предлагаются как дополнительный материал к занятию; просмотрите заранее.", vid_play: "Открыть видео", vid_lang_ru: "на русском", vid_lang_en: "на английском", vid_lang_kk: "на казахском", vid_md: "Учебные видео" });
   Object.assign(T.kk, { nav_work: "Жұмыс үстелі", nav_assist: "Көмекші", nav_graduates_s: "Түлектер", nav_method_s: "Әдістеме" });
   Object.assign(T.ru, { nav_work: "Рабочий стол", nav_assist: "Помощник", nav_graduates_s: "Выпускники", nav_method_s: "Методика" });
   /* ---------- i18n additions for the Nova layout ---------- */
@@ -582,6 +611,7 @@
           <p class="eyebrow line" style="margin-top:34px">${t("topics")}</p><ul class="topics">${L(p.topics).map((x) => `<li class="line">${esc(x)}</li>`).join("")}</ul></div>
         <div class="on-dark"><p class="eyebrow line">${t("k_crit")}</p><h2 class="display line">${t("criteria")}</h2><ol class="check">${L(p.criteria).map((x) => `<li class="line">${esc(x)}</li>`).join("")}</ol></div>
       </section>
+      ${videosHtml(s)}
 
       <section class="rs-specs">
         <div class="rs-specs-l"><p class="eyebrow line">${t("file_t")}</p>
