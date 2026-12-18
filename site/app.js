@@ -82,7 +82,7 @@
       prov_real: "Нақты", prov_synth: "Мысал",
       pipe: ["Enbek.kz-тен Атырау облысы бойынша КИПиА, автоматика, электромонтер және т.б. сұраулармен хабарландырулар жиналды; hh.kz-тен 5 КИПиА вакансиясы қосылды.", "Хабарландыру мамандыққа кәсіп атауы бойынша бекітілді; мемлекеттік мекемелер (мектеп, балабақша, аурухана) мұнай-газ талдауынан шығарылды.", "Дубль: бір жұмыс беруші + мәтін ұқсастығы ≥ 80% (сөз үштіктерінің Жаккар коэффициенті).", "Дағдылар ашық сөздік бойынша табылады: әр дағдының синонимдері мен ережелері бар. Үзінді — вакансиядағы түпнұсқа жол (тек нөмірлеу мен артық бос орындар тазаланған).", "Әр дағды модульдердің оқу нәтижелерімен салыстырылады: бар / ішінара бар / жоқ.", "Басымдық = (түрлі жұмыс берушілер + 0,5 × тәлімгер пікірлері) × коэффициент (жоқ 1,0; ішінара 0,6; бар 0,1)."],
       limits: ["Вакансиялар — {date} күнгі бір үзінді; маусымдық өзгерістер ескерілмеген.", "Колледж сайты (apolitcol.kz) автоматты сұрауға 403 қайтарды, сондықтан модульдер — типтік құрылымдағы оқу мысалы.", "Тәлімгер пікірлері мен колледж бағалары — синтетикалық мысал; колледж өз CSV-ін жүктей алады.", "Дағды сөздігі қолмен жасалған; жаңа сөздер кездессе, сөздікті толықтыру керек.", "Кейстің 20–30 вакансия талабына жету үшін КИПиА бойынша 6 оқу вакансиясы қосылды (біреуі әдейі дубль); олар «мысал» деп белгіленген. Нақты вакансияларда КИПиА мен автоматика жүйелерін диагностикалау аталады, ал «ПЛК» сөзі тікелей тек оқу вакансиялары мен тәлімгер пікірлерінде кездеседі.", "Мысал бағалар модульдердің орташа мәнін алдын ала таңдап генерацияланған (seed 42); KIP-M3 модулінің төмен балы сигналды көрсету үшін әдейі қойылған, нақты қорытынды емес."],
-      reason_not_specialty: "Мамандыққа жатпайды", reason_not_oil_gas: "Мұнай-газ саласы емес (мемлекеттік мекеме)",
+      reason_old: "180 күннен бұрын жабылған", reason_not_specialty: "Мамандыққа жатпайды", reason_not_oil_gas: "Мұнай-газ саласы емес (мемлекеттік мекеме)",
       col_title: "Хабарландыру", col_employer: "Жұмыс беруші", col_reason: "Себебі",
       copied: "Файл жүктелді", vacancies_word: "вакансия",
       real_of: "оның ішінде нақты: {n}", split: "нақты {r} + мысал {s}",
@@ -166,7 +166,7 @@
       prov_real: "Реальные", prov_synth: "Пример",
       pipe: ["С Enbek.kz собраны объявления Атырауской области по запросам КИПиА, автоматика, электромонтер и др.; с hh.kz добавлено 5 вакансий КИПиА.", "Объявление привязано к специальности по названию профессии; госучреждения (школы, сады, больницы) исключены из анализа нефтегазовой отрасли.", "Дубль: тот же работодатель + сходство текста ≥ 80% (коэффициент Жаккара по тройкам слов).", "Навыки находятся по открытому словарю: у каждого навыка есть синонимы и правила. Фрагмент — исходная строка вакансии (убраны только нумерация и лишние пробелы).", "Каждый навык сопоставляется с результатами обучения модулей: есть / частично / нет.", "Приоритет = (разные работодатели + 0,5 × отзывы наставников) × коэффициент (нет 1,0; частично 0,6; есть 0,1)."],
       limits: ["Вакансии — срез на {date}; сезонность не учтена.", "Сайт колледжа (apolitcol.kz) вернул 403 на автоматический запрос, поэтому модули — учебный пример по типовой структуре.", "Отзывы наставников и оценки колледжа — синтетический пример; колледж может загрузить свой CSV.", "Словарь навыков составлен вручную; новые формулировки нужно добавлять в словарь.", "Чтобы выполнить требование кейса 20–30 вакансий, по КИПиА добавлено 6 учебных вакансий (одна — намеренный дубль); они помечены «пример». В реальных вакансиях говорится о диагностике КИПиА и систем автоматики, а слово «ПЛК» напрямую встречается только в учебных вакансиях и отзывах наставников.", "Учебные оценки сгенерированы с заранее выбранными средними по модулям (seed 42); низкий балл KIP-M3 заложен намеренно, чтобы показать сигнал, и не является реальным выводом."],
-      reason_not_specialty: "Не относится к специальности", reason_not_oil_gas: "Не нефтегазовая отрасль (госучреждение)",
+      reason_old: "Закрыта более 180 дней назад", reason_not_specialty: "Не относится к специальности", reason_not_oil_gas: "Не нефтегазовая отрасль (госучреждение)",
       col_title: "Объявление", col_employer: "Работодатель", col_reason: "Причина",
       copied: "Файл скачан", vacancies_word: "вакансий",
       real_of: "из них реальных: {n}", split: "реальных {r} + пример {s}",
@@ -373,8 +373,20 @@
   });
   Object.assign(T.kk, { k_vid: "Оқу видеолары", vid_title: "Іс жүзінде қалай көрінеді", vid_note: "Сыртқы YouTube видеолары, оларды Көпір жасаған жоқ. Сабаққа қосымша материал ретінде ұсынылады; алдын ала қарап шығыңыз.", vid_play: "Видеоны ашу", vid_lang_ru: "орысша", vid_lang_en: "ағылшынша", vid_lang_kk: "қазақша", vid_md: "Оқу видеолары" });
   Object.assign(T.ru, { k_vid: "Учебные видео", vid_title: "Как это выглядит на практике", vid_note: "Внешние видео YouTube, Көпір их не создавал. Предлагаются как дополнительный материал к занятию; просмотрите заранее.", vid_play: "Открыть видео", vid_lang_ru: "на русском", vid_lang_en: "на английском", vid_lang_kk: "на казахском", vid_md: "Учебные видео" });
-  Object.assign(T.kk, { nav_work: "Жұмыс үстелі", nav_assist: "Көмекші", nav_graduates_s: "Түлектер", nav_method_s: "Әдістеме" });
-  Object.assign(T.ru, { nav_work: "Рабочий стол", nav_assist: "Помощник", nav_graduates_s: "Выпускники", nav_method_s: "Методика" });
+  Object.assign(T.kk, { fr_k: "Деректер жаңаруы", fr_t: "Деректер қаншалықты жаңа", fr_last: "Вакансиялар жаңартылды", fr_next: "Келесі жаңарту", fr_monthly: "ай сайын, автоматты",
+    fr_more: "Әр дереккөз қалай жаңарады", fr_old: "Деректер {d} күн бұрын жаңартылған — автоматты жаңарту өтпеген болуы мүмкін.",
+    fr_src: "Дереккөз", fr_how: "Қалай жаңарады", fr_when: "Жиілігі", fr_date: "Соңғы жаңарту", fr_auto: "автоматты", fr_manual: "қолмен",
+    cad_monthly: "ай сайын", cad_yearly: "жылына бір рет", cad_academic_year: "оқу жылына бір рет", cad_manual: "қажет болғанда", cad_none: "жаңартылмайды",
+    fr_hist: "Жаңарту тарихы", fr_h_date: "Күні", fr_h_found: "Enbek-те табылды", fr_h_count: "Есепке кірді", fr_h_new: "Жаңа", fr_h_gone: "Жабылды", fr_h_gaps: "Олқылықтар (КИПиА · Электр · Өндіру · Өңдеу · Бұрғылау)", fr_h_vid: "Видеолар",
+    fr_first: "Бірінші жинақ — салыстыратын алдыңғы ай әлі жоқ.", fr_window: "Вакансия соңғы рет көрінген күннен бастап {n} күн есепке кіреді." });
+  Object.assign(T.ru, { fr_k: "Обновление данных", fr_t: "Насколько свежие данные", fr_last: "Вакансии обновлены", fr_next: "Следующее обновление", fr_monthly: "ежемесячно, автоматически",
+    fr_more: "Как обновляется каждый источник", fr_old: "Данные обновлены {d} дн. назад — возможно, автоматическое обновление не прошло.",
+    fr_src: "Источник", fr_how: "Как обновляется", fr_when: "Частота", fr_date: "Последнее обновление", fr_auto: "автоматически", fr_manual: "вручную",
+    cad_monthly: "ежемесячно", cad_yearly: "раз в год", cad_academic_year: "раз в учебный год", cad_manual: "по мере необходимости", cad_none: "не обновляются",
+    fr_hist: "История обновлений", fr_h_date: "Дата", fr_h_found: "Найдено на Enbek", fr_h_count: "Учтено", fr_h_new: "Новые", fr_h_gone: "Закрыты", fr_h_gaps: "Пробелы (КИПиА · Электро · Добыча · Переработка · Бурение)", fr_h_vid: "Видео",
+    fr_first: "Первый сбор — предыдущего месяца для сравнения пока нет.", fr_window: "Вакансия учитывается {n} дней с последнего дня, когда её видели." });
+  Object.assign(T.kk, { nav_work: "Жұмыс үстелі", nav_assist: "Көмекші", hs_city: "Атырау · Жайық", nav_graduates_s: "Түлектер", nav_method_s: "Әдістеме" });
+  Object.assign(T.ru, { nav_work: "Рабочий стол", nav_assist: "Помощник", hs_city: "Атырау · Урал", nav_graduates_s: "Выпускники", nav_method_s: "Методика" });
   /* ---------- i18n additions for the Nova layout ---------- */
   Object.assign(T.kk, {
     ab_tag: "Не көрсетеді",
@@ -519,6 +531,36 @@
     </footer>`;
   }
 
+
+  /* ---------- data freshness (data/sources.json + data/updates.json, written by scripts/update_monthly.py) ---------- */
+  const daysSince = (iso) => Math.floor((Date.now() - new Date(iso + "T00:00:00").getTime()) / 864e5);
+  const nextMonthly = (iso) => { const d = new Date(iso + "T00:00:00"); return new Date(d.getFullYear(), d.getMonth() + 1, 1); };
+  const isoOf = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  function freshStrip() {
+    const last = D.generated, age = daysSince(last), late = age > 40;
+    return `<section class="fresh ${late ? "is-late" : ""}" aria-label="${esc(t("fr_k"))}"><div class="fr-row line">
+      <span class="fr-dot" aria-hidden="true"></span>
+      <span><small>${t("fr_last")}</small><b>${fmtDate(last)}</b></span>
+      <span><small>${t("fr_next")}</small><b>${fmtDate(isoOf(nextMonthly(last)))}</b></span>
+      <span><small>${t("fr_when")}</small><b>${t("fr_monthly")}</b></span>
+      <a class="fr-more" href="#/method">${t("fr_more")} ${IC.arrow}</a></div>
+      ${late ? `<p class="fr-warn line">${esc(t("fr_old", { d: age }))}</p>` : ""}</section>`;
+  }
+  function freshBlock() {
+    const src = D.sources || [], up = D.updates || [], order = ["kipia", "electro", "production", "refining", "drilling"];
+    const lastOf = (x) => x.last || (x.auto ? (x.id === "videos" ? (up.length ? up[up.length - 1].date : D.generated) : D.generated) : null);
+    const gaps = (u) => order.map((k) => { const v = u.per_spec[k] ? u.per_spec[k].gaps : "—"; const c = u.changes && u.changes[k] ? u.changes[k].gaps : 0; return `${v}${c ? `<sup class="${c > 0 ? "is-up" : "is-down"}">${c > 0 ? "+" : ""}${c}</sup>` : ""}`; }).join(" · ");
+    return `<div><table class="line"><thead><tr><th scope="col">${t("fr_src")}</th><th scope="col">${t("fr_when")}</th><th scope="col">${t("fr_date")}</th></tr></thead><tbody>
+        ${src.map((x) => `<tr><td><b>${esc(L(x.name))}</b><br><span class="small muted">${esc(L(x.how))}</span></td><td>${t("cad_" + x.cadence)}${x.cadence !== "none" ? `<br><span class="small muted">${x.auto ? t("fr_auto") : t("fr_manual")}</span>` : ""}</td><td>${lastOf(x) ? fmtDate(lastOf(x)) : "—"}</td></tr>`).join("")}
+      </tbody></table>
+      <h3 class="line" style="margin-top:34px">${t("fr_hist")}</h3>
+      <table class="line"><thead><tr><th scope="col">${t("fr_h_date")}</th><th scope="col">${t("fr_h_found")}</th><th scope="col">${t("fr_h_count")}</th><th scope="col">${t("fr_h_new")}</th><th scope="col">${t("fr_h_gone")}</th><th scope="col">${t("fr_h_gaps")}</th></tr></thead><tbody>
+        ${up.slice().reverse().map((u) => `<tr><td>${fmtDate(u.date)}</td><td>${u.enbek_found}</td><td>${u.enbek_counted}</td><td>${u.new ?? "—"}</td><td>${u.gone ?? "—"}</td><td>${gaps(u)}</td></tr>`).join("")}
+      </tbody></table>
+      ${up.length < 2 ? `<p class="small muted line">${t("fr_first")}</p>` : ""}
+      <p class="small muted line">${esc(t("fr_window", { n: D.method.window_days || 180 }))}</p></div>`;
+  }
+
   /* ---------- overview ---------- */
   function viewOverview() {
     const all = vacs(), uniq = uniqVacs(), sk = skills();
@@ -536,11 +578,12 @@
     return `
     <section class="hero" data-dark>
       <div class="hero-stage" id="heroStage">
-        <div class="hero-layer hero-scene">${img(photoPlan().hero, "", true)}</div>
+        <div class="hero-layer hero-scene"><div class="hs hs-a">${img("sunset", "", true)}</div><div class="hs hs-b">${img(photoPlan().hero, "", true)}</div></div>
         <span class="hero-glow"></span>
         <div class="hero-mark" aria-hidden="true"><svg viewBox="0 0 1000 250" preserveAspectRatio="xMidYMin meet"><text x="0" y="214" textLength="1000" lengthAdjust="spacing">КӨПІР</text></svg></div>
         <span class="hero-shade"></span>
-        ${credit(photoPlan().hero)}
+        <span class="hs-cr hs-a">${credit("sunset")}</span><span class="hs-cr hs-b">${credit(photoPlan().hero)}</span>
+        <p class="hs-tags" aria-hidden="true"><span class="hs-a">${esc(t("hs_city"))}</span><span class="hs-b">${esc(specShort(spec().id))}</span></p>
       </div>
       <div class="hero-frame on-dark">
         <div class="hn-statement"><p class="eyebrow">${esc(t("region"))}<em>/</em>${specLabel()}</p><h1>${t("hero_title")}</h1><p>${t("hero_lead")}</p></div>
@@ -585,6 +628,8 @@
         <p class="sec-note line">${t("sk_lead_short")} <a href="#/method">${t("how_calc")}</a></p></header>
       <div class="sec-body">${ixList(sk)}</div>
     </section>
+
+    ${freshStrip()}
 
     ${pathHtml(sk)}
 
@@ -813,6 +858,7 @@
       <div class="sec-body meth">
         <section class="meth-block"><div><p class="eyebrow line">01</p><h2 class="display line">${t("me_sources")}</h2></div>
           <table class="line"><tbody>${sources.map(([nm, p, c, u]) => `<tr><td>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(nm)}</a>` : esc(nm)}</td><td>${prov(p)}</td><td class="r"><span class="serif num">${esc(c)}</span></td></tr>`).join("")}</tbody></table></section>
+        <section class="meth-block" id="fresh"><div><p class="eyebrow line">${t("fr_k")}</p><h2 class="display line">${t("fr_t")}</h2></div>${freshBlock()}</section>
         <section class="meth-block"><div><p class="eyebrow line">02</p><h2 class="display line">${t("me_pipeline")}</h2></div>
           <div><ol>${t("pipe").map((x) => `<li class="line">${esc(x)}</li>`).join("")}</ol><p class="note line" style="margin-top:20px">${esc(t("emp_rule"))}</p></div></section>
         <section class="meth-block"><div><p class="eyebrow line">03</p><h2 class="display line">${t("me_limits")}</h2></div>

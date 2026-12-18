@@ -1,0 +1,43 @@
+# Monthly data update: Enbek.kz vacancies + video check -> rebuild -> tests -> commit -> deploy.
+# Deploy needs the repository secret VERCEL_TOKEN (Settings > Secrets and variables > Actions).
+# Without it the workflow still commits the new data; deploy then by hand: cd site && vercel deploy --prod
+name: monthly-data-update
+on:
+  schedule:
+    - cron: "0 3 1 * *"   # 1st of each month, 03:00 UTC (08:00 Atyrau)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: pip install beautifulsoup4
+      - run: python3 -I scripts/update_monthly.py "$PWD"
+      - name: Tests (rule parity + parsers)
+        run: |
+          node tests/parity.js
+          node tests/parsers.js
+      - name: Cache-busting version
+        run: sed -i -E "s#\?v=[0-9a-z]+#?v=$(date +%Y%m%d%H%M)m#g" site/index.html
+      - name: Commit
+        run: |
+          git config user.name "kopir-data-bot"
+          git config user.email "kopir-data-bot@users.noreply.github.com"
+          git add data raw/enbek/vacancies_raw.json site/data.js site/index.html
+          git diff --cached --quiet && echo "no changes" || git commit -m "Monthly data update $(date +%F)"
+          git push
+      - name: Deploy to Vercel
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: team_4lAvc11V7J7hWMrbwyPrWyee
+          VERCEL_PROJECT_ID: prj_Ste4FDGOD6Z0C9Bf6aTDn32bhf7X
+        run: |
+          if [ -z "$VERCEL_TOKEN" ]; then echo "VERCEL_TOKEN not set: skipping deploy"; exit 0; fi
+          cd site && npx --yes vercel@latest deploy --prod --yes --token "$VERCEL_TOKEN"

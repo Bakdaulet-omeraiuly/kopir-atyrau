@@ -95,27 +95,48 @@ def parse(html: str, url: str) -> dict:
     return rec
 
 
-def main(project: Path) -> None:
+def main(project: Path, refetch_days: int = 0) -> None:
+    """Search Enbek again and merge with what was collected before.
+
+    A vacancy found now gets last_seen = today; one found earlier but not now keeps its old
+    last_seen (it was closed or removed). build.py keeps vacancies seen within its window.
+    Page caches older than refetch_days are downloaded again (0 = keep the cache).
+    """
     raw = project / "raw" / "enbek"
     raw.mkdir(parents=True, exist_ok=True)
+    out_path = raw / "vacancies_raw.json"
+    prev = {r["enbek_id"]: r for r in json.loads(out_path.read_text(encoding="utf-8"))} if out_path.exists() else {}
+    today = date.today().isoformat()
     link_q: dict[str, list[str]] = {}
     for q in QUERIES:
         for l in search_links(q):
             link_q.setdefault(l, []).append(q)
         print(q, "->", len(link_q), file=sys.stderr)
-    out = []
+    seen = {}
     for path, qs in link_q.items():
         vid = path.rsplit("~", 1)[-1]
         f = raw / f"{vid}.html"
-        if not f.exists():
+        stale = refetch_days and f.exists() and (time.time() - f.stat().st_mtime) > refetch_days * 86400
+        if not f.exists() or stale:
             f.write_text(get(BASE + path), encoding="utf-8")
         rec = parse(f.read_text(encoding="utf-8"), BASE + path)
+        rec.pop("raw_lines", None)  # full page text (with HR contacts) is not kept; body_lines is enough
         rec["enbek_id"] = vid
         rec["matched_queries"] = qs
-        out.append(rec)
-    (raw / "vacancies_raw.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
-    print("saved", len(out), file=sys.stderr)
+        old = prev.get(vid, {})
+        rec["first_seen"] = old.get("first_seen") or old.get("collected_at") or today
+        rec["last_seen"] = rec["collected_at"] = today
+        seen[vid] = rec
+    for vid, old in prev.items():
+        if vid not in seen:
+            old.pop("raw_lines", None)
+            old.setdefault("first_seen", old.get("collected_at"))
+            old.setdefault("last_seen", old.get("collected_at"))
+            seen[vid] = old
+    out = sorted(seen.values(), key=lambda r: r["enbek_id"])
+    out_path.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("saved", len(out), "found now", len(link_q), file=sys.stderr)
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]))
+    main(Path(sys.argv[1]), int(sys.argv[2]) if len(sys.argv) > 2 else 0)

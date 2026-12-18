@@ -5,7 +5,7 @@
 // The model only writes text from the facts it is given; all numbers come from the page's rule engine.
 
 const MODEL = process.env.OPENAI_MODEL || "gpt-6.1-terra";
-const MAX_BODY = 40000;
+const MAX_BODY = 60000;
 
 const SYSTEM = `You help a methodologist of a Kazakhstan technical college (TVET) improve a curriculum.
 You receive FACTS computed by a deterministic rule engine: demand-weighted coverage, skills with status
@@ -18,7 +18,8 @@ Rules:
 - When you cite evidence, quote it verbatim in «» and name the employer.
 - If the facts do not answer the question, say so plainly.
 - Write in the language given by "lang" (kk = Kazakh, ru = Russian). Plain text, short paragraphs, no markdown headings.
-- Keep it practical: what to change in which module, how to check it, what the college must arrange.`;
+- Keep it practical: what to change in which module, how to check it, what the college must arrange.
+- Evidence items carry a vacancy id. Right after a quoted evidence line write its id as [V:<id>], exactly as given. Never write an id that is not in the facts.`;
 
 module.exports = async function handler(req, res) {
   if (req.method !== "POST") { res.status(405).json({ error: "method" }); return; }
@@ -30,13 +31,18 @@ module.exports = async function handler(req, res) {
   if (!body || typeof body !== "object") { res.status(400).json({ error: "body" }); return; }
   const raw = JSON.stringify(body);
   if (raw.length > MAX_BODY) { res.status(413).json({ error: "too_large" }); return; }
-  const mode = body.mode === "qa" ? "qa" : "report";
-  const question = String(body.question || "").slice(0, 400);
-  if (mode === "qa" && !question.trim()) { res.status(400).json({ error: "question" }); return; }
+  const mode = ["qa", "chat", "lesson"].includes(body.mode) ? body.mode : "report";
+  const question = String(body.question || "").slice(0, 600);
+  if ((mode === "qa" || mode === "chat") && !question.trim()) { res.status(400).json({ error: "question" }); return; }
+  const history = Array.isArray(body.history) ? body.history.slice(-8).map((m) => `${m.role === "assistant" ? "ASSISTANT" : "METHODOLOGIST"}: ${String(m.text || "").slice(0, 1500)}`).join("\n\n") : "";
 
-  const task = mode === "report"
-    ? "Write a short explanatory note (150-250 words) for the Industrial council: the current coverage, the three main gaps with one quoted evidence line each, and what to change, adapted to the college's answers."
-    : `Answer the methodologist's question using only the facts. Question: ${question}`;
+  const TASKS = {
+    report: "Write a short explanatory note (150-250 words) for the Industrial council: the current coverage, the three main gaps with one quoted evidence line each, and what to change, adapted to the college's answers.",
+    qa: `Answer the methodologist's question using only the facts. Question: ${question}`,
+    chat: `You are in a conversation with the methodologist. Earlier turns are given as HISTORY. Answer the last question using only the facts; refer back to earlier turns when relevant. Keep answers under 220 words. If the question is outside the facts, say what data would be needed.\n\nHISTORY:\n${history || "(none)"}\n\nQUESTION: ${question}`,
+    lesson: "FACTS contain a lesson plan skeleton for one new learning outcome (lessons with hours, topics, the bench task, assessment criteria, videos). For EACH lesson, in order, write: the lesson goal (one sentence), 2-4 activities for students, and 2 check questions. Use only the topics, task and criteria given; do not add equipment or standards that are not in the facts. Format: 'Сабақ N' / 'Занятие N' on its own line, then short lines.",
+  };
+  const task = TASKS[mode];
 
   try {
     const r = await fetch("https://api.openai.com/v1/responses", {
@@ -46,7 +52,7 @@ module.exports = async function handler(req, res) {
         model: MODEL,
         instructions: SYSTEM,
         input: `${task}\n\nFACTS (JSON):\n${JSON.stringify(body.facts || {})}`,
-        max_output_tokens: 1200,
+        max_output_tokens: mode === "lesson" ? 2200 : 1200,
       }),
     });
     const j = await r.json();

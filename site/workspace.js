@@ -36,7 +36,7 @@
       a_ai: "AI түсіндірме жазу", a_ai_wait: "AI жазып жатыр…", a_ai_off: "AI қосылмаған (серверде OPENAI_API_KEY жоқ). Төмендегі есеп ережелік қозғалтқыштан — ол толық жұмыс істейді.", a_ai_err: "AI қатесі: {e}",
       a_ai_label: "AI мәтіні. Сандар ережелік қозғалтқыштан алынды; әр тұжырымды тексеріңіз.",
       a_qa: "Сұрақ қою", a_qa_ph: "Мысалы: HART бойынша қай жұмыс берушілер не талап етеді?", a_ask: "Сұрау",
-      a_word: "Есепті Word-қа", a_next: "Келесі", a_prev: "Артқа",
+      ax_rep: "Есеп", ax_chat: "Сұхбат", ax_lesson: "Сабақ жоспары", ax_more: "Сұрақтарыңыз болса немесе сабақ жоспары керек болса:", a_word: "Есепті Word-қа", a_next: "Келесі", a_prev: "Артқа",
       s_title: "Статистика", s_reg: "Өңірлер: түлектердің жұмысқа орналасуы", s_reg_note: "ТжКБ түлектері, 2025 ж. Жұмысқа орналасқандар түлектер санына шаққанда. Дереккөз: ҰСБ, 14-кесте.",
       s_trend: "Атырау облысы: ТжКБ түлектері, 2020–2025", s_trend_note: "Дереккөз: ҰСБ ашық деректері 3.1.c (1 қазандағы жағдай).",
       s_reg_col: "Атырау облысында осы мамандыққа бағдарлама тіркеген колледждер", s_reg_col_note: "Дереккөз: ТжКБ білім беру бағдарламаларының тізілімі (map.talap.edu.kz). Модульдердің мәтіні тізілімнің ашық бетінде көрсетілмейді.",
@@ -78,7 +78,7 @@
       a_ai: "Написать пояснение с AI", a_ai_wait: "AI пишет…", a_ai_off: "AI не подключён (на сервере нет OPENAI_API_KEY). Отчёт ниже построен движком правил и работает полностью.", a_ai_err: "Ошибка AI: {e}",
       a_ai_label: "Текст AI. Числа взяты из движка правил; проверьте каждое утверждение.",
       a_qa: "Задать вопрос", a_qa_ph: "Например: что именно работодатели пишут про HART?", a_ask: "Спросить",
-      a_word: "Отчёт в Word", a_next: "Далее", a_prev: "Назад",
+      ax_rep: "Отчёт", ax_chat: "Диалог", ax_lesson: "План занятий", ax_more: "Если есть вопросы или нужен план занятий:", a_word: "Отчёт в Word", a_next: "Далее", a_prev: "Назад",
       s_title: "Статистика", s_reg: "Регионы: трудоустройство выпускников", s_reg_note: "Выпускники ТиПО, 2025 г. Трудоустроенные к числу выпускников. Источник: БНС, таблица 14.",
       s_trend: "Атырауская область: выпускники ТиПО, 2020–2025", s_trend_note: "Источник: открытые данные БНС 3.1.c (на 1 октября).",
       s_reg_col: "Колледжи Атырауской области с зарегистрированной программой по специальности", s_reg_col_note: "Источник: реестр образовательных программ ТиППО (map.talap.edu.kz). Текст модулей на открытой странице реестра не показан.",
@@ -273,7 +273,7 @@
   function evidence(skillId, n = 2) {
     const s = K().D.skills.find((x) => x.id === skillId);
     if (!s) return [];
-    return s.mentions.filter((m) => !m.duplicate && m.provenance === "real").slice(0, n).map((m) => ({ text: m.text, employer: m.employer, url: (K().vacById(m.vacancy) || {}).url }));
+    return s.mentions.filter((m) => !m.duplicate && m.provenance === "real").slice(0, n).map((m) => ({ id: m.vacancy, text: m.text, employer: m.employer, url: (K().vacById(m.vacancy) || {}).url }));
   }
 
   /* ---------- workspace view ---------- */
@@ -692,10 +692,22 @@
   function aState() { try { return JSON.parse(localStorage.getItem(AKEY()) || "null") || { step: 1 }; } catch (e) { return { step: 1 }; } }
   function aSave(s) { localStorage.setItem(AKEY(), JSON.stringify(s)); }
 
+  const axTab = () => sessionStorage.getItem("kopir.axtab") || "rep";
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-ax]"); if (!b) return;
+    sessionStorage.setItem("kopir.axtab", b.dataset.ax);
+    document.querySelectorAll("[data-ax]").forEach((x) => { const on = x === b; x.classList.toggle("is-on", on); x.setAttribute("aria-selected", String(on)); });
+    [["rep", "as"], ["chat", "as-chat"], ["lesson", "as-lesson"]].forEach(([id, el]) => { const n = document.getElementById(el); if (n) n.hidden = id !== b.dataset.ax; });
+  });
   V.assistant = function () {
     const k = K();
     return k.rsHero({ ph: "memorial", eyebrow: `${k.esc(k.t("region"))}<em>/</em>${k.specLabel()}`, lede: k.esc(w("a_lede")), title: k.esc(w("a_title")) }) +
-      `<section class="sec sec--white"><div class="sec-body as" style="padding-top:clamp(60px,9vh,110px)"><div id="as"></div></div></section>`;
+      `<section class="sec sec--white"><div class="sec-body as" style="padding-top:clamp(60px,9vh,110px)">
+        <div class="wt-tabs as-tabs" role="tablist" aria-label="${k.esc(w("a_title"))}">${[["rep", "A", w("ax_rep")], ["chat", "B", w("ax_chat")], ["lesson", "C", w("ax_lesson")]].map(([id, l, n]) =>
+          `<button type="button" role="tab" id="ax-tab-${id}" data-ax="${id}" aria-selected="${axTab() === id}" class="${axTab() === id ? "is-on" : ""}"><span class="wt-l">${l}</span>${k.esc(n)}</button>`).join("")}</div>
+        <div id="as" role="tabpanel" ${axTab() === "rep" ? "" : "hidden"}></div>
+        <div id="as-chat" role="tabpanel" ${axTab() === "chat" ? "" : "hidden"}></div>
+        <div id="as-lesson" role="tabpanel" ${axTab() === "lesson" ? "" : "hidden"}></div></div></section>`;
   };
   function reportModel(a) {
     const k = K(); const { base, scen } = ws(); const ev = evaluate(scen);
@@ -760,9 +772,7 @@
       <div class="btn-row"><button type="button" class="btn btn-sm" data-as="ai">${w("a_ai")}</button><button type="button" class="btn btn-ghost btn-sm" data-as="word">${k.IC.download} ${w("a_word")}</button>
         <a class="btn btn-ghost btn-sm" href="#/work">${w("nav_work")}</a></div>
       <div id="as-ai" class="as-ai" role="status" aria-live="polite"></div>
-      <h3>${w("a_qa")}</h3>
-      <div class="as-qa"><input type="text" id="as-q" placeholder="${w("a_qa_ph")}" maxlength="400" aria-label="${w("a_qa")}"><button type="button" class="btn btn-sm" data-as="ask">${w("a_ask")}</button></div>
-      <div id="as-ans" class="as-ai" role="status" aria-live="polite"></div>
+      <p class="small muted">${w("ax_more")} <button type="button" class="linklike" data-ax="chat">${w("ax_chat")}</button> · <button type="button" class="linklike" data-ax="lesson">${w("ax_lesson")}</button></p>
     </div>`;
   }
   function reportFacts(a) {
@@ -772,7 +782,7 @@
       program_source: r.base.source, coverage_percent: r.ev.score,
       answers: { equipment: a.equip || [], practice_base: a.base || "", dual: a.dual || "", teachers_internship: a.teach || "", hours_reserve: r.reserve },
       skills: r.ev.skills.map((x) => { const s = k.D.skills.find((y) => y.id === x.id); return { id: x.id, name: s.name.ru, status: x.status, employers: s.n_employers, priority: x.priority,
-        evidence: evidence(x.id, 2).map((e) => ({ text: e.text, employer: e.employer })),
+        evidence: evidence(x.id, 3).map((e) => ({ id: e.id, text: e.text, employer: e.employer })),
         proposal: s.proposal && x.status !== "covered" ? { module: k.mc(k.moduleById(s.proposal.module_hint)), outcome: s.proposal.outcome.ru, hours: s.proposal.hours } : null }; }),
       hours_needed: r.needH, donor_module: r.donor ? `${r.donor.code} ${r.donor.name}` : null,
     };
@@ -896,10 +906,14 @@
     const main = document.getElementById("main"); const foot = main.querySelector(".foot2");
     const insert = (html) => { if (foot) foot.insertAdjacentHTML("beforebegin", html); };
     if (route === "work") drawWork();
-    if (route === "assistant") drawAssist();
+    if (route === "assistant") { drawAssist(); if (window.KopirChat) window.KopirChat.draw(); }
     if (route === "graduates") { insert(statsHtml()); insert(foreignHtml()); }
     if (route === "method") insert(traceHtml());
   };
+  V._facts = () => reportFacts(aState());
+  V._callAI = callAI;
+  V._evidence = evidence;
+  V._download = (n, md) => downloadWord(n, md);
   V._test = { parseRegistryText, parseProgramCSV, parseSurveyCSV };
   /* nav labels */
   window.KopirNav = () => ({ work: w("nav_work"), assistant: w("nav_assist") });

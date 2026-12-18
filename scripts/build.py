@@ -16,6 +16,7 @@ GAP_FACTOR = {"gap": 1.0, "partial": 0.6, "covered": 0.1}
 MENTOR_WEIGHT = 0.5
 DUP_THRESHOLD = 0.8
 SYNTH_CUTOFF = 20
+WINDOW_DAYS = 180  # a vacancy counts while it was seen on Enbek within this many days of the latest collection
 
 
 def rx(p: str) -> re.Pattern:
@@ -68,13 +69,20 @@ def main(project: Path) -> None:
 
     # 1. vacancies: assign specialty, filter sector, clean text
     vacancies, excluded = [], []
+    from datetime import date as _d
+    seen_of = lambda r: r.get("last_seen") or r["collected_at"]
+    ref_day = max(seen_of(r) for r in raw)
     for r in raw:
         base = {
             "id": r["enbek_id"], "url": r["source_url"], "collected_at": r["collected_at"],
             "published": r.get("published"), "title": (r.get("title") or "").replace("&amp;", "&"),
             "profession": r.get("profession"), "employer": (r.get("employer") or "").replace("&amp;", "&"),
             "district": r.get("district"), "salary": r.get("salary"),
+            "first_seen": r.get("first_seen") or r["collected_at"], "last_seen": seen_of(r),
         }
+        if (_d.fromisoformat(ref_day) - _d.fromisoformat(seen_of(r))).days > WINDOW_DAYS:
+            excluded.append({**base, "reason": "old"})
+            continue
         spec = prof2spec.get(r.get("profession"))
         if not spec:
             excluded.append({**base, "reason": "not_specialty"})
@@ -193,7 +201,9 @@ def main(project: Path) -> None:
         "region": {"kk": "Атырау облысы", "ru": "Атырауская область"},
         "specialties": specs, "modules": modules, "programs": programs, "reviews": reviews, "stats_ext": stats_ext,
         "vacancies": vacancies, "excluded": excluded, "skills": out_skills, "stats": stats, "college_demo": college,
-        "method": {"gap_factor": GAP_FACTOR, "mentor_weight": MENTOR_WEIGHT, "dup_threshold": DUP_THRESHOLD, "synth_cutoff": SYNTH_CUTOFF},
+        "sources": json.loads((data / "sources.json").read_text(encoding="utf-8")) if (data / "sources.json").exists() else [],
+        "updates": json.loads((data / "updates.json").read_text(encoding="utf-8")) if (data / "updates.json").exists() else [],
+        "method": {"window_days": WINDOW_DAYS, "gap_factor": GAP_FACTOR, "mentor_weight": MENTOR_WEIGHT, "dup_threshold": DUP_THRESHOLD, "synth_cutoff": SYNTH_CUTOFF},
     }
     out = project / "site" / "data.js"
     out.parent.mkdir(exist_ok=True)

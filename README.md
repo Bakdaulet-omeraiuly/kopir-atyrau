@@ -85,3 +85,18 @@ https://kopir-atyrau.vercel.app — `site/` папкасынан `vercel deploy 
   - **D. Impact tracking.** A before/after form. The only pre-filled value is the demo module grade, and it is labelled «Пример». The site makes no predictions.
   - **E. Professional standard.** Paste the text of the standard; the same rules find which demanded skills it requires and compare them with the program. No standard text is bundled: the KAZENERGY copies of the Atameken standards returned 404, and adilet was unreachable, so nothing was invented.
 - **Tests.** `node tests/parsers.js` also covers the survey CSV parser.
+
+## Data updates, assistant, hero photos (18 December 2026)
+
+- **Monthly update.** `.github/workflows/monthly.yml` runs on the 1st of every month (and by hand). It does four things:
+  - Runs `scripts/update_monthly.py`. This collects Enbek.kz again and merges the result with earlier runs (`first_seen` / `last_seen`). It also checks that every YouTube video still exists and removes the ones that are gone.
+  - Rebuilds, then runs the tests.
+  - Commits the result.
+  - Deploys to Vercel. This needs the repository secret `VERCEL_TOKEN`; without it, deploy by hand.
+- **Rolling window.** A vacancy counts for 180 days after the last day it was seen.
+- **Change log.** `data/updates.json` records, for each month: vacancies found, how many are new or closed, and the number of gaps per specialty.
+- **Freshness on the site.** The overview shows the last update and the next one. The method page shows how often each source is updated and the change log (sources are listed in `data/sources.json`).
+- **Assistant.**
+  - **Conversation:** it remembers earlier turns. A quoted vacancy line becomes a link to the real posting; vacancy ids that are not in the data are dropped.
+  - **Lesson plan:** built for each new learning outcome. It covers theory and practice lessons (1 lesson = 2 academic hours), topics, videos, the bench task and the assessment criteria. It works without AI. AI can optionally add the lesson goal, activities and check questions.
+- **Overview hero.** The Atyrau (Jaiyq) photo and the specialty's photo take turns every 18 s. With reduced motion, only the specialty photo is shown.
