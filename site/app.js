@@ -381,7 +381,7 @@
   const specLabel = () => `${esc(spec().code)} ${esc(specShort(spec().id))}`;
 
   function ixList(list) {
-    return `<div class="ix-head" aria-hidden="true"><span>№</span><span>${t("col_skill")}</span><span>${t("col_emp")}</span><span>${t("col_status")}</span><span>${t("col_prio")}</span></div>
+    return `<div class="ix-head"><span>№</span><span>${t("col_skill")}</span><span>${t("col_emp")}</span><span>${t("col_status")}</span><span>${t("col_prio")}</span></div>
       <ol class="ix">${list.map((s) => `<li><a class="ix-row ${s.coverage.status !== "covered" ? "is-hot" : ""}" href="#/skills/${s.id}" data-cursor="open">
         <span class="ix-n">${two(s.rank)}</span>
         <span class="ix-name">${esc(SN(s))}<small>${esc(L(s.name))}</small></span>
